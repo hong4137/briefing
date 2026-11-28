@@ -17905,6 +17905,54 @@
           "thumb_category": "finance"
         }
       ]
+    },
+    {
+      "date": "weekly-2026-11-29",
+      "week": "2026-W48",
+      "title": "젠슨 황 엔비디아 복귀·트럼프 개입 논란 | AI주 급반등 | 中 반도체 자립 가속",
+      "summary": "엔비디아 이사회가 젠슨 황을 사퇴 11일 만에 CEO로 복귀시키자 주가가 하루 33% 뛰었지만, 트럼프 대통령이 '이사회를 설득했다'고 밝히고 사면까지 언급하면서 이해충돌 논란이 커졌다. 황은 12월 3일 상원 공개 청문회에 선다. 조정에 들어갔던 미국 증시는 '황 랠리'로 나스닥이 주간 6.68% 반등했고 VIX는 23.81로 내려왔다. 미국은 Megaspeed와 알리바바 싱가포르 자회사를 블랙리스트에 올렸고, 중국은 화웨이 HBM·국산 EDA로 자립을 서둘렀다. 주 법무장관들은 Grok·Character.AI·AI 장난감을 겨냥해 아동 보호에 나섰고, CrowdStrike는 Zscaler를 440억 달러에 인수한다.",
+      "period": "2026-11-23 ~ 2026-11-28",
+      "stats": {
+        "clusters": 19,
+        "total_articles": 142
+      },
+      "hero_url": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Semiconductor packaging close-up",
+      "hero_credit_name": "Vishnu Mohanan",
+      "hero_credit_url": "https://unsplash.com/photos/1640158615573-cd28feb1bf4e",
+      "hero_source": "entity:nvidia",
+      "thumb_url": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Semiconductor packaging close-up",
+      "thumb_category": "entity:nvidia",
+      "card_count": 19,
+      "segments": [
+        {
+          "title": "젠슨 황 엔비디아 복귀·트럼프 개입 논란",
+          "summary": "엔비디아 이사회가 젠슨 황을 사퇴 11일 만에 CEO로 복귀시키자 주가가 하루 33% 뛰었지만, 트럼프 대통령이 '이사회를 설득했다'고 밝히고 사면까지 언급하면서 이해충돌 논란이 커졌다.",
+          "thumb_url": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Extreme macro close-up of circuit traces",
+          "thumb_category": "entity:nvidia"
+        },
+        {
+          "title": "AI주 급반등",
+          "summary": "황은 12월 3일 상원 공개 청문회에 선다.",
+          "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Robot hand touching glowing digital interface",
+          "thumb_category": "ai"
+        },
+        {
+          "title": "中 반도체 자립 가속",
+          "summary": "조정에 들어갔던 미국 증시는 '황 랠리'로 나스닥이 주간 6.68% 반등했고 VIX는 23.81로 내려왔다. 미국은 Megaspeed와 알리바바 싱가포르 자회사를 블랙리스트에 올렸고, 중국은 화웨이 HBM·국산 EDA로 자립을 서둘렀다. 주 법무장관들은 Grok·Character.AI·AI 장난감을 겨냥해 아동 보호에 나섰고, CrowdStrike는 Zscaler를 440억 달러에 인수한다..",
+          "thumb_url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "World map shipping route light graphic",
+          "thumb_category": "finance"
+        }
+      ]
     }
   ],
   "specials": [
@@ -17917,24 +17965,24 @@
         "articles": 20,
         "sections": 6
       },
-      "hero_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Robot hand touching glowing digital interface",
-      "hero_credit_name": "Alex Knight",
-      "hero_credit_url": "https://unsplash.com/photos/1485827404703-89b55fcc595e",
+      "hero_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Rows of server racks with status lights in a data center",
+      "hero_credit_name": "",
+      "hero_credit_url": "https://unsplash.com/photos/1558494949-ef010cbdcc31",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Robot hand touching glowing digital interface",
+      "thumb_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Rows of server racks with status lights in a data center",
       "thumb_category": "ai",
       "card_count": 18,
       "segments": [
         {
           "title": "CES 2026 특별판: AI·로봇·모빌리티 혁신 총정리",
           "summary": "CES 2026에서 공개된 AI, 로봇, 자율주행, 스마트홈 혁신 기술 총정리..",
-          "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Modern tech company open office",
+          "thumb_url": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Premium laptop display dark setup",
           "thumb_category": "ai"
         }
       ]
@@ -17948,24 +17996,24 @@
         "articles": 13,
         "sections": 4
       },
-      "hero_url": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Neon data stream transmission visual",
-      "hero_credit_name": "Umberto",
-      "hero_credit_url": "https://unsplash.com/photos/1488590528505-98d2b5aba04b",
+      "hero_url": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Data marketing multi-screen dashboard display",
+      "hero_credit_name": "Luke Chesser",
+      "hero_credit_url": "https://unsplash.com/photos/1562577309-4932fdd64cd1",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Neon data stream transmission visual",
+      "thumb_url": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Data marketing multi-screen dashboard display",
       "thumb_category": "ai",
       "card_count": 12,
       "segments": [
         {
           "title": "다보스 2026: AI 인프라 대전환과 미중 기술패권 경쟁",
           "summary": "트럼프 3주 원전 승인, 젠슨 황 AI 5층 케이크. 다보스 포럼 AI 핵심 발언 총정리..",
-          "thumb_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Digital node hub connection abstract",
+          "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Modern tech company open office",
           "thumb_category": "ai"
         }
       ]
@@ -17979,32 +18027,32 @@
         "articles": 25,
         "sections": 6
       },
-      "hero_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Aerial view of city lights glowing at night",
-      "hero_credit_name": "Maximalfocus",
-      "hero_credit_url": "https://unsplash.com/photos/1504711434969-e33886168f5c",
+      "hero_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Laptop displaying code in dark environment",
+      "hero_credit_name": "Christopher Gower",
+      "hero_credit_url": "https://unsplash.com/photos/1498050108023-c5249f4df085",
       "hero_source": "handpick_default",
-      "thumb_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Aerial view of city lights glowing at night",
+      "thumb_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Laptop displaying code in dark environment",
       "thumb_category": "default",
       "card_count": 8,
       "segments": [
         {
           "title": "이란전쟁 33일 — 종전 임박인가, 장기전인가",
           "summary": "Operation Epic Fury 개전 33일. 호르무즈 봉쇄로 글로벌 원유 공급 20% 차단.",
-          "thumb_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Tech team collaborating on laptops in office",
+          "thumb_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Aerial view of city lights glowing at night",
           "thumb_category": "default"
         },
         {
           "title": "세계 경제 충격파 분석",
           "summary": "트럼프 2~3주 내 철수 시사 vs 이란 6개월 전쟁 준비. 5대 경제 충격파와 테크 산업 영향, 한국 경제 분석..",
-          "thumb_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Planet Earth viewed from space with city lights",
+          "thumb_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Tech team collaborating on laptops in office",
           "thumb_category": "default"
         }
       ]
