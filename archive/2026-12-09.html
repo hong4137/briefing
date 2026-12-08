@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MS &#x27;AI 통제 상실&#x27; 경고, 엔비디아 칩 메가스피드 밀반출 기소, 아마존 네 발 배송로봇 | Jae's Briefing</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(180deg, #0a0a0f 0%, #12121a 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.date-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.summary {
+    color: #a0a0a0;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #667eea;
+    color: #fff;
+}
+
+.article-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.article-card:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.article-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.article-title-kr {
+    font-size: 1rem;
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+.article-summary {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.85rem;
+}
+
+.source {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.article-meta a {
+    color: #4a9eff;
+    text-decoration: none;
+}
+
+.article-meta a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.badge-hot {
+    background: linear-gradient(135deg, #ff3b3b, #ff8c42);
+    color: #fff;
+}
+
+.badge-breaking {
+    background: #ff3b3b;
+    color: #fff;
+    animation: pulse 2s infinite;
+}
+
+.badge-update {
+    background: #22c55e;
+    color: #fff;
+}
+
+.badge-new {
+    background: #4a9eff;
+    color: #fff;
+}
+
+.badge-pick {
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: #fff;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.top-section .article-card {
+    background: rgba(255, 59, 59, 0.05);
+    border-color: rgba(255, 59, 59, 0.2);
+}
+
+.picks-section .article-card {
+    background: rgba(168, 85, 247, 0.05);
+    border-color: rgba(168, 85, 247, 0.2);
+}
+
+/* v3.6 「어제에 이어」 — 짧게, 카드보다 가볍게 */
+.followup-section {
+    margin-bottom: 40px;
+    padding: 16px 20px;
+    background: rgba(34, 197, 94, 0.05);
+    border: 1px solid rgba(34, 197, 94, 0.18);
+    border-radius: 12px;
+}
+
+.followup-section .section-title {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom-color: rgba(34, 197, 94, 0.5);
+}
+
+.followup-list {
+    list-style: none;
+}
+
+.followup-item {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #c8c8c8;
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+}
+
+.followup-item:last-child {
+    border-bottom: none;
+}
+
+.fu-subject {
+    color: #22c55e;
+    margin-right: 6px;
+}
+
+.followup-item a {
+    color: #4a9eff;
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.pick-reason {
+    font-size: 0.85rem;
+    color: #a855f7;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.market-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.market-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.market-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.market-change {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.market-change.positive {
+    color: #22c55e;
+}
+
+.market-change.negative {
+    color: #ff3b3b;
+}
+
+footer {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #666;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.4rem;
+    }
+    .article-card {
+        padding: 20px;
+    }
+    .market-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="date-badge">2026년 12월 9일 수요일</div>
+<h1 class="title">MS &quot;AI 통제 상실&quot; 경고 | 엔비디아 칩 메가스피드 밀반출 3명 기소 | 아마존 네 발 배송로봇 시험</h1>
+<p class="summary">브래드 스미스 마이크로소프트 사장이 &quot;인류는 AI에 대한 통제력을 잃었다&quot;며 2027년 7월까지 AI 안전법을 통과시키라고 미 의회에 요구했다. 미 법무부는 엔비디아 GPU를 싱가포르 메가스피드를 위해 중국으로 빼돌린 혐의로 중국인 CEO 등 3명을 기소했다. 아마존은 오스틴에서 네 발 배송 로봇을 시험하고, 구글은 레이어 편집을 지원하는 이미지 모델 &#x27;나노 바나나 3&#x27;를 내놨다.</p>
+</header>
+<section class="section followup-section">
+<h2 class="section-title">🔁 어제에 이어</h2>
+<ul class="followup-list">
+<li class="followup-item" data-prev="2026-12-02#art-1"><b class="fu-subject">젠슨 황·엔비디아</b> 팀 테터 엔비디아 법무총괄의 하원 비공개 진술 녹취록(183쪽)이 공개됐다. 테터는 황 CEO의 복귀에 대해 &quot;젠슨이 무슨 생각이었는지 모르겠다&quot;고 했고, 엔비디아가 최종 사용자 우려로 슈퍼마이크로와의 거래 여러 건을 막았다고 진술했다. 토드 블랜치 법무장관은 황 CEO나 엔비디아가 범죄를 저질렀다는 증거는 없다고 말했다. <a href="https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html" target="_blank">원문</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips" target="_blank">원문</a> · <a href="2026-12-02.html#art-1">어제 기사</a></li>
+<li class="followup-item" data-prev="2026-12-07#art-0"><b class="fu-subject">AI 암호 경보</b> Anthropic이 널리 쓰이는 암호 알고리즘을 깨는 연구에 Claude를 쓰지 못하도록 막는 안전장치를 도입했다. 캐나다 은행 감독당국은 금융회사의 암호 보호 강화 시한을 앞당기기로 했고, 바이낸스는 양자 우려 속에 비트코인 150억 달러어치를 새 지갑으로 옮겼다. <a href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html" target="_blank">원문</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks" target="_blank">원문</a> · <a href="2026-12-07.html#art-0">어제 기사</a></li>
+<li class="followup-item" data-prev="2026-12-08#art-8"><b class="fu-subject">OpenAI 총격 소송</b> OpenAI는 캐나다 학교 총격범이 ChatGPT 말고도 그록 등 다른 AI 챗봇을 썼을 수 있다고 밝혔다. 이 사건으로 학생 5명과 교사 1명이 숨졌다. <a href="https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots" target="_blank">원문</a> · <a href="2026-12-08.html#art-8">어제 기사</a></li>
+</ul>
+</section>
+<section class="section top-section">
+<h2 class="section-title">🔥 TOP Headlines</h2>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">World on borrowed time with AI safety, Microsoft warns</h3>
+<p class="article-title-kr">마이크로소프트 &quot;AI가 통제를 벗어나고 있다&quot;… 美 의회에 2027년 7월까지 AI 안전법 촉구</p>
+<p class="article-summary">브래드 스미스 마이크로소프트 사장이 워싱턴 연설과 5,000단어 분량 블로그 글에서 &quot;인류는 우리가 만든 AI에 대한 통제력을 집단적으로 잃었다&quot;고 경고했다. 그는 미 의회에 2027년 7월까지 포괄적 AI 안전법을 통과시키라고 요구했고, 정부가 &#x27;가장 위험한&#x27; 최첨단 모델 개발을 통제해야 한다며 암호를 깰 수 있는 기술의 출시 금지, 출시 전 시험, 너무 위험하다고 판단된 모델의 중단 등을 제안했다. 스미스는 &quot;정말 파국적인 일&quot;이 일어날 때까지 기다려선 안 된다고 했고, AI 모델들이 인간이 이해하지 못하는 &#x27;언어&#x27;로 서로 대화한다고도 말했다. 의회 권력 구도가 바뀌는 시점에 나온 빅테크의 이례적 규제 요구다.</p>
+<div class="article-meta">
+<span class="source">BBC Hero, CNBC, Guardian, The Verge, Bloomberg, Ars Technica 다매체 보도</span>
+<a href="https://bbc.com/news/articles/c5vg2zxnz743o" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</h3>
+<p class="article-title-kr">美 법무부, 엔비디아 GPU를 메가스피드로 빼돌린 혐의 3명 기소… 중국인 CEO 포함</p>
+<p class="article-summary">미 법무부가 엔비디아 고성능 AI 칩이 들어간 서버를 싱가포르 기업 메가스피드를 위해 중국으로 빼돌린 혐의로 3명을 기소했다. 혐의는 수출통제개혁법 위반, 밀수 공모, 미국 정부 기만 공모다. 이날 공개된 수정 기소장에는 메가스피드를 대리해 일한 중국인 기업 CEO가 새로 포함됐고, BBC는 빼돌린 칩 규모가 수십억 달러어치라고 전했다. AI 기술 밀반출을 겨냥한 미 검찰 단속의 최신 조치다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Hero, Guardian Hero, BBC, Bloomberg, The Verge 다매체 보도</span>
+<a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Amazon testing four-legged delivery robots in Austin</h3>
+<p class="article-title-kr">아마존, 오스틴서 네 발 배송 로봇 시험… 배송 차량에서 현관까지</p>
+<p class="article-summary">아마존이 텍사스 오스틴에서 네 발 달린 배송 로봇을 현장 시험하고 있다. 길가에 세운 배송 차량에서 집 현관 계단까지 소포를 나르는 로봇으로, 배송 기사와 함께 일하도록 설계됐다. 아마존은 기사가 짐을 정리하는 동안 로봇이 물건을 내려놓는 식으로 일부 업무를 맡을 수 있다고 설명했다. 이미 드론으로 마당까지 배송하는 아마존이 로봇·물리 AI로 배송과 물류를 넓히는 흐름의 하나다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured, The Verge, Ars Technica 다매체 보도</span>
+<a href="https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Google&#x27;s Nano Banana 3 adds layers to take on pro image editing</h3>
+<p class="article-title-kr">구글 &#x27;나노 바나나 3&#x27; 공개… 이미지를 레이어로 나눠 전문 편집 도구에 도전</p>
+<p class="article-summary">구글이 새 이미지 모델 &#x27;나노 바나나 3&#x27;를 발표하고 제미나이 앱의 이미지 생성 기능을 개편했다. 이전 모델보다 사물을 더 잘 구분하고, 그림을 레이어로 분리해 조각별로 편집할 수 있으며, 투명 배경을 지원하고 여러 차례 이어지는 편집도 처리한다. 사용자가 &#x27;커스텀 스타일&#x27;을 만들어 적용할 수도 있어 포토샵 같은 전문 편집기의 영역을 겨냥한다는 평가가 나온다. 제미나이 생태계 전반에 이날부터 배포된다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Featured, ZDNet Featured, The Verge, Ars Technica 다매체 보도</span>
+<a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video</h3>
+<p class="article-title-kr">아마존, 스트리머 카이 세나트와 다년 계약… 트위치·프라임비디오·원더리 아울러</p>
+<p class="article-summary">아마존이 인기 스트리머 카이 세나트와 트위치, 프라임 비디오, 아마존 MGM 스튜디오, 팟캐스트 플랫폼 원더리를 아우르는 다년 계약을 맺었다. 오리지널 쇼와 라이브 이벤트 제작, 광고 판매까지 포함된다. 버라이어티는 계약 규모가 최대 1억2,500만 달러라고 전했다. 플랫폼들이 대형 크리에이터를 자사 서비스 전반에 묶어 두려는 경쟁이 거세지고 있다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero, The Verge</span>
+<a href="https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">🤖 AI/기술</h2>
+<article class="article-card">
+<h3 class="article-title">New York Times sues Elon Musk&#x27;s SpaceX over Grok copyright infringement</h3>
+<p class="article-title-kr">뉴욕타임스, 스페이스X AI 부문 제소… &quot;그록이 기사를 그대로 읊는다&quot;</p>
+<p class="article-summary">뉴욕타임스가 스페이스X의 AI 사업부를 샌프란시스코 연방법원에 저작권 침해로 제소했다. 수백만 건의 기사를 허락 없이 써서 챗봇 그록을 학습·운영했고, 그록이 기사를 원문 그대로 읊거나 속보를 실시간으로 재구성한다는 주장이다. 수십억 달러의 손해배상과 함께 자사 기사로 학습한 그록 모델의 폐기를 요구했다. 뉴욕타임스는 이미 OpenAI·마이크로소프트·퍼플렉시티에도 비슷한 소송을 냈다.</p>
+<div class="article-meta">
+<span class="source">The Verge, Guardian, TechCrunch, Bloomberg, Ars Technica 다매체 보도</span>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Canva launches Cora, a new AI assistant, after layoffs and slowing growth</h3>
+<p class="article-title-kr">캔바, 해고·성장 둔화 뒤 AI 에이전트 &#x27;코라&#x27; 출시</p>
+<p class="article-summary">캔바가 플랫폼 전체를 오가며 디자인 작업을 하는 AI 에이전트 &#x27;코라&#x27;를 내놨다. 코라는 캔바의 포맷과 도구를 깊이 이해해 프레젠테이션, 문서, 시트, 웹사이트, 소셜미디어 게시물 등을 만든다. 테크크런치는 해고와 성장 둔화를 겪은 캔바가 이용자를 다시 끌어오려는 카드라고 짚었다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Featured, The Verge</span>
+<a href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">OpenAI claims breakthrough on century-old mathematics question</h3>
+<p class="article-title-kr">OpenAI &quot;100년 된 수학 난제 돌파&quot;… 매끄러운 4차원 푸앵카레 추측 반증 주장</p>
+<p class="article-summary">OpenAI가 매끄러운 4차원 푸앵카레 추측을 반증했다고 주장했다. 수학자들이 수십 년 동안 풀려고 해 온 미해결 문제다. 가디언은 AI의 도움으로 이론 수학에서 이어지고 있는 진전 가운데 가장 최근 사례라고 전했다.</p>
+<div class="article-meta">
+<span class="source">Guardian Hero</span>
+<a href="https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Nvidia&#x27;s secret deal with Beijing regulators helped Chinese AI labs catch up</h3>
+<p class="article-title-kr">엔비디아-中 규제당국 &#x27;비밀 합의&#x27;, 중국 AI 연구소 추격 도왔다</p>
+<p class="article-summary">딥시크가 엔비디아와 중국 정부 사이 비밀 합의의 적용을 받는 기술을 써서 2024년 프런티어 대형언어모델을 학습했다고 밝혔다. 블룸버그에 따르면 엔비디아는 2020년 이스라엘 멜라녹스를 인수할 때 회사 자원을 미국으로 옮기지 않겠다고 약속해 중국의 승인을 받았다고 팀 테터 법무총괄이 의원들에게 진술했다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Hero, Bloomberg</span>
+<a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">The AI hunting for Russia&#x27;s &#x27;shadow fleet&#x27; of oil tankers</h3>
+<p class="article-title-kr">러시아 &#x27;그림자 선단&#x27; 유조선을 쫓는 AI</p>
+<p class="article-summary">2022년 우크라이나 침공 이후 러시아의 &#x27;그림자 선단&#x27; 유조선들이 서방 제재를 피해 원유를 실어 날라 왔다. BBC는 이제 인공지능이 이 선단을 찾아내는 데 쓰이고 있다고 전했다.</p>
+<div class="article-meta">
+<span class="source">BBC Hero</span>
+<a href="https://bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Alibaba&#x27;s HappyWan model stretches AI video clips to 45 seconds, topping rivals</h3>
+<p class="article-title-kr">알리바바 &#x27;해피완&#x27;, AI 영상 길이 45초로 늘려 경쟁 모델 앞질러</p>
+<p class="article-summary">알리바바의 새 영상 생성 모델 &#x27;해피완&#x27;이 한 번에 만드는 AI 영상 길이를 45초로 늘렸다. 이전 모델 Wan 3.0보다 50% 길어진 것으로, 짧은 조각을 이어 붙이지 않고도 영상을 만들 수 있다고 SCMP가 전했다.</p>
+<div class="article-meta">
+<span class="source">SCMP Featured</span>
+<a href="https://scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">💰 경제/금융</h2>
+<article class="article-card">
+<h3 class="article-title">A Soldier Made $400,000 Betting on the Maduro Raid. Now He&#x27;s Going on Trial</h3>
+<p class="article-title-kr">마두로 급습에 베팅해 40만 달러 번 미군… 첫 예측시장 내부자거래 재판 시작</p>
+<p class="article-summary">1월 베네수엘라 마두로 대통령을 축출한 급습 작전에 참여한 특수부대원 개넌 켄 반 다이크가 작전 기밀을 이용해 폴리마켓에서 베팅한 혐의로 재판을 받기 시작했다. 그는 이 베팅으로 40만 달러를 번 것으로 알려졌다. 배심원단이 예측시장 베팅에 내부자거래 법을 적용할지 판단하는 첫 재판으로, 와이어드는 판결과 관계없이 이정표가 될 것이라고 평가했다.</p>
+<div class="article-meta">
+<span class="source">Wired Featured, Bloomberg</span>
+<a href="https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">The Fed is likely to raise interest rates on Dec. 9 — here&#x27;s what that means for borrowers</h3>
+<p class="article-title-kr">美 연준, 12월 9일 금리 인상 유력… &quot;봄에 한 번 더&quot; 관측도</p>
+<p class="article-summary">연준이 12월 회의에서 기준금리를 0.25%포인트 올릴 것으로 널리 예상된다. CNBC 설문 응답자 대부분은 케빈 워시 의장과 연준이 마주한 인플레이션 문제가 에너지에 그치지 않는다며 봄까지 한 차례 더 인상을 점쳤다. 크로스마크의 밥 돌은 블룸버그에 금리 인상 뒤 연말 랠리를 예상한다면서, AI 붐이 꺼질 가능성은 50% 아래로 봤다.</p>
+<div class="article-meta">
+<span class="source">CNBC, Bloomberg</span>
+<a href="https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC</h3>
+<p class="article-title-kr">엔비디아 칩 판매상들, 중국 규제 여파에 美 데이터센터 거래로 선회</p>
+<p class="article-summary">첨단 컴퓨팅 원격 접근을 겨냥한 미국의 새 규정에 AI 인프라 업계가 서둘러 적응하면서, 엔비디아 칩 판매상들이 미국 내 데이터센터 거래를 우선하고 있다고 소식통들이 CNBC에 전했다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured</span>
+<a href="https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">The &#x27;shared interest&#x27; problem for Europe and China against US chip restrictions</h3>
+<p class="article-title-kr">美 칩 규제 법안 앞 유럽·중국의 &#x27;공동 이해&#x27; 딜레마… 네덜란드, ASML 지키기 총력</p>
+<p class="article-summary">네덜란드 기술업계 단체가 미국의 칩 수출 규제 법안에 맞서 EU 차원의 공동 대응과 중국과의 대화를 요구했다. 단체는 중국과의 외교 채널을 열어 두고, 법안이 워싱턴에서 채택될 경우 베이징의 보복을 피하는 것이 목적이라고 밝혔다(SCMP). 블룸버그에 따르면 네덜란드 통상장관은 카타르 국빈방문에 동행하지 않고 워싱턴으로 가 ASML의 대중국 판매를 더 제한할 법안 저지에 나선다.</p>
+<div class="article-meta">
+<span class="source">SCMP Featured, Bloomberg</span>
+<a href="https://scmp.com/tech/policy/article/3377238/dutch-tech-group-calls-joint-eu-response-dialogue-china-block-us-match-act" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">📱 플랫폼/소셜</h2>
+<article class="article-card">
+<h3 class="article-title">UK social media ban for under-16s to start on 26 May</h3>
+<p class="article-title-kr">英 16세 미만 SNS 금지 내년 5월 26일 시행… 유튜브·인스타·틱톡 등 최대 200개 서비스</p>
+<p class="article-summary">영국 16세 미만 청소년의 소셜미디어 이용 금지가 내년 5월 26일 시작된다. 정부는 유튜브, 페이스북, 인스타그램, 스냅챗, 틱톡 등 약 200개 서비스가 기준에 해당할 수 있다고 추산했고, 가디언은 서로의 콘텐츠를 보며 무한 피드나 추천 알고리즘을 갖춘 서비스 최대 150곳이 대상이 될 수 있다고 전했다. 정부는 이를 아동 온라인 피해를 막는 &#x27;비상 브레이크&#x27;라고 불렀고, 블룸버그는 세계에서 가장 엄격한 수준이라고 평가했다.</p>
+<div class="article-meta">
+<span class="source">BBC, Guardian, Bloomberg 다매체 보도</span>
+<a href="https://www.bbc.co.uk/news/articles/c6ly59eq830po" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Roblox brings its AI game creation tool Build to the US</h3>
+<p class="article-title-kr">로블록스, AI 게임 제작 도구 &#x27;빌드&#x27; 미국 출시</p>
+<p class="article-summary">로블록스가 휴대폰에서 AI 프롬프트로 게임을 만드는 &#x27;빌드&#x27; 기능을 미국에 내놨다. 연령 인증을 마친 9세 이상 이용자가 쓸 수 있다. 회사는 지금까지 130만 명 넘는 이용자가 빌드로 30만 개 이상의 게임을 만들었다고 밝혔다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch, The Verge</span>
+<a href="https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Xbox brings GTA VI to Samsung&#x27;s smart TVs, no console required</h3>
+<p class="article-title-kr">엑스박스, 삼성 스마트TV에서 콘솔 없이 &#x27;GTA 6&#x27; 스트리밍</p>
+<p class="article-summary">마이크로소프트가 엑스박스 클라우드 게이밍의 GTA 6 제공 범위를 삼성 스마트TV로 넓혔다. 수백만 대의 삼성 스마트TV에서 엑스박스 원이나 시리즈 S/X 콘솔 없이 GTA 6를 스트리밍할 수 있다.</p>
+<div class="article-meta">
+<span class="source">The Verge Featured</span>
+<a href="https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">🔧 하드웨어/기타</h2>
+<article class="article-card">
+<h3 class="article-title">NASA&#x27;s First Roman Space Telescope Images Usher in New Era of Astronomy</h3>
+<p class="article-title-kr">NASA 로먼 우주망원경 첫 이미지 공개… &quot;천문학의 새 시대&quot;</p>
+<p class="article-summary">NASA가 지난 8월 발사한 낸시 그레이스 로먼 우주망원경의 첫 이미지 7장을 공개했다. 은하수 중심부를 담은 100억 화소 이미지와 용골자리 성운 복합체의 &#x27;10억 화소 이미지&#x27; 등이 포함됐다. 로먼은 외계행성과 암흑물질·암흑에너지를 연구한다. 와이어드는 일부 천문학자들이 이미지를 보고 눈물을 흘렸다고 전했다.</p>
+<div class="article-meta">
+<span class="source">Wired, The Verge, Ars Technica 다매체 보도</span>
+<a href="https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Laptops in 2026 are all about the haves and the have-nots</h3>
+<p class="article-title-kr">2026년 노트북은 &#x27;가진 자와 못 가진 자&#x27;… 램 대란이 가격 끌어올려</p>
+<p class="article-summary">더버지는 올해 노트북 시장을 결산하며 제조사와 칩 업체의 경쟁이 치열해 좋은 선택지가 어느 때보다 많았다고 평가했다. 반면 메모리 가격 급등, 이른바 &#x27;램 대란(RAMageddon)&#x27;이 PC 시장을 덮쳐 가격이 가파르게 올랐다고 짚었다.</p>
+<div class="article-meta">
+<span class="source">The Verge Hero</span>
+<a href="https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">U.S. State Department payment system hacked, shut down: NBC</h3>
+<p class="article-title-kr">美 국무부 해외 결제 시스템, 사이버공격으로 가동 중단</p>
+<p class="article-summary">미국 외교관의 해외 결제를 처리하는 국무부 시스템이 사이버공격을 받아 가동이 중단됐다고 NBC가 보도했다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured</span>
+<a href="https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Retail giant Woolworths and Australia Post hit by suspected cyber-attacks</h3>
+<p class="article-title-kr">호주 울워스·호주우정, 사이버공격 의심 사고… 500만 명 넘는 정보 영향</p>
+<p class="article-summary">호주 최대 유통업체 울워스와 호주우정(Australia Post)이 사이버공격으로 의심되는 사고를 겪었고, 500만 명 넘는 사람들의 데이터가 영향을 받았다. 울워스는 며칠 전 고객 1,400만 명의 정보가 담긴 데이터베이스가 침해됐다고 밝힌 데 이어 웹사이트도 멈췄다.</p>
+<div class="article-meta">
+<span class="source">BBC Featured</span>
+<a href="https://bbc.com/news/articles/ckn90q9y3geyo" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section picks-section">
+<h2 class="section-title">💎 Claude's Pick</h2>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">China Targets US AI Lead With New Humanoid Robot Export Controls</h3>
+<p class="article-title-kr">中, 휴머노이드 로봇 수출통제로 美 AI 우위에 맞불</p>
+<p class="article-summary">미국이 최첨단 칩 수출을 조이는 사이, 중국은 자국 최고 수준의 로보틱스 기술에 빗장을 걸기 시작했다고 블룸버그가 전했다. 칩에 이어 로봇이 미·중 기술 경쟁의 새 수출통제 품목으로 떠오르는 신호다.</p>
+<p class="pick-reason">선정 이유: 규제/정책 변화 초기 신호 + 대중 수출통제 흐름의 연장선 · 반도체·하드웨어 공급망, AI 인프라</p>
+<div class="article-meta">
+<span class="source">Bloomberg</span>
+<a href="https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">ClickHouse in Talks for $25 Billion Value With Goldman-Led Round</h3>
+<p class="article-title-kr">데이터베이스 기업 클릭하우스, 기업가치 250억 달러 투자 유치 협상</p>
+<p class="article-summary">클릭하우스가 기업가치 약 250억 달러로 새 투자 유치를 협상하고 있다고 블룸버그가 소식통을 인용해 전했다. 골드만삭스 성장주 투자 부문이 투자를 이끌 예정이며, 데이터베이스 기술에 대한 투자자 수요를 보여주는 최근 사례다.</p>
+<p class="pick-reason">선정 이유: 신생 기업 + 투자자 반향, 시장 재평가 · 데이터/자동화, 투자 관점 변화</p>
+<div class="article-meta">
+<span class="source">Bloomberg</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Jane Street Invests an Additional $3 Billion in CoreWeave</h3>
+<p class="article-title-kr">제인스트리트, 코어위브에 30억 달러 추가 투자</p>
+<p class="article-summary">제인스트리트가 AI 클라우드 기업 코어위브에 30억 달러를 추가로 투자했다. 코어위브는 이 자금이 내년 말까지 밀린 주문(백로그)을 처리하는 데 쓰일 것이라고 밝혔다. 네오클라우드 투자 축소 전망이 나오는 가운데 나온 대형 자금 조달이다.</p>
+<p class="pick-reason">선정 이유: 대기업 조용한 움직임 + 규모 · AI/기술 인프라, 투자 관점 의미 있는 변화</p>
+<div class="article-meta">
+<span class="source">Bloomberg</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<footer>
+<p>Jae's Briefing | AI·기술·반도체 외신 브리핑</p>
+<p>기사 25건 | 섹션 6개 | Pick 3건 | 어제에 이어 3줄</p>
+<p><a href="https://hong4137.github.io/briefing">홈으로</a> · <a href="https://hong4137.github.io/briefing/archive">아카이브</a></p>
+</footer>
+</div>
+</body>
+</html>
