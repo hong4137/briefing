@@ -1,4 +1,5 @@
 import os
+import html
 import json
 import re
 
@@ -13,10 +14,10 @@ def get_title_from_html(file_path):
             content = f.read()
             match = re.search(r'<title>(.*?)</title>', content, re.IGNORECASE)
             if match:
-                return match.group(1).replace("Jae's Briefing - ", "").strip()
+                return html.unescape(match.group(1)).replace("Jae's Briefing - ", "").strip()
             match_h1 = re.search(r'<h1>(.*?)</h1>', content, re.IGNORECASE)
             if match_h1:
-                return match_h1.group(1).strip()
+                return html.unescape(match_h1.group(1)).strip()
     except Exception as e:
         print(f"Error reading {file_path}: {e}")
     return "제목 없음"
