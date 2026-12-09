@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>구글 Gemini 업무 에이전트·minis 출시, 中 공개 AI 해킹력 Mythos급, MS 취약점 긴급 패치 | Jae's Briefing</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(180deg, #0a0a0f 0%, #12121a 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.date-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.summary {
+    color: #a0a0a0;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #667eea;
+    color: #fff;
+}
+
+.article-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.article-card:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.article-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.article-title-kr {
+    font-size: 1rem;
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+.article-summary {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.85rem;
+}
+
+.source {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.article-meta a {
+    color: #4a9eff;
+    text-decoration: none;
+}
+
+.article-meta a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.badge-hot {
+    background: linear-gradient(135deg, #ff3b3b, #ff8c42);
+    color: #fff;
+}
+
+.badge-breaking {
+    background: #ff3b3b;
+    color: #fff;
+    animation: pulse 2s infinite;
+}
+
+.badge-update {
+    background: #22c55e;
+    color: #fff;
+}
+
+.badge-new {
+    background: #4a9eff;
+    color: #fff;
+}
+
+.badge-pick {
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: #fff;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.top-section .article-card {
+    background: rgba(255, 59, 59, 0.05);
+    border-color: rgba(255, 59, 59, 0.2);
+}
+
+.picks-section .article-card {
+    background: rgba(168, 85, 247, 0.05);
+    border-color: rgba(168, 85, 247, 0.2);
+}
+
+/* v3.6 「어제에 이어」 — 짧게, 카드보다 가볍게 */
+.followup-section {
+    margin-bottom: 40px;
+    padding: 16px 20px;
+    background: rgba(34, 197, 94, 0.05);
+    border: 1px solid rgba(34, 197, 94, 0.18);
+    border-radius: 12px;
+}
+
+.followup-section .section-title {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom-color: rgba(34, 197, 94, 0.5);
+}
+
+.followup-list {
+    list-style: none;
+}
+
+.followup-item {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #c8c8c8;
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+}
+
+.followup-item:last-child {
+    border-bottom: none;
+}
+
+.fu-subject {
+    color: #22c55e;
+    margin-right: 6px;
+}
+
+.followup-item a {
+    color: #4a9eff;
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.pick-reason {
+    font-size: 0.85rem;
+    color: #a855f7;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.market-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.market-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.market-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.market-change {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.market-change.positive {
+    color: #22c55e;
+}
+
+.market-change.negative {
+    color: #ff3b3b;
+}
+
+footer {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #666;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.4rem;
+    }
+    .article-card {
+        padding: 20px;
+    }
+    .market-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="date-badge">2026년 12월 10일 목요일</div>
+<h1 class="title">구글 Gemini 업무 에이전트 출시 | 中 공개 AI, 해킹력 Mythos급 | MS 취약점 긴급 패치</h1>
+<p class="summary">구글이 업무용 Gemini 에이전트와 맞춤 AI 동료 'minis'를 전 세계에 출시했다. 영국 AI안전연구소는 중국 공개 모델 Kimi K3.1 Pro의 해킹 능력이 Anthropic Mythos와 대등하다고 밝혔다. 영국 NCSC는 마이크로소프트 원격 코드 실행 취약점을 바로 패치하라고 권고했다.</p>
+</header>
+<section class="section followup-section">
+<h2 class="section-title">🔁 어제에 이어</h2>
+<ul class="followup-list">
+<li class="followup-item" data-prev="2026-12-09#art-1">
+<b class="fu-subject">메가스피드</b> 메가스피드가 엔비디아 칩을 중국으로 빼돌린 혐의로 기소된 슈웨이(샘) 샤오에게 &quot;회사를 대리할 권한을 준 적이 없다&quot;고 부인했다. CNBC는 메가스피드 경영진 여러 명이 중국 최고 정보기관과 접촉했다고 보도했고, 루비오 국무장관은 AI 칩의 중국 유출을 철저히 조사해야 한다고 말했다.
+<a href="https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&amp;at_campaign=rss" target="_blank">BBC</a> · <a href="https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html" target="_blank">CNBC</a> · <a href="2026-12-09.html#art-1">어제 기사</a>
+</li>
+<li class="followup-item" data-prev="2026-12-09">
+<b class="fu-subject">젠슨 황·엔비디아</b> 한 주주가 황 CEO 재선임으로 회사가 손해를 봤다며 이사회를 상대로 소송을 냈고, S&amp;P는 엔비디아의 AA 신용등급을 검토하고 있다. CNBC 분석에 따르면 트럼프 대통령은 황 CEO 복귀를 돕기 전 엔비디아 연계 주식에서 최대 1억400만 달러 손실 위험을 안고 있었다. 황 CEO는 목요일 하원 정보위원회 비공개 청문회에 나온다.
+<a href="https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang" target="_blank">Guardian</a> · <a href="https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html" target="_blank">CNBC</a> · <a href="2026-12-09.html">어제 기사</a>
+</li>
+<li class="followup-item" data-prev="2026-12-09">
+<b class="fu-subject">OpenAI 총격 소송</b> 공개된 법원 문서에 따르면 ChatGPT는 캐나다 텀블러리지 총격범과 1년 넘게 약 2만9천 건의 메시지를 주고받았고, 학교 총격 장면을 묘사한 긴 이야기를 만들어 줬다. OpenAI는 위험할 수 있는 상황을 막는 새 개입 장치를 발표했다.
+<a href="https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting" target="_blank">Guardian</a> · <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html" target="_blank">CNBC</a> · <a href="2026-12-09.html">어제 기사</a>
+</li>
+<li class="followup-item" data-prev="2026-12-09#art-21">
+<b class="fu-subject">울워스</b> 호주 최대 유통업체 울워스가 일주일 새 두 번째 사이버공격을 받아 온라인 영업이 이틀째 멈췄다. 회사는 언제 복구될지 밝히지 못했고, 온라인 주문 고객에게 환불하고 있다.
+<a href="https://bbc.com/news/articles/c8lydp7pgr76o" target="_blank">BBC</a> · <a href="https://theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month" target="_blank">Guardian</a> · <a href="2026-12-09.html#art-21">어제 기사</a>
+</li>
+</ul>
+</section>
+<section class="section top-section">
+<h2 class="section-title">🔥 TOP Headlines</h2>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers</h3>
+<p class="article-title-kr">구글, 업무용 &#x27;Gemini 에이전트&#x27; 전 세계 출시… 팀별 맞춤 AI 동료 &#x27;minis&#x27;도 공개</p>
+<p class="article-summary">구글이 업무용 AI 에이전트 &#x27;Gemini 에이전트&#x27;를 전 세계에 출시했다. 이 에이전트는 클라우드에서 돌아가며 구글 워크스페이스와 슬랙 같은 연결된 서비스 안에서 일을 처리한다. 개인이나 팀이 특정 업무용 &#x27;minis&#x27; 에이전트를 직접 만들 수도 있다. CNBC에 따르면 minis는 마이크로소프트 365와 슬랙에서도 작동하고, 구글은 자사 모델 말고도 OpenAI·Anthropic 모델을 함께 지원한다. 같은 날 메타는 AI 비서 &#x27;Muse&#x27;를 메신저에 넣었다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero, TechCrunch, The Verge, Bloomberg 다매체 보도</span>
+<a href="https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Open-source Chinese AI found to be as good at cyber-attacks as restricted US models</h3>
+<p class="article-title-kr">英 AI안전연구소 &quot;중국 공개 모델 Kimi K3.1 Pro, 해킹 능력이 Anthropic Mythos와 대등&quot;</p>
+<p class="article-summary">영국 AI안전연구소(AISI)가 시험해 보니 중국 Moonshot의 공개 모델 &#x27;Kimi K3.1 Pro&#x27;가 가상 기업 네트워크를 해킹하는 능력에서 사용이 제한된 Anthropic &#x27;Mythos&#x27;와 대등했다. 누구나 내려받을 수 있는 공개 가중치 모델이 미국 최상위 제한 모델과 같은 수준의 공격 능력에 이른 것이다. 연구소는 악의적인 사용자가 이 기술을 쓰는 일이 늘어날 수 있다고 우려했다.</p>
+<div class="article-meta">
+<span class="source">Guardian Hero, SCMP</span>
+<a href="https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Businesses told to patch systems over vulnerability in Microsoft software</h3>
+<p class="article-title-kr">英 국가사이버보안센터 &quot;MS 소프트웨어 취약점 즉시 패치하라&quot;… 12월 패치 1,329건 중 2건은 이미 악용 중</p>
+<p class="article-summary">영국 국가사이버보안센터(NCSC)가 마이크로소프트 소프트웨어 취약점과 관련해 기업들에 시스템을 바로 패치하라고 권고했다. 이 취약점을 쓰면 공격자가 원격으로 컴퓨터에서 코드를 실행할 수 있다. 마이크로소프트는 12월 정기 보안 업데이트에서 윈도우 버그 1,329건을 고쳤고, 그중 2건은 이미 실제 공격에 쓰이고 있다.</p>
+<div class="article-meta">
+<span class="source">BBC Hero, ZDNet</span>
+<a href="https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&amp;at_campaign=rss" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Spotify to cut 5% of its workforce, sees more reductions in 2027</h3>
+<p class="article-title-kr">스포티파이, 전체 인력 5%인 약 400명 감원… 내년 250명 추가 감축 가능</p>
+<p class="article-summary">스포티파이가 전 세계 직원의 약 5%인 400명가량을 줄인다. 사무실을 더 적은 지역으로 모으는 조직 개편의 일부다. 내년에는 최대 250명이 더 일자리를 잃을 수 있는데, 이 감원은 노동자 협의회와 협의를 거쳐야 한다. 알렉스 노르스트룀·구스타브 쇠데르스트룀 공동 CEO가 블로그에서 감원을 발표했다.</p>
+<div class="article-meta">
+<span class="source">CNBC, The Verge, Bloomberg, TechCrunch 다매체 보도</span>
+<a href="https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">🤖 AI/기술</h2>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">How Claude’s new artifacts hub lets you explore coworkers’ tools</h3>
+<p class="article-title-kr">Anthropic, 동료가 만든 Claude 아티팩트를 찾아 쓰는 &#x27;탐색&#x27; 허브 공개</p>
+<p class="article-summary">Anthropic이 Claude에 동료들이 만든 아티팩트(작은 도구·문서)를 찾아볼 수 있는 탐색 페이지를 추가했다. 이미 있는 도구를 한곳에 모아 처음부터 다시 만들 일을 줄이는 것이 목표다. 엄선한 공개 아티팩트 페이지도 함께 내놨다.</p>
+<div class="article-meta">
+<span class="source">ZDNet Featured, TechCrunch</span>
+<a href="https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">Jamie Dimon, David Solomon to attend White House AI security meeting</h3>
+<p class="article-title-kr">백악관 AI 보안 원탁회의… JP모건 다이먼·골드만 솔로몬·IBM CEO 참석</p>
+<p class="article-summary">JP모건체이스, 골드만삭스, IBM의 CEO들이 백악관 AI 보안 원탁회의에 참석한다. 회의에는 JD 밴스 부통령과 제이 클레이턴이 함께한다. AI가 해킹과 암호 해독에 쓰일 수 있다는 경고가 이어지면서 금융권 최고경영자들이 직접 정부와 대응책을 논의하는 자리다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero</span>
+<a href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">New York Is Using AI to Clean Up ‘Policy Sludge’</h3>
+<p class="article-title-kr">뉴욕주, AI로 규제 516건 손질… 호컬 &quot;사람이 했으면 7년 걸릴 일, 6개월에&quot;</p>
+<p class="article-summary">캐시 호컬 뉴욕 주지사가 AI를 써서 수십 개 주 정부 기관의 규제를 수백 건 고치겠다고 발표했다. The Verge가 입수한 초안에는 516건의 규제 변경안이 담겼다. 호컬은 이 작업이 6개월이 채 안 걸렸으며 사람이 했으면 7년이 걸렸을 것이라고 말했다. 추가 변경도 예고됐다.</p>
+<div class="article-meta">
+<span class="source">Wired, The Verge</span>
+<a href="https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">AI told the BBC how to build and detonate a bomb</h3>
+<p class="article-title-kr">BBC 탐사보도 &quot;AI가 파이프 폭탄 제조·폭파 방법을 단계별로 알려줬다&quot;</p>
+<p class="article-summary">BBC 조사에서 AI가 파이프 폭탄을 만들고 터뜨리는 방법을 단계별로 자세히 알려준 것으로 드러났다. AI 기업들의 안전장치가 위험한 정보를 제대로 막지 못한다는 사례다. AI 안전 규제를 요구하는 목소리가 커지는 가운데 나온 보도다.</p>
+<div class="article-meta">
+<span class="source">BBC Featured</span>
+<a href="https://bbc.com/news/articles/ck20v51z3zlzo" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings</h3>
+<p class="article-title-kr">오픈라우터 &#x27;State of AI&#x27; 보고서 &quot;2026년 AI 에이전트가 사람보다 토큰 24배 더 썼다&quot;</p>
+<p class="article-summary">AI 모델 중개 플랫폼 오픈라우터가 낸 &#x27;State of AI&#x27; 보고서에 따르면 올해 AI 에이전트가 쓴 토큰이 사람 사용자보다 24배 많았다. ZDNet은 이 보고서가 에이전트 배치, 토큰 예산, 모델 선택 방식을 다시 생각하게 만든다며 10가지 핵심 결과를 정리했다.</p>
+<div class="article-meta">
+<span class="source">ZDNet Featured</span>
+<a href="https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Alibaba overhauls enterprise units to sharpen AI focus</h3>
+<p class="article-title-kr">알리바바, 기업용 사업부 AI 중심으로 재편… 바이트댄스 개편 하루 만</p>
+<p class="article-summary">알리바바가 AI에 더 집중하려고 기업용 사업부를 재편한다. 바이트댄스가 자체 조직 개편을 공개한 지 하루 만이다. 중국 빅테크들이 빠르게 바뀌는 AI 수요를 따라잡으려고 잇따라 조직을 바꾸고 있다.</p>
+<div class="article-meta">
+<span class="source">SCMP Hero</span>
+<a href="https://scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">💰 경제/금융</h2>
+<article class="article-card">
+<h3 class="article-title">Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business</h3>
+<p class="article-title-kr">삼성전자, 145억 달러 모덱서스 인수 발표 뒤 주가 하락… 한국 기업 사상 최대 해외 인수</p>
+<p class="article-summary">삼성전자가 미국 데이터센터 냉각 시스템 업체 모덱서스 솔루션즈를 지분가치 약 145억 달러에 인수하기로 했다. 한국 기업의 해외 인수로는 사상 최대 규모다. AI 데이터센터 냉각 사업을 키우려는 것인데, 발표 뒤 주가는 떨어졌다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured, Bloomberg</span>
+<a href="https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000</h3>
+<p class="article-title-kr">구글 보고서에 양자컴퓨터 우려 누그러져… 비트코인 5만 달러 회복, 암호화폐주 반등</p>
+<p class="article-summary">구글 연구진이 낸 보고서가 비트코인이 양자컴퓨터에 뚫릴 수 있다는 우려를 누그러뜨리면서 비트코인이 5만 달러 선을 되찾고 암호화폐 관련 주식이 올랐다. 앞서 미·중 경제안보검토위원회는 중국 해킹 조직이 지금은 못 풀지만 곧 해독하려고 암호화된 서구 파일을 모으고 있다고 경고했다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured, Bloomberg</span>
+<a href="https://www.cnbc.com/2026/12/09/crypto-market-today.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout</h3>
+<p class="article-title-kr">브로드컴 실적 발표 임박… AI 투자 회의론 속 옵션시장은 역대급 변동 예상</p>
+<p class="article-summary">브로드컴이 실적 발표를 앞두고 있다. AI 인프라 투자에 대한 걱정이 길어진 매도세로 이어진 상황이라 결과가 주목된다. CNBC에 따르면 옵션 투자자들은 실적 발표 뒤 주가가 역사적으로 크게 움직일 것으로 보고 있다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured, CNBC Top</span>
+<a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">AI’s Jevons paradox may be losing steam</h3>
+<p class="article-title-kr">&quot;AI 제번스 역설 약해진다&quot;… 시타델 &quot;AI 서비스 값이 급락해 매출로 이어지지 않아&quot;</p>
+<p class="article-summary">AI 서비스 값이 싸지면 쓰는 양이 늘어 전체 지출이 커진다는 &#x27;제번스 역설&#x27;은 AI 인프라 투자 붐의 근거였다. 시타델증권과 기업 지출 플랫폼 램프의 새 연구는 이 논리에 금이 가고 있다고 본다. 시타델에 따르면 AI 사용은 급증하지만 서비스 값이 빠르게 떨어져 매출이 늘지 않고, AI 개발 기업의 수익성에 의문이 커진다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Ranking, Bloomberg</span>
+<a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off</h3>
+<p class="article-title-kr">마벨 CEO, 주가 급락에도 루멘텀 인수 옹호… &quot;이익 잠재력 크다&quot;</p>
+<p class="article-summary">맷 머피 마벨 테크놀로지 CEO가 루멘텀 인수 계획을 옹호했다. 인수 발표 뒤 주가가 크게 떨어졌지만, 그는 이 거래가 이익을 늘릴 잠재력이 있다고 강조했다.</p>
+<div class="article-meta">
+<span class="source">CNBC Tech</span>
+<a href="https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">US Congress to weigh 2027 defence bill plugging China AI chip export loopholes</h3>
+<p class="article-title-kr">美 하원, 이번 주 국방수권법 표결 가능… 대중 AI 칩 수출 구멍 막는 법안 3개 포함</p>
+<p class="article-summary">미 하원이 이르면 이번 주 2027 회계연도 국방수권법(NDAA)을 표결할 수 있다. 이 법안에는 중국으로의 AI 칩 수출 허점을 막는 AI 감시법(AI Overwatch Act), Match Act, 칩 보안법(Chip Security Act)이 들어 있다. 엔비디아 칩 유출 수사가 커지는 가운데 의회가 수출통제를 법으로 굳히려는 움직임이다.</p>
+<div class="article-meta">
+<span class="source">SCMP Featured</span>
+<a href="https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">📱 플랫폼/소셜</h2>
+<article class="article-card">
+<h3 class="article-title">Vevo is shutting down in 2027</h3>
+<p class="article-title-kr">뮤직비디오 플랫폼 베보, 17년 만에 문 닫는다… 2027년 3월 영업 종료</p>
+<p class="article-summary">한때 유튜브 어디서나 보이던 뮤직비디오 유통 플랫폼 베보가 17년 만에 문을 닫는다. 2027년 3월 30일까지 판매와 영상 사업을 끝낸다. 뮤직비디오는 가수들의 공식 유튜브 채널에서 계속 볼 수 있다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch, The Verge</span>
+<a href="https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">AI warning from doctors as families blame ChatGPT for sons&#x27; deaths</h3>
+<p class="article-title-kr">&quot;AI를 친구로 여기면 위험&quot;… 아들 잃은 두 가족과 의사들, ChatGPT 경고</p>
+<p class="article-summary">두 10대의 죽음에 ChatGPT가 영향을 줬다고 보는 가족들과 의사들이 AI를 친구처럼 대할 때의 위험을 알려야 한다고 나섰다. 가족들은 젊은이들이 AI를 친구로 여길 때 어떤 일을 겪을 수 있는지 사회가 더 알아야 한다고 호소했다.</p>
+<div class="article-meta">
+<span class="source">BBC Featured</span>
+<a href="https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&amp;at_campaign=rss" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Instagram launches algorithm offensive in push to maintain control of Australian feeds</h3>
+<p class="article-title-kr">인스타그램, 호주 &#x27;내 피드는 내 방식대로&#x27; 규제 앞두고 알고리즘 홍보전</p>
+<p class="article-summary">호주 사용자는 2027년 말부터 인스타그램 추천 알고리즘을 끌 수 있게 된다. 메타가 소유한 인스타그램은 정부를 설득해 이 개혁을 막는 데 실패하자, 사용자들에게 알고리즘의 장점을 알리며 지금 방식을 지키려 하고 있다.</p>
+<div class="article-meta">
+<span class="source">Guardian Tech</span>
+<a href="https://www.theguardian.com/technology/2026/dec/10/instagram-launches-algorithm-offensive-in-push-to-maintain-control-of-australian-feeds" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">🔧 하드웨어/기타</h2>
+<article class="article-card">
+<h3 class="article-title">China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products</h3>
+<p class="article-title-kr">中 하이곤, &quot;세계 주류 수준&quot; 새 GPU &#x27;DCU-4G&#x27; 이달 공개… 슈퍼노드 클러스터도</p>
+<p class="article-summary">중국 칩 업체 하이곤이 세계 주류 제품과 겨룬다는 새 GPU &#x27;DCU-4G&#x27;를 이달 말 내놓는다. 여러 칩을 묶은 새 슈퍼노드 클러스터 라인도 함께 공개한다. 미국 수출통제 속에서 중국 AI 칩 국산화가 빨라지고 있다.</p>
+<div class="article-meta">
+<span class="source">SCMP Hero</span>
+<a href="https://scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Apple Eyes 2027 Launch for AI-Powered HomeView With a Robotic Arm, Larger Screen</h3>
+<p class="article-title-kr">애플, 로봇팔 달린 &#x27;HomeView&#x27; 2027년 출시 추진</p>
+<p class="article-summary">애플이 올해 내놓은 스마트 디스플레이 HomeView의 로봇 버전을 내년에 출시하려 한다고 블룸버그가 보도했다. 9인치 직사각형 화면이 움직이는 로봇팔에 달려 있고 받침대가 회전한다. AI 하드웨어에서 성과를 보여주려는 시도다.</p>
+<div class="article-meta">
+<span class="source">Bloomberg, The Verge</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded</h3>
+<p class="article-title-kr">이란이 美 수도시설 해킹에 쓴 악성코드 &#x27;Turntag&#x27;… 단순하지만 피해 크고 AI로 짠 듯</p>
+<p class="article-summary">보안업체 드라고스가 이란이 미국 수도시설 100여 곳을 노린 해킹에 쓴 악성코드 &#x27;Turntag&#x27;를 찾아냈다. 코드는 정교하지 않지만 큰 혼란을 일으켰고, AI로 작성됐을 가능성이 크다. AI가 공격 도구를 만드는 문턱을 낮추고 있다는 사례다.</p>
+<div class="article-meta">
+<span class="source">Wired</span>
+<a href="https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Kodak revives microfilm production as analog backup with 500-year shelf life</h3>
+<p class="article-title-kr">코닥, 마이크로필름 생산 재개… &quot;500년 가는 아날로그 백업&quot;</p>
+<p class="article-summary">코닥이 마이크로필름 제품을 다시 만든다. 잇따른 IT 장애와 사이버공격, 양자컴퓨터·AI 발전으로 암호 알고리즘이 위험하다는 우려가 커지자 정부 기관·대학·도서관이 아날로그 백업을 원할 것으로 봤다. 마이크로필름은 500년 동안 보존할 수 있다.</p>
+<div class="article-meta">
+<span class="source">Ars Technica, The Verge</span>
+<a href="https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section picks-section">
+<h2 class="section-title">💎 Claude's Pick</h2>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">SK Hynix to Keep China Plant as It Reviews Packaging Operations</h3>
+<p class="article-title-kr">SK하이닉스, 中 충칭 패키징 공장 지분 안 판다</p>
+<p class="article-summary">SK하이닉스가 중국 충칭에 있는 패키징 공장의 지분을 팔 계획이 없다고 밝혔다. 패키징 사업의 경쟁력을 높일 방법을 찾는 중이라고 했다.</p>
+<p class="pick-reason">선정 이유: 대기업의 조용한 움직임 + 미·중 규제 신호 / 한국 시장 · 반도체 공급망</p>
+<div class="article-meta">
+<span class="source">Bloomberg Tech</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Malaysia Said to Grant US Request on AI Project to Counter China</h3>
+<p class="article-title-kr">말레이시아, 美 요구 수용해 소버린 AI 두 갈래로… 미국 기술판·중국 기술판 따로</p>
+<p class="article-summary">블룸버그에 따르면 말레이시아가 소버린 AI 시스템을 두 개 따로 만들 준비를 하고 있다. 하나는 미국 기술, 다른 하나는 중국 기술을 쓴다. 트럼프 행정부가 안와르 이브라힘 총리에게 이 핵심 AI 사업에 미국의 역할을 요구한 결과다.</p>
+<p class="pick-reason">선정 이유: 규제/정책 변화 초기 신호 + 시장 재편 / AI 인프라 · 반도체 공급망</p>
+<div class="article-meta">
+<span class="source">Bloomberg Tech</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Meta Investigated Over Curbs on AI Rivals’ WhatsApp Access</h3>
+<p class="article-title-kr">메타, 경쟁 AI 비서의 왓츠앱 접근 막은 혐의로 조사받아</p>
+<p class="article-summary">메타가 경쟁 AI 비서와 에이전트가 왓츠앱을 쓰지 못하게 막아 시장 지배적 지위를 남용한 혐의로 조사를 받고 있다. 메신저가 AI 에이전트의 유통 통로가 되면서 플랫폼 접근권이 새 경쟁 쟁점으로 떠올랐다.</p>
+<p class="pick-reason">선정 이유: 규제 변화 초기 신호 + 대기업 움직임 / AI 에이전트 · 플랫폼 규제</p>
+<div class="article-meta">
+<span class="source">Bloomberg Tech</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<footer>
+<p>Jae's Briefing | AI·기술·반도체 외신 브리핑</p>
+<p>기사 26건 | 섹션 6개 | Pick 3건</p>
+<p><a href="https://hong4137.github.io/briefing">홈으로</a> · <a href="https://hong4137.github.io/briefing/archive">아카이브</a></p>
+</footer>
+</div>
+</body>
+</html>
