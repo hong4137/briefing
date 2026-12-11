@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 자금 불안에 세계 기술주 급락 | OpenAI GPT-6.3 Astra 공개 | &#x27;GTA VI&#x27; 올해의 게임 | Jae's Briefing</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(180deg, #0a0a0f 0%, #12121a 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.date-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.summary {
+    color: #a0a0a0;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #667eea;
+    color: #fff;
+}
+
+.article-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.article-card:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.article-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.article-title-kr {
+    font-size: 1rem;
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+.article-summary {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.85rem;
+}
+
+.source {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.article-meta a {
+    color: #4a9eff;
+    text-decoration: none;
+}
+
+.article-meta a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.badge-hot {
+    background: linear-gradient(135deg, #ff3b3b, #ff8c42);
+    color: #fff;
+}
+
+.badge-breaking {
+    background: #ff3b3b;
+    color: #fff;
+    animation: pulse 2s infinite;
+}
+
+.badge-update {
+    background: #22c55e;
+    color: #fff;
+}
+
+.badge-new {
+    background: #4a9eff;
+    color: #fff;
+}
+
+.badge-pick {
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: #fff;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.top-section .article-card {
+    background: rgba(255, 59, 59, 0.05);
+    border-color: rgba(255, 59, 59, 0.2);
+}
+
+.picks-section .article-card {
+    background: rgba(168, 85, 247, 0.05);
+    border-color: rgba(168, 85, 247, 0.2);
+}
+
+/* v3.6 「어제에 이어」 — 짧게, 카드보다 가볍게 */
+.followup-section {
+    margin-bottom: 40px;
+    padding: 16px 20px;
+    background: rgba(34, 197, 94, 0.05);
+    border: 1px solid rgba(34, 197, 94, 0.18);
+    border-radius: 12px;
+}
+
+.followup-section .section-title {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom-color: rgba(34, 197, 94, 0.5);
+}
+
+.followup-list {
+    list-style: none;
+}
+
+.followup-item {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #c8c8c8;
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+}
+
+.followup-item:last-child {
+    border-bottom: none;
+}
+
+.fu-subject {
+    color: #22c55e;
+    margin-right: 6px;
+}
+
+.followup-item a {
+    color: #4a9eff;
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.pick-reason {
+    font-size: 0.85rem;
+    color: #a855f7;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.market-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.market-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.market-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.market-change {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.market-change.positive {
+    color: #22c55e;
+}
+
+.market-change.negative {
+    color: #ff3b3b;
+}
+
+footer {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #666;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.4rem;
+    }
+    .article-card {
+        padding: 20px;
+    }
+    .market-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="date-badge">2026년 12월 12일 토요일</div>
+<h1 class="title">AI 자금 불안에 세계 기술주 급락 | OpenAI GPT-6.3 Astra 공개 | &#x27;GTA VI&#x27; 올해의 게임</h1>
+<p class="summary">AI 인프라 자금 조달 우려에 나스닥100이 하루 3% 넘게 빠지는 등 세계 기술주가 함께 떨어졌다. OpenAI는 전작 혹평 한 달 만에 영상·음성을 직접 이해하는 GPT-6.3 Astra를 내놓았다. &#x27;GTA VI&#x27;는 게임 어워드에서 올해의 게임 등 8개 부문을 휩쓸었다.</p>
+</header>
+<section class="section followup-section">
+<h2 class="section-title">🔁 어제에 이어</h2>
+<ul class="followup-list">
+<li class="followup-item" data-prev="2026-12-11">
+<b class="fu-subject">엔비디아·젠슨 황</b> 황 CEO 복귀로 올랐던 엔비디아 주가 상승분이 3주도 안 돼 모두 사라졌다. 하원 정보위의 비공개 증언 뒤 팻 팰런 의원은 &quot;속이 뒤집힌다&quot;, 조시 고트하이머 의원은 &quot;국가보다 현금&quot;이라고 비판했다. 빌 게이츠는 트럼프 대통령이 황 복귀를 밀어붙인 것을 &#x27;매우 이례적&#x27;이라고 했다.
+<a href="https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html" target="_blank">CNBC</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-11/bill-gates-criticizes-unusual-trump-push-to-reinstate-huang" target="_blank">Bloomberg</a> · <a href="2026-12-11.html">어제 기사</a>
+</li>
+<li class="followup-item" data-prev="2026-12-11">
+<b class="fu-subject">호주 사이버공격</b> 가디언이 입수한 내부 문서를 보면 울워스 해킹은 알려진 것보다 훨씬 커서 매장 CCTV와 조리 식품 점검 시스템까지 영향을 받았다. 온라인 쇼핑 중단 나흘째 울워스 시가총액은 36억 호주달러(23억 달러)가 사라졌다. 호주 정부는 &#x27;AI를 손에 쥔 범죄 조직&#x27;을 배후로 지목했다.
+<a href="https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff" target="_blank">Guardian</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-10/woolworths-hack-erases-2-3-billion-in-value-as-crisis-drags-on" target="_blank">Bloomberg</a> · <a href="2026-12-11.html">어제 기사</a>
+</li>
+</ul>
+</section>
+<section class="section top-section">
+<h2 class="section-title">🔥 TOP Headlines</h2>
+<article class="article-card">
+    <span class="badge badge-hot">HOT</span>
+    <h3 class="article-title">Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters</h3>
+    <p class="article-title-kr">AI 투자 자금줄 불안에 세계 기술주 동반 급락… 나스닥100 하루 3% 넘게 빠져</p>
+    <p class="article-summary">AI 인프라 구축 자금을 어떻게 댈지에 대한 우려가 커지면서 목요일 나스닥100 지수가 3% 넘게 떨어졌고, 금요일에도 선물이 1.2% 더 밀렸다. 홍콩 항셍지수도 2주 만의 최저로 내려앉았다. 미국의 추가 금리 인상 전망과 데이터센터 사업 지연이 함께 짐이 됐다. 같은 날 신용평가사 KBRA는 2029년까지 3년 동안 AI 붐을 위해 전 세계에서 1조9천억 달러의 빚이 생길 것으로 내다봤다. 공매도 투자자 짐 체이노스는 &#x27;AI 수혜주&#x27;를 자처한 기업 중 다수가 결국 &#x27;AI 피해자&#x27;로 드러날 것이라고 경고했다.</p>
+    <div class="article-meta">
+        <span class="source">SCMP Hero, Bloomberg, CNBC 다매체 보도</span>
+        <a href="https://scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-hot">HOT</span>
+    <h3 class="article-title">OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model</h3>
+    <p class="article-title-kr">OpenAI, GPT-6.3 Astra 공개… 영상·음성 직접 이해, 전작 혹평 한 달 만에</p>
+    <p class="article-summary">OpenAI가 새 주력 모델 GPT-6.3 Astra를 내놓았다. 사용자들을 실망시켰던 GPT-6.2 Astra를 낸 지 약 한 달 만이다. 더버지에 따르면 이번 모델은 처음으로 영상과 음성을 바로 처리한다. 지금까지는 도구를 써서 움직임과 소리를 정지 이미지와 녹취록으로 바꾼 뒤에 읽었다. OpenAI는 GPT-6.3 Astra가 전작보다 더 효율적이라고 설명했다.</p>
+    <div class="article-meta">
+        <span class="source">CNBC Hero, The Verge, Bloomberg 다매체 보도</span>
+        <a href="https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-hot">HOT</span>
+    <h3 class="article-title">‘GTA VI’ Wins Game of the Year Because of Course It Does</h3>
+    <p class="article-title-kr">&#x27;GTA VI&#x27;, 게임 어워드 2026 올해의 게임… 8개 부문 휩쓸어</p>
+    <p class="article-summary">락스타게임스의 &#x27;GTA VI&#x27;가 게임 어워드 2026에서 올해의 게임을 비롯해 8개 부문을 차지했다. 와이어드는 역대 가장 큰 비디오게임이 업계 최고상을 받은 것은 놀랄 일이 아니라고 평했다. 영국 개발작 &#x27;스타워즈: 갤럭틱 레이서&#x27;는 스포츠·레이싱 부문을 받았다. 시상식에서는 &#x27;바이오쇼크&#x27; 신작 &#x27;메멘토 모리&#x27; 등 새 예고편이 공개됐다.</p>
+    <div class="article-meta">
+        <span class="source">Wired, Guardian, The Verge, Bloomberg 다매체 보도</span>
+        <a href="https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-hot">HOT</span>
+    <h3 class="article-title">Microsoft issues emergency Windows patch to business users after ‘active exploitation’</h3>
+    <p class="article-title-kr">MS, 윈도 서버 긴급 보안 패치… &#x27;NemesIIS&#x27; 공격에 수천 곳 이미 피해</p>
+    <p class="article-summary">마이크로소프트가 실제 공격에 쓰이고 있는 윈도 인터넷 정보 서비스(IIS)의 두 번째 보안 결함을 막는 긴급 패치를 기업 사용자에게 내놓았다. 이 결함을 쓰면 원격으로 코드를 심을 수 있다. 아르스테크니카에 따르면 수십 개 공격 집단이 &#x27;NemesIIS&#x27; 공격 도구로 이 결함을 대거 노리고 있고, 이미 수천 개 조직이 뚫렸다. 피해 사실을 모르는 곳도 많을 것으로 보인다. 영국 국가사이버보안센터(NCSC)는 기업들에 시스템을 바로 패치하라고 권고했다.</p>
+    <div class="article-meta">
+        <span class="source">ZDNet, BBC, Ars Technica 다매체 보도</span>
+        <a href="https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-hot">HOT</span>
+    <h3 class="article-title">SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</h3>
+    <p class="article-title-kr">스페이스X, 소음 소송 걸린 데이터센터에 20m 장벽… 가스터빈 오염은 우주에서도 보여</p>
+    <p class="article-summary">스페이스X가 소음 피해 소송에 휘말린 콜로서스 데이터센터 둘레에 높이 64피트(약 20m)짜리 벽을 세우고 있다. 같은 날 가디언은 머스크의 테네시주 AI 데이터센터에 전력을 대는 천연가스 터빈들이 우주에서도 보일 만큼 큰 대기오염 띠를 만든다는 MIT 연구진의 연구 결과를 전했다. 회사는 이 터빈들이 &#x27;이동식 오염원&#x27;이라고 주장해 규제를 피해 왔다.</p>
+    <div class="article-meta">
+        <span class="source">TechCrunch Hero, Guardian</span>
+        <a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-hot">HOT</span>
+    <h3 class="article-title">Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics</h3>
+    <p class="article-title-kr">구독 해지 도와준다던 로켓머니, 정작 자기 해지는 15단계… FTC에 2,750만 달러 합의</p>
+    <p class="article-summary">구독 해지를 대신해 주는 앱 로켓머니가 미국 연방거래위원회(FTC)의 기만 영업 혐의 제기에 2,750만 달러를 내기로 합의했다. FTC는 로켓머니가 자사 구독을 해지하려는 사용자를 최대 15개 화면이나 거치게 했다고 봤다. 연방 판사가 합의를 승인해야 소비자 환불이 시작된다.</p>
+    <div class="article-meta">
+        <span class="source">ZDNet Hero, TechCrunch</span>
+        <a href="https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+</section>
+<section class="section ai-section">
+<h2 class="section-title">🤖 AI/기술</h2>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Meta’s Muse personal AI agent has promise – at a privacy price</h3>
+    <p class="article-title-kr">메타 개인 AI 에이전트 &#x27;뮤즈&#x27; 홍콩 출시… 어도비·허브스팟 등 업무 앱도 연결</p>
+    <p class="article-summary">메타의 개인 AI 에이전트 &#x27;뮤즈&#x27;가 목요일 홍콩에서 출시됐다. 현지 맛집 앱 오픈라이스와 여행 앱 클룩, 배달 앱 키타와 연동된다. SCMP는 직접 써 본 뒤 쓸모는 있지만 그만큼 개인정보를 내줘야 한다고 평가했다. 테크크런치에 따르면 뮤즈는 쇼피파이·슬랙에 이어 어도비, 에어테이블, 거스토, 허브스팟, 제로, 젠데스크와도 연결된다.</p>
+    <div class="article-meta">
+        <span class="source">SCMP Featured, TechCrunch</span>
+        <a href="https://scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">AI agent Instinct rolls out its own app ahead of WhatsApp removal</h3>
+    <p class="article-title-kr">아이메시지 AI 비서 &#x27;인스팅트&#x27;, 왓츠앱 퇴출 앞두고 단독 앱·안드로이드로 확장</p>
+    <p class="article-summary">애플 아이메시지 안에서 쓰는 개인 AI 비서로 인기를 끈 인스팅트가 처음으로 단독 앱을 낸다. 구글과 손잡고 RCS를 통해 구글 메시지에서도 따로 앱을 깔지 않고 쓸 수 있게 했다. 도어대시와 판당고 주문도 지원한다. 테크크런치에 따르면 인스팅트와 트윈 같은 AI 에이전트 스타트업들이 왓츠앱에서 밀려나고 있다.</p>
+    <div class="article-meta">
+        <span class="source">TechCrunch Featured, Bloomberg</span>
+        <a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Anthropic co-founder Tom Brown is giving kids a piece of the AI boom</h3>
+    <p class="article-title-kr">Anthropic 공동창업자 톰 브라운, 미국 어린이 약 2천만 명에게 자사 주식 기부</p>
+    <p class="article-summary">Anthropic 공동창업자 톰 브라운이 &#x27;트럼프 계좌&#x27;를 통해 미국 어린이 약 2천만 명에게 Anthropic 주식을 나눠 주기로 했다. 테크크런치에 따르면 2022년부터 2026년 사이에 태어난 미국 어린이는 모두 Anthropic 주식을 받게 된다.</p>
+    <div class="article-meta">
+        <span class="source">TechCrunch Featured, CNBC</span>
+        <a href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Google engineer resigns over ‘reckless pace of AI development’</h3>
+    <p class="article-title-kr">14년 근무 구글 엔지니어 공개 사직… &quot;AI 무기 금지 원칙 버리고 무모한 속도&quot;</p>
+    <p class="article-summary">구글에서 14년 일한 엔지니어 제프 클링너가 공개적으로 사직했다. 그는 구글이 AI 무기를 만들지 않겠다던 원칙을 버린 것과 &#x27;무모한 AI 개발 속도&#x27;를 사직 이유로 들었다.</p>
+    <div class="article-meta">
+        <span class="source">TechCrunch Hero</span>
+        <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">OpenAI opens first China subsidiary as it builds out hardware ambitions</h3>
+    <p class="article-title-kr">OpenAI, 중국 본토에 첫 법인 설립… 하드웨어·공급망 겨냥</p>
+    <p class="article-summary">OpenAI가 중국 본토에 첫 자회사를 세웠다고 SCMP가 보도했다. 새 법인은 하드웨어와 공급망 업무를 맡는다. AI 기기를 만들려는 OpenAI가 중국 제조망을 직접 챙기려는 움직임으로 풀이된다. ChatGPT는 여전히 중국에서 서비스되지 않는다.</p>
+    <div class="article-meta">
+        <span class="source">SCMP Featured</span>
+        <a href="https://scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">China’s AI sector pushes back on US ‘know your customer’ bill for open models</h3>
+    <p class="article-title-kr">美 &#x27;오픈 모델 고객확인&#x27; 법안에 중국 AI 업계 반발</p>
+    <p class="article-summary">미국 의회에서 추진되는 오픈 AI 모델 &#x27;고객확인(KYC)&#x27; 법안에 중국 AI 업계가 반발하고 있다고 SCMP가 전했다. 법안이 통과되면 오픈 모델 이용자를 확인하는 의무가 생겨, 오픈소스 모델을 앞세워 온 중국 AI 기업들에 부담이 될 수 있다.</p>
+    <div class="article-meta">
+        <span class="source">SCMP Featured</span>
+        <a href="https://scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+</section>
+<section class="section econ-section">
+<h2 class="section-title">💰 경제/금융</h2>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups</h3>
+    <p class="article-title-kr">넷플릭스, 아마존·폭스 제치고 2030·2034 월드컵 美 중계권… 약 38억 달러</p>
+    <p class="article-summary">넷플릭스가 아마존과 폭스-유니비전을 제치고 2030년과 2034년 FIFA 남자 월드컵의 미국 중계권을 따냈다. CNBC에 따르면 두 대회 입찰가는 약 38억 달러다. 블룸버그는 35억~40억 달러로 전했다. 스트리밍 업체가 최대 스포츠 행사 중계권을 가져가면서 TV 방송사 중심이던 스포츠 중계 시장의 무게가 옮겨 가고 있다.</p>
+    <div class="article-meta">
+        <span class="source">CNBC, Bloomberg, The Verge 다매체 보도</span>
+        <a href="https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">SpaceX-inspired heat pump startup raises $320M to cool data centers</h3>
+    <p class="article-title-kr">데이터센터 냉각 스타트업 카르만, 3억2천만 달러 유치… 기업가치 16억 달러</p>
+    <p class="article-summary">데이터센터 냉각 장비를 만드는 카르만 인더스트리가 제인스트리트가 참여한 투자에서 3억2천만 달러를 모았다. 기업가치는 16억 달러로 뛰었다. 회사 측은 스페이스X 엔진 기술에서 착안한 히트펌프 장비 하나가 열 10메가와트를 옮길 수 있고, 일반 냉각기 5대를 대신하면서 전력은 10% 덜 쓴다고 주장한다.</p>
+    <div class="article-meta">
+        <span class="source">TechCrunch Featured, Bloomberg</span>
+        <a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Forward-deployed engineers: The six-figure AI job companies can’t fill</h3>
+    <p class="article-title-kr">기업에 AI 심어 주는 &#x27;현장 배치 엔지니어&#x27; 품귀… 英 평균 연봉 10만 파운드 넘어</p>
+    <p class="article-summary">기업 현장에 들어가 AI 도입을 돕는 &#x27;현장 배치 엔지니어(FDE)&#x27; 수요가 공급을 크게 웃돌고 있다고 CNBC가 보도했다. 영국에서 이 직군의 평균 연봉은 10만 파운드(약 13만500달러)를 넘는다.</p>
+    <div class="article-meta">
+        <span class="source">CNBC Tech Hero</span>
+        <a href="https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+</section>
+<section class="section security-section">
+<h2 class="section-title">🛡️ 사이버보안</h2>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">After outcry, Chamberlain decides it doesn’t own your data</h3>
+    <p class="article-title-kr">차고문 업체 체임벌린, &#x27;영상 AI 학습&#x27; 약관 반발에 철회</p>
+    <p class="article-summary">차고문 개폐기 업체 체임벌린이 myQ 서비스 약관을 다시 고쳤다. 내년 1월 6일 시행 예정이던 새 약관은 사용자 카메라 영상 등에 대해 회사가 &#x27;취소할 수 없는&#x27; 권리를 갖고 AI 학습에도 쓸 수 있게 했다. 반발이 커지자 회사가 물러섰다. 더버지에 따르면 AI 학습 활용은 사용자가 직접 동의하는 방식으로 바뀐다.</p>
+    <div class="article-meta">
+        <span class="source">The Verge Featured, Ars Technica</span>
+        <a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider</h3>
+    <p class="article-title-kr">운용자산 7,850억 달러 프린시펄, 보안 사고로 시스템 중단… 아멕스·맥코믹 직원 퇴직연금 접속 막혀</p>
+    <p class="article-summary">운용자산 7,850억 달러 규모의 보험사 프린시펄 파이낸셜이 지난주 보안 사고를 겪은 뒤 일부 시스템을 내렸다. 이 때문에 아메리칸익스프레스와 맥코믹 등 여러 기업 직원들이 401(k) 퇴직연금 계좌에 들어가지 못하고 있다. 회사들은 직원들에게 장애가 계속되고 있다고 공지했다.</p>
+    <div class="article-meta">
+        <span class="source">CNBC, Bloomberg</span>
+        <a href="https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Allstate’s website is down again, while agents complain of continued outages</h3>
+    <p class="article-title-kr">美 보험사 올스테이트 웹사이트 또 다운… 설계사 내부 시스템도 장애 계속</p>
+    <p class="article-summary">미국 보험사 올스테이트의 웹사이트가 다시 멈췄다. 테크크런치에 따르면 설계사들은 내부 소프트웨어도 여전히 장애를 겪고 있다고 말했다.</p>
+    <div class="article-meta">
+        <span class="source">TechCrunch Featured</span>
+        <a href="https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+</section>
+<section class="section hw-section">
+<h2 class="section-title">🔧 하드웨어/기타</h2>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">China’s use of RISC-V chips to triple as edge AI applications grow</h3>
+    <p class="article-title-kr">中 RISC-V 칩 사용량 3배로… 엣지 AI가 성장 이끈다</p>
+    <p class="article-summary">로열티 없는 개방형 반도체 설계 RISC-V를 쓴 칩의 중국 내 사용량이 세 배로 늘어날 것이라고 SCMP가 보도했다. 한 전문가는 AI 연산 수요가 데이터센터에서 로봇 같은 사용자 기기로 옮겨 가면서 성장이 이뤄질 것이라고 말했다.</p>
+    <div class="article-meta">
+        <span class="source">SCMP Hero</span>
+        <a href="https://scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Who wins a place on China’s C929? For Comac, supplier quality beats origin</h3>
+    <p class="article-title-kr">中 코맥 C929 광폭동체기 공급망 경쟁… &quot;국적보다 품질&quot;</p>
+    <p class="article-summary">중국 국영 항공기 제조사 코맥의 차세대 광폭동체 여객기 C929 사업에 국내외 부품업체들이 뛰어들고 있다. C919 때 탈락했던 업체들도 포함된다. SCMP에 따르면 코맥은 공급업체의 국적보다 품질을 먼저 보겠다는 입장이다.</p>
+    <div class="article-meta">
+        <span class="source">SCMP Hero</span>
+        <a href="https://scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-new">NEW</span>
+    <h3 class="article-title">Can sodium-ion batteries recharge CATL? First storage deliveries begin</h3>
+    <p class="article-title-kr">CATL, 나트륨이온 배터리 에너지저장 첫 납품… 리튬이온 둔화 돌파구 될까</p>
+    <p class="article-summary">중국 배터리 업체 CATL이 나트륨이온 배터리로 만든 에너지저장장치(ESS)를 처음 납품하기 시작했다. 경쟁이 거세지고 공급과잉 우려가 커지는 가운데 리튬이온 배터리 둔화를 메울 카드로 삼으려는 것이다.</p>
+    <div class="article-meta">
+        <span class="source">SCMP Featured</span>
+        <a href="https://scmp.com/business/china-evs/article/3377672/can-sodium-ion-batteries-recharge-catl-first-storage-deliveries-begin?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+</section>
+<section class="section picks-section">
+<h2 class="section-title">💎 Claude's Pick</h2>
+<article class="article-card">
+    <span class="badge badge-pick">PICK</span>
+    <h3 class="article-title">US to Impose Export Curbs on Technology in Quantum Computing</h3>
+    <p class="article-title-kr">美, 양자컴퓨팅 소프트웨어·장비 수출 통제</p>
+    <p class="article-summary">트럼프 행정부가 양자컴퓨팅에 필요한 소프트웨어와 장비에 수출 제한을 건다고 블룸버그가 보도했다. 정부는 국가안보 우려를 이유로 들었다. 양자컴퓨팅은 지정학적 기술 경쟁의 새 초점이 되고 있다.</p>
+    <p class="pick-reason">선정 이유: 규제/정책 변화 초기 신호 + 첨단 기술 공급망 통제 확대 (반도체·하드웨어 공급망·한국 시장 연관)</p>
+    <div class="article-meta">
+        <span class="source">Bloomberg</span>
+        <a href="https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-pick">PICK</span>
+    <h3 class="article-title">Most Data Centers Planned for Texas Don’t Yet Have Customers</h3>
+    <p class="article-title-kr">텍사스 데이터센터 계획 3분의 2, 아직 고객 없어</p>
+    <p class="article-summary">텍사스 전력망 운영기관에 따르면 전력망 연결을 신청한 데이터센터 프로젝트의 3분의 2가 아직 입주 고객을 확보하지 못했다. 텍사스주는 앞서 그레그 애벗 주지사의 감사 지시에 따라 AI 관련 개발 18건을 미뤘다. AI 인프라 증설 속도가 생각만큼 빠르지 않을 수 있다는 신호다.</p>
+    <p class="pick-reason">선정 이유: 시장 재평가 신호 + 대형 인프라 투자의 수요 불확실성 (AI/기술 인프라·투자 관점)</p>
+    <div class="article-meta">
+        <span class="source">Bloomberg</span>
+        <a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+<article class="article-card">
+    <span class="badge badge-pick">PICK</span>
+    <h3 class="article-title">China Drafts AI Rules Barring Humanoid Robots From Forming Emotional Bonds</h3>
+    <p class="article-title-kr">中, 휴머노이드 로봇의 &#x27;정서적 유대&#x27; 금지 규정 초안</p>
+    <p class="article-summary">중국이 휴머노이드 로봇이 사람과 정서적 유대를 맺지 못하게 하는 AI 규정 초안을 마련했다. 외로운 사람이 로봇에 지나치게 기대는 일을 막으려는 로봇 표준이다.</p>
+    <p class="pick-reason">선정 이유: 규제/정책 변화 초기 신호 + 로봇 산업 첫 규범 (데이터/자동화·AI 산업)</p>
+    <div class="article-meta">
+        <span class="source">Bloomberg</span>
+        <a href="https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds" target="_blank">원문 보기 →</a>
+    </div>
+</article>
+</section>
+<footer>
+<p>Jae's Briefing | AI·기술·반도체 외신 브리핑</p>
+<p>기사 24건 | 섹션 6개 | Pick 3건 | 어제에 이어 2줄</p>
+<p><a href="https://hong4137.github.io/briefing">홈으로</a> · <a href="https://hong4137.github.io/briefing/archive">아카이브</a></p>
+</footer>
+</div>
+</body>
+</html>
