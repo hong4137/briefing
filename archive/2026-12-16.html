@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>젠슨 황 스캔들·엔비디아 中 칩 출하 중단·테슬라 FSD EU 승인 | Jae's Briefing</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(180deg, #0a0a0f 0%, #12121a 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.date-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.summary {
+    color: #a0a0a0;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #667eea;
+    color: #fff;
+}
+
+.article-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.article-card:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.article-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.article-title-kr {
+    font-size: 1rem;
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+.article-summary {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.85rem;
+}
+
+.source {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.article-meta a {
+    color: #4a9eff;
+    text-decoration: none;
+}
+
+.article-meta a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.badge-hot {
+    background: linear-gradient(135deg, #ff3b3b, #ff8c42);
+    color: #fff;
+}
+
+.badge-breaking {
+    background: #ff3b3b;
+    color: #fff;
+    animation: pulse 2s infinite;
+}
+
+.badge-update {
+    background: #22c55e;
+    color: #fff;
+}
+
+.badge-new {
+    background: #4a9eff;
+    color: #fff;
+}
+
+.badge-pick {
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: #fff;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.top-section .article-card {
+    background: rgba(255, 59, 59, 0.05);
+    border-color: rgba(255, 59, 59, 0.2);
+}
+
+.picks-section .article-card {
+    background: rgba(168, 85, 247, 0.05);
+    border-color: rgba(168, 85, 247, 0.2);
+}
+
+/* v3.6 「어제에 이어」 — 짧게, 카드보다 가볍게 */
+.followup-section {
+    margin-bottom: 40px;
+    padding: 16px 20px;
+    background: rgba(34, 197, 94, 0.05);
+    border: 1px solid rgba(34, 197, 94, 0.18);
+    border-radius: 12px;
+}
+
+.followup-section .section-title {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom-color: rgba(34, 197, 94, 0.5);
+}
+
+.followup-list {
+    list-style: none;
+}
+
+.followup-item {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #c8c8c8;
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+}
+
+.followup-item:last-child {
+    border-bottom: none;
+}
+
+.fu-subject {
+    color: #22c55e;
+    margin-right: 6px;
+}
+
+.followup-item a {
+    color: #4a9eff;
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.pick-reason {
+    font-size: 0.85rem;
+    color: #a855f7;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.market-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.market-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.market-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.market-change {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.market-change.positive {
+    color: #22c55e;
+}
+
+.market-change.negative {
+    color: #ff3b3b;
+}
+
+footer {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #666;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.4rem;
+    }
+    .article-card {
+        padding: 20px;
+    }
+    .market-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="date-badge">2026년 12월 16일 수요일</div>
+<h1 class="title">젠슨 황 스캔들 확산 | 엔비디아 中 칩 출하 중단 | 테슬라 FSD EU 승인</h1>
+<p class="summary">엔비디아가 이중고에 빠졌다. 젠슨 황 CEO의 비공개 청문회 출석 뒤 주가는 복귀 이후 상승분을 모두 반납했고, 수출이 허용된 AI 칩 4종의 중국 출하까지 멈췄다. 테슬라는 FSD를 &#x27;보조 주행&#x27;으로 이름 바꿔 EU 27개국 승인을 받았고, Anthropic 공동창업자는 &quot;인간이 AI를 못 따라가는 시점이 시작됐다&quot;고 말했다. 영국은 공공 서비스 전반에 AI를 심는 10년 계획을, 세인즈버리·메트라이프 등은 잇단 해킹 피해를 발표했다.</p>
+</header>
+
+<section class="section followup-section">
+<h2 class="section-title">🔁 어제에 이어</h2>
+<ul class="followup-list">
+<li class="followup-item" data-prev="2026-12-15#art-5"><b class="fu-subject">오라클</b> 실적 다음 날 주가가 10% 뛰었고, 회사는 2030년까지 AI 증설 자금이 &quot;모두 확보됐다&quot;며 MS가 해지한 대형 계약분 GPU는 곧바로 다른 고객에게 팔았다고 밝혔다. <a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" target="_blank">원문</a> · <a href="https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html" target="_blank">원문2</a> · <a href="2026-12-15.html#art-5">어제 기사</a></li>
+<li class="followup-item" data-prev="2026-12-15#art-17"><b class="fu-subject">美 정부기관 AI 해킹</b> 피해가 NASA 등 81개 기관으로 늘었고, 보안업체들은 해커가 오픈소스 AI 도구로 MS 웹서버 취약점을 파고들어 13시간 만에 자격증명을 빼낸 것으로 본다. <a href="https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/" target="_blank">원문</a> · <a href="2026-12-15.html#art-17">어제 기사</a></li>
+<li class="followup-item" data-prev="2026-12-15#art-2"><b class="fu-subject">G20 AI</b> 공동성명 각주에 &#x27;미국 의장국을 존중해&#x27; AI를 트럼프식 표현인 &#x27;슈퍼 인텔리전스&#x27;로 부른다는 문구가 들어갔고, 카니 캐나다 총리는 글로벌 AI 감시기구 창설을, 버넘 英 총리는 &quot;위험한 AI 사고가 몇 주 앞일 수 있다&quot;고 경고했다. <a href="https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us" target="_blank">원문</a> · <a href="2026-12-15.html#art-2">어제 기사</a></li>
+</ul>
+</section>
+<section class="section top-section">
+<h2 class="section-title">🔥 TOP Headlines</h2>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Nvidia CEO Jensen Huang departs following a closed-door hearing before the House intelligence committee</h3>
+<p class="article-title-kr">젠슨 황 스캔들 확산… 엔비디아 주가, CEO 복귀 이후 상승분 전부 반납</p>
+<p class="article-summary">젠슨 황 엔비디아 CEO가 하원 정보위원회 비공개 청문회에 출석한 뒤, 트럼프 대통령의 G20 만찬에 불참했다. 엔비디아 주가는 3.1% 내린 123.62달러로 2025년 5월 이후 최저 종가를 기록하며 황의 CEO 복귀 발표 이후 오른 몫을 모두 잃었다. 와이어드는 엔비디아와 트럼프 행정부가 어떻게 중국행 불법 칩 유통망을 키워 왔는지 짚었고, 블룸버그는 엔비디아 칩 밀수 혐의를 받는 업체의 고객 중에 알리바바 임원이 지배하는 상하이 회사가 있었다고 보도했다. 시장에서는 엔비디아가 2027년 매출 성장 전망을 75%에서 55~60%로 낮춰야 바닥을 찾을 수 있다는 주문까지 나왔다.</p>
+<div class="article-meta">
+<span class="source">SCMP Featured, CNBC, Wired, BBC, Bloomberg 다매체 보도</span>
+<a href="https://scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Nvidia reportedly pauses AI chip shipments to China</h3>
+<p class="article-title-kr">엔비디아, 中 수출 허용된 AI칩 4종 출하도 멈췄다</p>
+<p class="article-summary">엔비디아가 현행 미국 수출 규제상 판매가 허용된 AI 칩까지 포함해 중국행 출하를 일부 중단한 것으로 전해졌다. SCMP는 소식통을 인용해 중단 대상이 4개 모델이라고 보도했다. 트럼프 대통령이 G20 폐막 만찬에서 시진핑 주석을 맞는 가운데, 칩 수출 통제가 미·중 회담의 핵심 변수로 떠올랐다. 중국에서는 하이곤(Hygon)이 새 GPU를 내놓고, 노무라는 화웨이 어센드 칩 급증으로 중국 AI 지출이 국산으로 빠르게 옮겨갈 것으로 내다봤다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Hero, SCMP, Bloomberg 다매체 보도</span>
+<a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Tesla shares rise as Musk&#x27;s EV maker gets EU approval for assisted driving system</h3>
+<p class="article-title-kr">테슬라 FSD, EU 27개국 승인… 유럽선 &#x27;보조 주행&#x27;으로 이름 바꿔</p>
+<p class="article-summary">EU 회원국들이 테슬라의 운전 보조 시스템을 승인하는 표결을 통과시켜, EU 전역 출시를 가로막던 규제 장벽이 걷혔다. 테슬라 주가는 소식에 올랐다. 미국에서 &#x27;FSD(감독형)&#x27;로 팔리는 이 기능은 유럽에서 &#x27;보조 주행(Assisted Driving)&#x27;이라는 더 정직한 이름을 달았다. 테슬라는 영국 출시를 향한 긍정적 진전이라고 밝혔지만 시민단체는 안전 우려를 제기했다. 테크크런치는 이번 승인이 머스크의 1조 달러 보상안 목표 달성에도 도움이 될 수 있다고 짚었다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured, Wired, BBC, The Verge, TechCrunch 다매체 보도</span>
+<a href="https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Point at which humans can no longer keep pace with AI has begun, Anthropic says</h3>
+<p class="article-title-kr">Anthropic 공동창업자 &quot;인간이 AI를 못 따라가는 시점, 이미 시작됐다&quot;</p>
+<p class="article-summary">Anthropic 공동창업자 잭 클라크가 AI 업계가 오래 예고해 온 이른바 &#x27;특이점&#x27;이 진행 중이라고 BBC에 밝혔다. 다리오 아모데이 CEO는 CBS 인터뷰에서 AI 모델이 어떻게 작동하는지 &quot;우리도 모른다&quot;며 &quot;다리를 설계하기보다 식물을 기르는 쪽에 가깝다&quot;고 말했다. 아모데이는 동시에 현재 Anthropic 모델 가운데 공개하기에 너무 위험한 것은 없다고 했고, 독재 국가가 AI를 해킹·대량 감시·군사 지배에 쓸 수 있다며 미국이 중국을 앞서야 한다고 강조했다.</p>
+<div class="article-meta">
+<span class="source">BBC Hero, Bloomberg</span>
+<a href="https://bbc.com/news/articles/cq1436k00yvlo" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Burnham plans to embed AI across UK public services and economy</h3>
+<p class="article-title-kr">버넘 英 총리, NHS·학교·지자체에 AI 심는 10년 계획</p>
+<p class="article-summary">앤디 버넘 영국 총리가 NHS·학교·지방정부 등 공공 서비스와 경제 전반에 AI를 폭넓게 도입하는 10년 계획을 내놨다. 계획에는 인간의 감독을 보장하는 장치도 담겼다. 토니 블레어 전 총리는 &quot;데이터센터 없는 AI는 석탄 없는 산업혁명&quot;이라며 데이터센터를 더 지어야 한다고 했고, 노벨상 수상자인 데미스 허사비스 구글 딥마인드 CEO는 총리실에 국방 분야 AI 활용 확대를 촉구했다.</p>
+<div class="article-meta">
+<span class="source">Guardian Hero, BBC</span>
+<a href="https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">🤖 AI/기술</h2>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million</h3>
+<p class="article-title-kr">AI 보안 테스트 스타트업 이레귤러, 2억 달러 유치… 기업가치 3배 15억 달러</p>
+<p class="article-summary">OpenAI·Anthropic의 &#x27;폭주 에이전트&#x27; 사례 시험에 관여해 온 이스라엘 스타트업 이레귤러(Irregular)가 2억 달러를 투자받았다. 블룸버그에 따르면 기업가치는 3배 넘게 뛴 15억 달러다. 창업 3년 차인 이 회사는 AI 기업들의 보안 테스트를 맡고 있으며, AI 기반 사이버공격 우려와 세계적인 안전 규제 흐름 속에 큰 시장이 열리고 있다고 보고 있다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured, Bloomberg</span>
+<a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">&#x27;Completely solved&#x27;: Chinese student&#x27;s AI breakthrough claim sparks furore</h3>
+<p class="article-title-kr">&quot;완전히 풀었다&quot;… 中 대학생의 피지컬 AI 난제 해결 주장에 논란</p>
+<p class="article-summary">중국 학생 쑨쥔한(Sun Junhan)이 피지컬 AI의 핵심 난제를 &quot;완전히 해결했다&quot;고 주장하며 온라인에서 화제가 됐다. 주장은 빠르게 퍼졌지만 검증되지 않은 성과라는 반론도 거세게 일었다. 중국 AI 업계의 과열된 &#x27;돌파구&#x27; 경쟁과 검증 문화를 둘러싼 논쟁으로 번지고 있다.</p>
+<div class="article-meta">
+<span class="source">SCMP Hero</span>
+<a href="https://scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">OpenAI&#x27;s Altman, Brockman try to shape DC&#x27;s AI regulation push</h3>
+<p class="article-title-kr">알트먼·브록먼, 워싱턴 AI 규제 판 짜기 나서… &#x27;연방 AI 전담 기관&#x27; 띄워</p>
+<p class="article-summary">샘 알트먼 OpenAI CEO와 그렉 브록먼 사장이 워싱턴에서 AI 안전 기준에 대한 구상을 내놓고, AI를 전담하는 새 연방 기관 신설 가능성을 제시한다. G20에서 각국 정상의 AI 경고가 쏟아진 가운데 의회의 규제 논의를 OpenAI에 유리한 방향으로 이끌려는 행보로 풀이된다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero</span>
+<a href="https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">Google&#x27;s Lyria 4 lays out a song&#x27;s structure before generating it</h3>
+<p class="article-title-kr">구글 음악 AI &#x27;Lyria 4&#x27;… 곡 구조부터 설계하고 생성</p>
+<p class="article-summary">구글 딥마인드가 음악 생성 AI 최신판 Lyria 4를 공개했다. 곡을 만들기 전에 인트로·빌드업·벌스·코러스·브리지·아웃트로 구성과 BPM, 악기 편성, 스타일, 가사를 담은 개요부터 짠다. 구글은 창작자가 결과물을 더 세밀하게 조정할 수 있는 &#x27;창작 통제력&#x27;을 강조했다.</p>
+<div class="article-meta">
+<span class="source">The Verge, Ars Technica</span>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">💰 경제/금융</h2>
+<article class="article-card">
+
+<h3 class="article-title">State AGs sue to block federal rule governing sports betting on prediction markets</h3>
+<p class="article-title-kr">24개 주 검찰총장, 예측시장 스포츠 베팅 허용 연방 규칙에 소송</p>
+<p class="article-summary">뉴욕·오하이오 등 24개 주 검찰총장이 칼시·폴리마켓 같은 예측시장에서 스포츠 베팅을 허용하는 연방 규칙을 막아 달라며 소송을 냈다. 상품선물거래위원회(CFTC)가 이달 초 확정한 규칙이다. 주정부들은 &quot;예측시장 규제기관이 법을 고쳐 스포츠 도박을 장악할 수는 없다&quot;며 트럼프 행정부의 &#x27;불법적 권한 장악&#x27;이라고 주장했다.</p>
+<div class="article-meta">
+<span class="source">The Verge, CNBC, Ars Technica 다매체 보도</span>
+<a href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading</h3>
+<p class="article-title-kr">코인베이스, 美 고객에 주식 &#x27;무기한 선물&#x27; 출시… 24시간 거래 겨냥</p>
+<p class="article-summary">코인베이스가 미국 고객을 대상으로 주식 무기한 선물(perpetual futures)을 상장했다. JP모건·맥도날드·버크셔 해서웨이·엔비디아·애플 등 55개 종목이다. 만기 없는 암호화폐식 파생상품을 주식으로 넓혀 24시간 거래 체계로 나아가려는 행보다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero</span>
+<a href="https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says</h3>
+<p class="article-title-kr">JP모건 &quot;AI 인프라 지출, 2027년 정점 찍고 정체&quot;… 월가 &#x27;AI 거래&#x27; 균열</p>
+<p class="article-summary">JP모건 글로벌 M&amp;A 대표 찰리 부케르트는 AI 인프라 지출이 2027년 &#x27;최고 속도&#x27;에 이른 뒤 제약이 쌓이며 정체할 것이라고 내다봤다. JP모건 프라이빗뱅크의 애비 요더는 AI 거래가 4년 만에 &#x27;걸림돌&#x27;에 섰다면서도 매도세는 다소 과하다고 평가했다. PGIM은 연준 긴축이 효과를 내기 시작하면서 AI 거래의 &#x27;약한 고리&#x27;들이 부도 위험에 놓였다고 경고했다. AI 거래 의구심은 미 국채 수요를 끌어올리고 있다.</p>
+<div class="article-meta">
+<span class="source">CNBC, Bloomberg</span>
+<a href="https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">📱 플랫폼/소셜</h2>
+<article class="article-card">
+
+<h3 class="article-title">UK&#x27;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</h3>
+<p class="article-title-kr">英 경쟁당국, 메타에 &#x27;왓츠앱에 경쟁 AI 에이전트 허용하라&#x27; 임시 명령</p>
+<p class="article-summary">영국 경쟁시장청(CMA)이 메타에 경쟁사 AI 에이전트의 왓츠앱 이용을 허용하라는 임시 명령을 내렸다. 왓츠앱이 AI 에이전트 &#x27;인스팅트(Instinct)&#x27;를 차단한 데 따른 조치로, 시장 지배력 남용 조사를 시작한 지 일주일도 안 돼 나왔다. 명령은 조사가 진행되는 동안 유지된다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Featured, Bloomberg</span>
+<a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">Xbox walks back profanity suspensions over GTA 6 achievement</h3>
+<p class="article-title-kr">엑스박스, GTA6 업적 &#x27;욕설 신고&#x27;로 내린 계정 정지 철회</p>
+<p class="article-summary">마이크로소프트가 GTA6의 장난스러운 업적 이름 때문에 욕설로 신고당해 계정이 정지된 엑스박스 이용자들의 정지를 철회했다. 트롤들이 엑스박스의 자동 모더레이션을 악용해 대량 신고를 넣은 탓이다. 마이크로소프트는 다수 이용자를 &#x27;잘못 정지한&#x27; 문제를 바로잡았다고 밝혔다.</p>
+<div class="article-meta">
+<span class="source">The Verge Ranking, Ars Technica</span>
+<a href="https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">Wikimedia says its hardware costs have &#x27;tripled,&#x27; and AI bot traffic isn&#x27;t helping</h3>
+<p class="article-title-kr">위키미디어 &quot;RAM 대란에 하드웨어 비용 3배&quot;… AI 봇 긁어가기까지</p>
+<p class="article-summary">위키백과를 운영하는 위키미디어 재단이 RAM 등 부품 부족에 따른 가격 인상으로 하드웨어 비용이 1년 새 3배로 뛰었다고 밝혔다. 연간 하드웨어 구매비는 1,300만 달러에 이른다. 재단은 자체 서버 2,500대를 운영하는데, AI 봇의 대량 스크래핑까지 서버에 부담을 주고 있다.</p>
+<div class="article-meta">
+<span class="source">The Verge, Ars Technica</span>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">🛡️ 사이버보안</h2>
+<article class="article-card">
+
+<h3 class="article-title">Hackers access Sainsbury&#x27;s customers&#x27; personal data after cyber-attack</h3>
+<p class="article-title-kr">세인즈버리 고객정보 털려… 메트라이프·아틀라스콥코까지 기업 해킹 연쇄</p>
+<p class="article-summary">영국 2위 슈퍼마켓 세인즈버리가 크리스마스 음식 사전 주문 사이트와 연결된 침해로 고객 수천 명의 개인정보가 노출됐다고 밝혔다. 같은 날 전 세계 1억 명 넘는 고객을 둔 메트라이프가 11월 사이버공격에 따른 데이터 유출을 확인했고, 스웨덴 산업장비 업체 아틀라스콥코도 &#x27;진행 중인 보안 사고&#x27; 대응에 나섰다. 캐나다 중앙은행 총재는 사이버공격에 대비해 현금을 일부 보유하라고 권고했다. 블룸버그는 AI가 업계와 정부가 겪어 본 적 없는 위기를 만들고 있다고 진단했다.</p>
+<div class="article-meta">
+<span class="source">Guardian, Bloomberg, TechCrunch 다매체 보도</span>
+<a href="https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">What is P-256 — and why are banks, governments and Big Tech on high alert</h3>
+<p class="article-title-kr">인터넷 암호 &#x27;P-256&#x27;에 비상… 양자컴 위협, 예상보다 빨리 왔다</p>
+<p class="article-summary">인터넷 보안의 수학적 기반인 타원곡선 암호 P-256이 양자컴퓨터에 뚫릴 수 있다는 우려에 은행·정부·빅테크가 경계 태세에 들어갔다. 리더들은 강력한 양자컴퓨터가 결국 이를 위협할 것으로 봤지만 &quot;이렇게 빨리&quot;일 줄은 몰랐다는 것이다. 스테이블코인 발행사 서클은 &#x27;포스트 양자&#x27; 보안 조치를 발표했다.</p>
+<div class="article-meta">
+<span class="source">CNBC, Bloomberg</span>
+<a href="https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">Trump&#x27;s cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant</h3>
+<p class="article-title-kr">트럼프 사이버국장 지명자, 국방부 Anthropic 블랙리스트 관여 뒤 Anthropic 주식 매입</p>
+<p class="article-summary">트럼프 대통령이 국가 사이버 책임자로 지명한 인물이 국방부의 Anthropic 블랙리스트 지정에 관여한 뒤 Anthropic에 투자한 사실이 드러났다. 피트 헤그세스 국방장관은 Anthropic이 군사적 활용을 제한한다는 이유로 이 회사를 블랙리스트에 올렸고, 이를 계기로 행정부와 Anthropic의 갈등이 커졌다. 이해충돌 논란이 인준 과정의 쟁점이 될 전망이다.</p>
+<div class="article-meta">
+<span class="source">CNBC Featured</span>
+<a href="https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section">
+<h2 class="section-title">🔧 하드웨어/모빌리티</h2>
+<article class="article-card">
+
+<h3 class="article-title">Kodiak AI makes the leap to commercial driverless trucking on public highways</h3>
+<p class="article-title-kr">코디악, 안전요원 없는 무인 트럭 상용 운행… 텍사스서 이케아 화물 매일 운송</p>
+<p class="article-summary">코디악 AI가 장거리 세미트럭에서 안전요원을 완전히 빼고 공공 고속도로에서 매일 무인 화물 운송을 시작했다. 이케아 화물을 댈러스와 휴스턴 사이에서 나르며, 첫 운행은 12월 5일이었다. 4년간의 감독 운행 끝에 상용 단계로 넘어간 것이다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch, The Verge</span>
+<a href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">Apple begins shipping Mac Minis assembled in Houston</h3>
+<p class="article-title-kr">애플, 美 휴스턴 조립 맥미니 첫 출하</p>
+<p class="article-summary">애플이 휴스턴 공장에서 조립한 첫 맥미니 출하를 시작했다. 다음 주부터 고객에게 도착할 예정이다. 애플은 2월 이 공장의 규모를 두 배로 늘려 맥미니를 생산하겠다고 밝혔다. 부품은 세계 각지에서 조달해 미국에서 조립하는 방식이다.</p>
+<div class="article-meta">
+<span class="source">The Verge, CNBC</span>
+<a href="https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">50 million phones will run on refurbished RAM in 2027 – here&#x27;s why</h3>
+<p class="article-title-kr">&quot;2027년 스마트폰 5천만 대, 재생 RAM 쓴다&quot;… 메모리 대란 여파</p>
+<p class="article-summary">메모리 공급난이 이어지면서 2027년에는 스마트폰 약 5천만 대에 재생(리퍼비시) RAM이 들어갈 것이라는 전망이 나왔다. 소비자는 자신의 새 폰에 재생 메모리가 쓰였는지 알기 어렵다. AI 데이터센터가 메모리를 빨아들이는 가운데 위키미디어 하드웨어 비용 3배 등 RAM 대란의 파장이 곳곳으로 번지고 있다.</p>
+<div class="article-meta">
+<span class="source">ZDNet Featured</span>
+<a href="https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+
+<h3 class="article-title">How Much Energy It Would Take to Make Elon Musk&#x27;s Space Data Center Dream a Reality</h3>
+<p class="article-title-kr">머스크의 &#x27;우주 데이터센터&#x27; 꿈, 발사에 드는 에너지는 얼마?</p>
+<p class="article-summary">우주에서는 태양광이 넘쳐 데이터센터 운영 에너지가 사실상 공짜라는 게 머스크 구상의 핵심이다. 와이어드는 그러나 장비를 궤도에 올리는 발사 에너지가 막대하다는 점을 계산으로 짚었다. 우주 데이터센터의 경제성은 운영보다 발사 비용에서 갈린다는 분석이다.</p>
+<div class="article-meta">
+<span class="source">Wired Featured</span>
+<a href="https://www.wired.com/story/elon-musk-space-data-center-energy-math/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section picks-section">
+<h2 class="section-title">💎 Claude's Pick</h2>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab</h3>
+<p class="article-title-kr">클라우드플레어, 美 대형 AI 기업과 86억 달러 7년 컴퓨팅 계약</p>
+<p class="article-summary">클라우드플레어가 이름을 밝히지 않은 미국 선도 AI 기업과 7년간 86억 달러가 넘는 컴퓨팅 인프라 계약을 맺었다. 단일 고객에게 하드웨어 용량을 전용으로 내주는 첫 계약이다. 공시에 따르면 79억 달러는 CPU 컴퓨팅 인프라 계약이며, 클라우드플레어는 AI 에이전트 수요를 겨냥해 CPU에 무게를 뒀다고 설명했다.</p>
+<p class="pick-reason">선정 이유: 대기업의 조용한 움직임 + 새로운 시장 정의(에이전트용 CPU 인프라) / AI 인프라·투자 관점</p>
+<div class="article-meta">
+<span class="source">Bloomberg</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports</h3>
+<p class="article-title-kr">엔비디아, 아마존에 &#x27;AI칩 1년 외상&#x27;… 364일 지급 유예</p>
+<p class="article-summary">FT 보도에 따르면 엔비디아가 아마존에 최신 GPU 대금을 최대 364일 뒤에 치를 수 있게 해 줬다. 아마존은 초기 비용 부담을 덜 수 있다. AI 인프라 경쟁 속에서 칩 공급사가 사실상 고객의 자금 조달까지 떠안는 구조가 드러났다는 점에서, AI 거래의 재무 건전성 논쟁에 새 재료가 될 수 있다.</p>
+<p class="pick-reason">선정 이유: 대기업 조용한 움직임 + AI 거래 재무 리스크 초기 신호 / 반도체 공급망·투자 관점</p>
+<div class="article-meta">
+<span class="source">Bloomberg (FT 인용)</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">South Korea&#x27;s president tells CNBC now may be the &#x27;cheapest time&#x27; to buy the country&#x27;s stocks</h3>
+<p class="article-title-kr">이재명 대통령, CNBC 인터뷰 &quot;지금이 한국 주식 가장 쌀 때&quot;</p>
+<p class="article-summary">이재명 대통령이 CNBC 단독 인터뷰에서 지금이 한국 주식을 사기에 &#x27;가장 싼 때&#x27;일 수 있다며 &#x27;코리아 디스카운트&#x27; 해소 노력을 강조했다. 같은 인터뷰에서 북한과의 비핵화 대화 지지, 트럼프-김정은 회담 가능성, 알래스카 LNG에 대해서도 언급했다.</p>
+<p class="pick-reason">선정 이유: 정책 변화 신호 + 해외 투자자 대상 메시지 / 한국 시장 연관성</p>
+<div class="article-meta">
+<span class="source">CNBC</span>
+<a href="https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<footer>
+<p>Jae's Briefing | AI·기술·반도체 외신 브리핑</p>
+<p>기사 25건 | 섹션 7개 | Pick 3건 | 어제에 이어 3줄</p>
+<p><a href="https://hong4137.github.io/briefing">홈으로</a> · <a href="https://hong4137.github.io/briefing/archive">아카이브</a></p>
+</footer>
+</div>
+</body>
+</html>
