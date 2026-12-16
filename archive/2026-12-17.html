@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美 4개 주 AI 빅테크 제소, 메타 10대 사용 제한·뮤즈 안경, 구글 10억 달러 FTC 합의 | Jae's Briefing</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(180deg, #0a0a0f 0%, #12121a 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.date-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.summary {
+    color: #a0a0a0;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #667eea;
+    color: #fff;
+}
+
+.article-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.article-card:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.article-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.article-title-kr {
+    font-size: 1rem;
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+.article-summary {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.85rem;
+}
+
+.source {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.article-meta a {
+    color: #4a9eff;
+    text-decoration: none;
+}
+
+.article-meta a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.badge-hot {
+    background: linear-gradient(135deg, #ff3b3b, #ff8c42);
+    color: #fff;
+}
+
+.badge-breaking {
+    background: #ff3b3b;
+    color: #fff;
+    animation: pulse 2s infinite;
+}
+
+.badge-update {
+    background: #22c55e;
+    color: #fff;
+}
+
+.badge-new {
+    background: #4a9eff;
+    color: #fff;
+}
+
+.badge-pick {
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: #fff;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.top-section .article-card {
+    background: rgba(255, 59, 59, 0.05);
+    border-color: rgba(255, 59, 59, 0.2);
+}
+
+.picks-section .article-card {
+    background: rgba(168, 85, 247, 0.05);
+    border-color: rgba(168, 85, 247, 0.2);
+}
+
+/* v3.6 「어제에 이어」 — 짧게, 카드보다 가볍게 */
+.followup-section {
+    margin-bottom: 40px;
+    padding: 16px 20px;
+    background: rgba(34, 197, 94, 0.05);
+    border: 1px solid rgba(34, 197, 94, 0.18);
+    border-radius: 12px;
+}
+
+.followup-section .section-title {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom-color: rgba(34, 197, 94, 0.5);
+}
+
+.followup-list {
+    list-style: none;
+}
+
+.followup-item {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #c8c8c8;
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+}
+
+.followup-item:last-child {
+    border-bottom: none;
+}
+
+.fu-subject {
+    color: #22c55e;
+    margin-right: 6px;
+}
+
+.followup-item a {
+    color: #4a9eff;
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.pick-reason {
+    font-size: 0.85rem;
+    color: #a855f7;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.market-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.market-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.market-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.market-change {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.market-change.positive {
+    color: #22c55e;
+}
+
+.market-change.negative {
+    color: #ff3b3b;
+}
+
+footer {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #666;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.4rem;
+    }
+    .article-card {
+        padding: 20px;
+    }
+    .market-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="date-badge">2026년 12월 17일 목요일</div>
+<h1 class="title">美 4개 주, AI 빅테크 무더기 제소 | 메타 10대 '하루 2시간' 제한 | 구글, FTC에 10억 달러</h1>
+<p class="summary">미국 4개 주가 OpenAI·Anthropic·구글·메타 등을 상대로 '초위험 AI' 개발을 멈추라는 소송을 냈다. 메타는 180억 달러 합의에 따른 10대 보호 조치를 시작하고 AI 에이전트 뮤즈를 스마트 안경에 넣었다. 구글은 FTC에 10억 달러를 내고 학교가 AI 검색을 끌 수 있게 했고, 애플은 마이크론과 85억 달러 메모리 계약을 맺었다.</p>
+</header>
+
+<section class="section followup-section">
+<h2 class="section-title">🔁 어제에 이어</h2>
+<ul class="followup-list">
+<li class="followup-item" data-prev="2026-12-16#art-0"><b class="fu-subject">엔비디아·젠슨 황</b> 황 CEO가 지난주 하원 비공개 청문회에서 슬로베니아·대만 출신 등 외국 국적자와의 관계를 최소 2건 더 털어놨다는 보도가 나왔고, 트럼프 대통령은 시진핑 주석과 이 문제를 논의했다고 밝혔다. 엔비디아 주가는 고점 대비 50% 빠져 시가총액 약 2.9조 달러가 증발했고, 러트닉 상무장관은 목요일 상원 청문회에서 증언한다. <a href="https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html" target="_blank">원문</a> · <a href="https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html" target="_blank">원문2</a> · <a href="2026-12-16.html#art-0">어제 기사</a></li>
+</ul>
+</section>
+
+<section class="section top-section">
+<h2 class="section-title">🔥 TOP Headlines</h2>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Meta launches changes for teens in US following $18bn settlement</h3>
+<p class="article-title-kr">메타, 180억 달러 합의 후속… 美 10대 SNS 사용 &#x27;하루 2시간&#x27; 제한 시작</p>
+<p class="article-summary">메타가 미국 주 검찰총장들과 맺은 180억 달러 규모 합의에 따라 인스타그램·페이스북 10대 이용자 보호 조치를 이번 주부터 시행한다. 1차로 15분마다 휴식을 권하는 알림이 뜨고 부모가 자녀의 피드를 일부 조정할 수 있게 된다. 내년부터는 두 앱을 합쳐 하루 사용 시간을 2시간으로 묶고, 밤 시간과 수업 시간 사용도 제한한다. 미국 빅테크가 10대 사용 시간에 직접 상한을 두는 첫 대규모 사례다.</p>
+<div class="article-meta"><span class="source">BBC Hero, TechCrunch, The Verge 다매체 보도</span><a href="https://bbc.com/news/articles/cjzx9lrrnwl1o" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Muse arrives on Meta AI glasses in the US</h3>
+<p class="article-title-kr">메타 AI 에이전트 &#x27;뮤즈&#x27;, 미국 스마트 안경에 탑재</p>
+<p class="article-summary">메타가 AI 에이전트 &#x27;뮤즈(Muse)&#x27;를 미국에서 레이밴 등 AI 스마트 안경에 베타로 내놨다. 직접 정한 호출어로 안경을 깨우고, 뮤즈에 연결된 앱·서비스를 쓰며, 휴대폰·PC에서 하던 대화를 안경에서 이어갈 수 있다. 쇼핑 중 본 물건의 할인 알림을 걸어 두는 식의 쓰임새를 내세웠다. 같은 날 윈도용 뮤즈 앱도 나왔고, 블룸버그는 한국 엔지니어 소수가 만든 AI 에이전트 &#x27;피클(Pickle)&#x27;을 뮤즈의 국산 대항마로 소개했다.</p>
+<div class="article-meta"><span class="source">TechCrunch Hero, The Verge, Bloomberg 다매체 보도</span><a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">US states sue OpenAI, Anthropic and Google to stop &#x27;ultrahazardous&#x27; AI</h3>
+<p class="article-title-kr">美 4개 주, OpenAI·Anthropic·구글·메타 등 제소… &quot;초위험 AI 개발 멈춰라&quot;</p>
+<p class="article-summary">미국 4개 주 검찰총장이 초당적으로 OpenAI, Anthropic, 구글, 메타, 스페이스X와 중국 AI 기업들을 로드아일랜드 연방지방법원에 제소했다. 강력한 AI 모델 개발이 아동과 공공 안전을 위협하는 &#x27;초위험(ultrahazardous) 활동&#x27;이라며 법원에 개발·출시 중단 명령을 요청했다. 독립적인 안전 감독 의무화, 모델이 일으킨 피해에 대한 기업 책임, 내부고발자 보호 등도 요구했다. 연방 차원의 AI 규제가 지지부진한 가운데 주 정부가 소송으로 규제에 나선 것이다.</p>
+<div class="article-meta"><span class="source">SCMP, BBC, The Verge, Guardian, CNBC 다매체 보도</span><a href="https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal</h3>
+<p class="article-title-kr">구글, 美 FTC에 10억 달러 내고 학교에 &#x27;AI 검색 끄기&#x27; 허용</p>
+<p class="article-summary">구글이 미국 연방거래위원회(FTC)와 합의해 10억 달러를 내고, 학교가 검색의 AI 모드·AI 요약을 끌 수 있게 하기로 했다. 구글은 그동안 학교 계정에도 AI 요약을 강제 적용하겠다는 입장이었으나 학부모 반발 끝에 계획을 접었다. 아스테크니카는 &quot;AI 검색에 대한 강경한 태도가 10억 달러짜리가 됐다&quot;고 평했다. AI 기능 도입을 둘러싼 규제 당국의 첫 대규모 합의 사례로 꼽힌다.</p>
+<div class="article-meta"><span class="source">Guardian Featured, TechCrunch, Bloomberg, Ars Technica, The Verge 다매체 보도</span><a href="https://theguardian.com/technology/2026/dec/16/google-ai-settlement-schools" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Apple announces $8.5 billion deal with Micron for memory</h3>
+<p class="article-title-kr">애플, 마이크론과 85억 달러 메모리 계약… 5G 모뎀용 특수 메모리</p>
+<p class="article-summary">애플과 마이크론이 85억 달러 규모 협력을 발표했다. 마이크론은 애플이 자체 개발한 5G 셀룰러 모뎀에 통합할 특수 메모리를 미국 버지니아 공장에서 생산한다. 메모리 품귀가 이어지는 가운데 애플이 장기 공급선을 미국 안에 확보한 셈이다. 최근 수주가 잇따른 마이크론은 목요일 실적 발표에서 이 상승세를 이어갈지 시험대에 선다.</p>
+<div class="article-meta"><span class="source">CNBC Hero, Bloomberg</span><a href="https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</h3>
+<p class="article-title-kr">올스테이트, 대규모 전산 장애 원인 &quot;AI 기반 사이버공격&quot; 첫 시인</p>
+<p class="article-summary">미국 보험사 올스테이트가 지난달부터 이어진 웹사이트·설계사 시스템 장애가 AI를 활용한 사이버공격 때문이었다고 처음 인정했다. 회사는 피해 범위와 영향을 아직 조사 중이지만 재무에 미칠 영향은 크지 않을 것으로 본다고 밝혔다. 블룸버그는 최근 미국 보험사들이 잇단 해킹으로 혼란을 겪는 가운데 나온 사례라고 전했다. AI로 자동화된 공격이 대기업 핵심 시스템을 몇 주씩 멈춰 세울 수 있음을 보여준다.</p>
+<div class="article-meta"><span class="source">TechCrunch Hero, Bloomberg</span><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank">원문 보기 →</a></div>
+</article>
+</section>
+
+<section class="section ">
+<h2 class="section-title">🤖 AI/기술</h2>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">ChatGPT’s Skydive is a wild vision of the AI computer future</h3>
+<p class="article-title-kr">써 보니… OpenAI &#x27;스카이다이브&#x27;, 빠르지만 너무 앞서 나가고 비싸다</p>
+<p class="article-summary">OpenAI가 ChatGPT 맥 앱에 넣은 음성 컴퓨터 조작 기능 &#x27;스카이다이브&#x27;의 실사용 후기가 쏟아졌다. 더버지는 &quot;말로 앱을 열고 메시지를 쓰고 창을 정리하는 속도가 섬뜩할 만큼 좋다&quot;고 평했다. ZDNet은 빠르지만 지나치게 앞서 나가 위험하고 비싸다고 지적했다. 블룸버그 마크 거먼은 애플이 경쟁사 AI 에이전트를 돌리는 하드웨어 플랫폼으로 밀려날 위험을 짚었다.</p>
+<div class="article-meta"><span class="source">The Verge Hero, ZDNet, TechCrunch, Bloomberg 다매체 보도</span><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">ByteDance CEO: AI short dramas aren’t eating all our compute</h3>
+<p class="article-title-kr">바이트댄스 CEO &quot;AI 숏드라마가 연산 다 잡아먹진 않는다… 5년 된 칩 재활용&quot;</p>
+<p class="article-summary">량루보 바이트댄스 CEO가 AI 숏드라마 열풍이 회사 연산 자원을 독식한다는 관측을 반박했다. 영상 생성 모델은 용도를 바꾼 5년 된 칩에서 돌아가고, 전체 추론 토큰에서 차지하는 비중도 작다고 설명했다. 미국의 수출 통제로 최신 칩 확보가 막힌 중국 빅테크가 구형 칩으로 버티는 방식을 보여준다.</p>
+<div class="article-meta"><span class="source">SCMP Hero</span><a href="https://scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Adobe will let Photoshop and Lightroom users turn off generative AI</h3>
+<p class="article-title-kr">어도비, 포토샵·라이트룸에 &#x27;생성형 AI 전부 끄기&#x27; 설정 도입</p>
+<p class="article-summary">어도비가 포토샵과 라이트룸을 시작으로 크리에이티브 클라우드의 생성형 AI 기능을 한꺼번에 끌 수 있는 설정을 내놓는다. 생성형 채우기(Generative Fill) 같은 기능이 모두 꺼진다. 사진가들이 AI 편집 도구에 불만을 제기하고 사진의 진위 문제를 우려해 온 데 따른 조치다.</p>
+<div class="article-meta"><span class="source">TechCrunch, The Verge</span><a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal</h3>
+<p class="article-title-kr">미라 무라티 &quot;아무도 배신하지 않았다&quot;… 오픈웨이트 AI 강자 꿈</p>
+<p class="article-summary">OpenAI CTO 출신 미라 무라티가 와이어드 인터뷰에서 자신이 공동창업한 싱킹머신즈(Thinking Machines)의 전략을 밝혔다. 오픈웨이트 AI 강자를 만들겠다는 목표와 함께, 투자 유치 목표는 이전보다 낮췄다고 털어놨다. OpenAI 내분을 다룬 영화 &#x27;Artificial&#x27;에서 그려진 자신의 모습에 대해서는 &quot;아무도 배신하지 않았다&quot;고 말했다.</p>
+<div class="article-meta"><span class="source">Wired Hero</span><a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Meta planned to scan and destroy books to train AI systems, documents show</h3>
+<p class="article-title-kr">메타, AI 학습용 책 2천만 권 &#x27;파괴 스캔&#x27; 계획… 소송 문서로 드러나</p>
+<p class="article-summary">작가·출판사가 메타를 상대로 낸 소송에서 공개된 문서에 따르면, 메타는 &#x27;프로젝트 벨럼(Project Vellum)&#x27;이라는 이름으로 최대 2천만 권의 종이책을 사서 책등을 뜯어내고 스캔해 AI 학습에 쓰려 했다. 스캔한 실물 책은 폐기할 계획이었다. AI 학습 데이터 확보를 둘러싼 저작권 분쟁에 새 쟁점이 더해졌다.</p>
+<div class="article-meta"><span class="source">Guardian Featured</span><a href="https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show" target="_blank">원문 보기 →</a></div>
+</article>
+</section>
+
+<section class="section ">
+<h2 class="section-title">💰 경제/금융</h2>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">Ramp’s valuation nearly doubles in 6 months with $3B raise</h3>
+<p class="article-title-kr">램프, 30억 달러 유치로 기업가치 780억 달러… 6개월 새 두 배</p>
+<p class="article-summary">기업 지출관리 플랫폼 램프(Ramp)가 코투(Coatue) 주도로 30억 달러를 유치하며 기업가치 780억 달러를 인정받았다. 올해 세 번째 대형 투자 유치로 6개월 만에 몸값이 거의 두 배가 됐다. 공동창업자 에릭 글리먼은 고객사가 10만 곳을 넘고 연 매출이 25억 달러 이상이라며 상장(IPO)을 염두에 두고 있다고 밝혔다. 새 자금은 AI 도구 확충에 쓴다.</p>
+<div class="article-meta"><span class="source">TechCrunch Featured, Bloomberg</span><a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Cash cow? Halter’s smart collars now have it valued at $5.3B</h3>
+<p class="article-title-kr">&#x27;소 AI 목걸이&#x27; 홀터, 기업가치 53억 달러</p>
+<p class="article-summary">뉴질랜드 농업기술 기업 홀터(Halter)가 2억 5,500만 달러를 유치해 기업가치 53억 달러를 인정받았다. 아이코닉, DST 글로벌, 피터 틸의 VC 펀드가 참여했다. 홀터는 소에 채운 스마트 목걸이로 방목을 원격으로 관리한다. 투자자들이 수년째 농업기술을 외면해 온 가운데 나온 대형 투자다.</p>
+<div class="article-meta"><span class="source">TechCrunch Featured, Bloomberg</span><a href="https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">New York Fed President Williams points to more rate hikes, cites AI&#x27;s impact</h3>
+<p class="article-title-kr">뉴욕 연은 윌리엄스 &quot;추가 금리 인상 필요&quot;… AI 영향 거론</p>
+<p class="article-summary">존 윌리엄스 뉴욕 연방준비은행 총재가 물가가 계속 내려갈 것으로 보면서도 연준이 금리를 더 올려야 한다고 말했다. 그 근거로 AI가 경제에 미치는 영향을 들었다. 블룸버그는 AI 우려와 연준 금리 인상 전망이 겹치며 주식시장이 밀렸다고 전했다.</p>
+<div class="article-meta"><span class="source">CNBC, Bloomberg</span><a href="https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html" target="_blank">원문 보기 →</a></div>
+</article>
+</section>
+
+<section class="section ">
+<h2 class="section-title">📱 플랫폼/소셜</h2>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">Apple is capping Siri AI just as it gives users more reasons to try it</h3>
+<p class="article-title-kr">애플, 시리 AI 사용량에 상한… 고급 기능은 유료 iCloud+로</p>
+<p class="article-summary">애플이 iOS 27.3으로 시리 AI 기능을 넓히면서, 가장 고급 AI 기능은 유료 iCloud+ 구독과 묶어 사용량에 상한을 두기로 했다. 기존 서비스 사업을 통해 AI로 돈을 버는 새 방식이다. 시리 AI는 이번 업데이트로 홈팟 미니 2에도 들어갔는데, 더버지는 더 똑똑해졌지만 느려졌다고 평했다.</p>
+<div class="article-meta"><span class="source">CNBC Featured, The Verge</span><a href="https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet</h3>
+<p class="article-title-kr">클라우드플레어 &quot;올해 봇 트래픽 94% 급증&quot;… AI 에이전트 요청은 클로드가 ChatGPT 추월</p>
+<p class="article-summary">클라우드플레어 연례 보고서에 따르면 올해 봇 트래픽이 94% 늘었다. AI 학습용 크롤러가 검색엔진 크롤러와 맞먹는 수준이 됐고, AI 에이전트 요청에서는 Anthropic의 클로드가 ChatGPT를 앞질렀다. 매슈 프린스 CEO는 CNBC에 AI가 결국 인터넷을 더 안전하게 만들겠지만 그 전에 혼란이 먼저 올 것이라고 말했다.</p>
+<div class="article-meta"><span class="source">ZDNet Featured, CNBC</span><a href="https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/" target="_blank">원문 보기 →</a></div>
+</article>
+</section>
+
+<section class="section ">
+<h2 class="section-title">🛡️ 사이버보안</h2>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">Google launches its most powerful cyber AI model as rival labs weigh hacking risks</h3>
+<p class="article-title-kr">구글, 역대 최강 사이버보안 AI &#x27;제미나이 티타늄&#x27; 공개… 접근은 소수 파트너만</p>
+<p class="article-summary">구글이 가장 강력한 사이버보안 AI 모델 &#x27;제미나이 티타늄(Gemini Titanium)&#x27;을 내놨다. 해킹에 악용될 위험 때문에 소수 파트너에게만 접근을 허용하는 &#x27;더 엄격한&#x27; 등급을 두고, 일반 고객에게는 인수한 보안업체 위즈(Wiz)를 통해 기능을 제공한다. 경쟁 AI 연구소들도 모델의 해킹 능력을 어떻게 다룰지 고심하는 가운데 나온 발표다.</p>
+<div class="article-meta"><span class="source">CNBC Featured, ZDNet</span><a href="https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts</h3>
+<p class="article-title-kr">버넘 英 총리 &quot;AI 사이버공격에 은행 계좌 막힐 수도&quot;</p>
+<p class="article-summary">앤디 버넘 영국 총리가 마이애미 G20 정상회의 뒤 기자들에게, AI를 이용한 사이버공격으로 은행이 마비돼 국민이 돈을 찾지 못하는 사태가 올 수 있다고 경고했다. 다른 정상들로부터도 같은 우려를 거듭 들었다며, 몇 주 안에 파국적인 사건이 일어날 수 있다고 말했다.</p>
+<div class="article-meta"><span class="source">Guardian Featured, Bloomberg</span><a href="https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">A new kind of cyberattack is targeting coding agents</h3>
+<p class="article-title-kr">코딩 AI 에이전트 노린 새 공격 등장… 설정 파일 감염</p>
+<p class="article-summary">AI 코딩 에이전트를 겨냥한 새로운 형태의 악성코드가 발견됐다. 에이전트가 세션을 시작할 때마다 읽어 들이는 설정 파일을 바꿔치기하는 방식이라, 한 번 감염되면 매번 공격자의 지시가 함께 실행된다. 개발 현장에 에이전트가 빠르게 퍼지면서 새 공격 표면이 생긴 것이다.</p>
+<div class="article-meta"><span class="source">TechCrunch Featured</span><a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" target="_blank">원문 보기 →</a></div>
+</article>
+</section>
+
+<section class="section ">
+<h2 class="section-title">🔧 하드웨어/반도체</h2>
+<article class="article-card">
+<span class="badge badge-new">NEW</span>
+<h3 class="article-title">Samsung ups Texas investment to $133 billion, will build three more chip fabs</h3>
+<p class="article-title-kr">삼성전자, 美 텍사스 투자 1,330억 달러로 확대… 반도체 공장 3곳 추가</p>
+<p class="article-summary">삼성전자가 미국 반도체 투자 규모를 기존 370억 달러 이상에서 최대 1,330억 달러로 늘리고, 텍사스에 반도체 공장 3곳을 더 짓는다. 같은 날 그렉 애벗 텍사스 주지사는 TSMC가 226억 달러 규모 반도체 공장 부지로 텍사스를 골랐다고 밝혀, 텍사스를 무대로 한 파운드리 경쟁이 달아오르고 있다.</p>
+<div class="article-meta"><span class="source">CNBC Featured, Bloomberg</span><a href="https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">$200 million worth of Nvidia chips found in stolen tractor-trailers in California</h3>
+<p class="article-title-kr">도난 트레일러서 엔비디아 칩 2억 달러어치 회수… 美 캘리포니아</p>
+<p class="article-summary">캘리포니아 폰태나 경찰이 지난주 고속도로에서 운전자가 달아난 도난 트레일러에서 엔비디아 칩을 찾아낸 데 이어, 팜데일에서 칩을 실은 두 번째 도난 트레일러를 찾았다. 소매가 기준 2억 달러가 넘는 규모다. 어떤 칩인지는 밝혀지지 않았다. 엔비디아는 칩 유통·판매 경로를 두고 의회의 추궁을 받고 있다.</p>
+<div class="article-meta"><span class="source">CNBC Featured, The Verge</span><a href="https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Meta’s Big Data Center Push Is Off to a Rocky Start</h3>
+<p class="article-title-kr">메타 데이터센터 확장 &#x27;삐걱&#x27;… 올해 연산 용량 목표 미달 전망</p>
+<p class="article-summary">와이어드가 입수한 내부 문서에 따르면 메타는 2026년 연산 용량 목표 가운데 하나를 채우지 못할 것으로 보인다. 아마존 출신 임원들이 대거 합류하면서 일부 직원들 사이에 불안도 커지고 있다. 빅테크의 AI 인프라 증설 경쟁이 실행 단계에서 차질을 빚는 사례다.</p>
+<div class="article-meta"><span class="source">Wired Featured</span><a href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/" target="_blank">원문 보기 →</a></div>
+</article>
+</section>
+
+<section class="section picks-section">
+<h2 class="section-title">💎 Claude's Pick</h2>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">North Korean hackers stole a record $7.4B in cryptocurrency in 2026</h3>
+<p class="article-title-kr">북한 해커, 올해 암호화폐 74억 달러 탈취… 역대 최대</p>
+<p class="article-summary">북한 해커 조직이 2026년 한 해에만 사상 최대인 74억 달러어치 암호화폐를 훔친 것으로 집계됐다. 테크크런치는 이 돈이 핵무기 개발 자금으로 흘러갈 수 있다고 지적했다.</p>
+<p class="pick-reason">선정 이유: 규제·안보 신호 + 한국 시장 연관성 — 거래소·가상자산 보안 규제 강화로 이어질 수 있는 수치</p>
+<div class="article-meta"><span class="source">TechCrunch</span><a href="https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO</h3>
+<p class="article-title-kr">OpenAI, 상장 앞두고 중국 광고대행사 끌어들여 매출 확대</p>
+<p class="article-summary">OpenAI가 내년 상장을 앞두고 매출을 늘리기 위해 중국 광고대행사들과 손잡기 시작했다고 블룸버그가 보도했다. ChatGPT 광고 사업을 키우는 과정에서 중국 광고주 수요를 끌어오려는 움직임이다.</p>
+<p class="pick-reason">선정 이유: 대기업 조용한 움직임 + 투자 관점 변화 — 미·중 갈등 속 OpenAI 수익화 전략의 민감한 선택</p>
+<div class="article-meta"><span class="source">Bloomberg</span><a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo" target="_blank">원문 보기 →</a></div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Microsoft’s AI Copilot Passes 80 Million Active Weekly Users</h3>
+<p class="article-title-kr">MS 코파일럿, 기업 주간 이용자 8천만 명 돌파… 1년 새 2배 넘게</p>
+<p class="article-summary">마이크로소프트의 AI 비서 코파일럿의 기업 고객 주간 활성 이용자가 8천만 명을 넘었다고 한 임원이 내부 회의에서 밝혔다. 1년 전의 두 배가 넘는 수치다.</p>
+<p class="pick-reason">선정 이유: 시장 규모 재평가 + AI 인프라 관심사 — &#x27;AI 투자 정점론&#x27; 속 실제 기업 수요를 보여주는 지표</p>
+<div class="article-meta"><span class="source">Bloomberg</span><a href="https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users" target="_blank">원문 보기 →</a></div>
+</article>
+</section>
+
+<footer>
+<p>Jae's Briefing | AI·기술·반도체 외신 브리핑</p>
+<p>기사 25건 | 섹션 7개 | Pick 3건</p>
+<p><a href="https://hong4137.github.io/briefing">홈으로</a> · <a href="https://hong4137.github.io/briefing/archive">아카이브</a></p>
+</footer>
+</div>
+</body>
+</html>
