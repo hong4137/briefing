@@ -19003,6 +19003,54 @@
           "thumb_category": "chip"
         }
       ]
+    },
+    {
+      "date": "weekly-2026-12-20",
+      "week": "2026-W51",
+      "title": "사이버공격 물결 2주째 | AI 자금 시험대·상장 레이스 | 음성·안경 에이전트 전쟁",
+      "summary": "AI를 앞세운 사이버공격이 2주째 이어졌다. 라이언에어 50만 명 유출과 메릴랜드 비상사태로 시작해 영국은 러시아를 에너지망 공격 배후로 지목했고, 올스테이트는 'AI 기반 공격'을 처음 시인했다. OpenAI는 4분기 매출 목표 미달 보도 속에 상장 준비에 들어갔고, Anthropic은 주관사 '매수'와 '조 단위 매출' 기대를 받았다. OpenAI 스카이다이브·구글 무료 Gemini 에이전트·메타 뮤즈 안경·클로드 퀵 라이트로 에이전트 입구 경쟁이 달아올랐고, G20에서는 AI 안전 협정 논의가, 미국 4개 주는 프런티어 AI 제소에 나섰다. 젠슨 황 스캔들 속 엔비디아는 허용 칩까지 중국 출하를 멈췄고 트럼프·시진핑은 '칩 협력'에 합의했다. EU는 틱톡에 19.1억 유로를 물렸고, S&P 500은 주 후반 반등해 주간 +3.33%로 마쳤다.",
+      "period": "2026-12-14 ~ 2026-12-19",
+      "stats": {
+        "clusters": 22,
+        "total_articles": 145
+      },
+      "hero_url": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Blue neural network data visualization",
+      "hero_credit_name": "Growtika",
+      "hero_credit_url": "https://unsplash.com/photos/1677442135703-1787eea5ce01",
+      "hero_source": "entity:openai",
+      "thumb_url": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Blue neural network data visualization",
+      "thumb_category": "entity:openai",
+      "card_count": 22,
+      "segments": [
+        {
+          "title": "사이버공격 물결 2주째",
+          "summary": "AI를 앞세운 사이버공격이 2주째 이어졌다. 라이언에어 50만 명 유출과 메릴랜드 비상사태로 시작해 영국은 러시아를 에너지망 공격 배후로 지목했고, 올스테이트는 'AI 기반 공격'을 처음 시인했다.",
+          "thumb_url": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Premium laptop display dark setup",
+          "thumb_category": "ai"
+        },
+        {
+          "title": "AI 자금 시험대·상장 레이스",
+          "summary": "OpenAI는 4분기 매출 목표 미달 보도 속에 상장 준비에 들어갔고, Anthropic은 주관사 '매수'와 '조 단위 매출' 기대를 받았다. OpenAI 스카이다이브·구글 무료 Gemini 에이전트·메타 뮤즈 안경·클로드 퀵 라이트로 에이전트 입구 경쟁이 달아올랐고, G20에서는 AI 안전 협정 논의가, 미국 4개 주는 프런티어 AI 제소에 나섰다.",
+          "thumb_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Matrix binary code wall dark screen",
+          "thumb_category": "entity:openai"
+        },
+        {
+          "title": "음성·안경 에이전트 전쟁",
+          "summary": "젠슨 황 스캔들 속 엔비디아는 허용 칩까지 중국 출하를 멈췄고 트럼프·시진핑은 '칩 협력'에 합의했다. EU는 틱톡에 19.1억 유로를 물렸고, S&P 500은 주 후반 반등해 주간 +3.33%로 마쳤다..",
+          "thumb_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Blue Earth viewed from dark outer space",
+          "thumb_category": "chip"
+        }
+      ]
     }
   ],
   "specials": [
@@ -19015,24 +19063,24 @@
         "articles": 20,
         "sections": 6
       },
-      "hero_url": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Premium laptop display dark setup",
-      "hero_credit_name": "Ales Nesetril",
-      "hero_credit_url": "https://unsplash.com/photos/1531297484001-80022131f5a1",
+      "hero_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Abstract dark silk web browser art visual",
+      "hero_credit_name": "Growtika",
+      "hero_credit_url": "https://unsplash.com/photos/1618005182384-a83a8bd57fbe",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Premium laptop display dark setup",
+      "thumb_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Abstract dark silk web browser art visual",
       "thumb_category": "ai",
       "card_count": 18,
       "segments": [
         {
           "title": "CES 2026 특별판: AI·로봇·모빌리티 혁신 총정리",
           "summary": "CES 2026에서 공개된 AI, 로봇, 자율주행, 스마트홈 혁신 기술 총정리..",
-          "thumb_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Abstract dark silk web browser art visual",
+          "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Modern tech company open office",
           "thumb_category": "ai"
         }
       ]
@@ -19046,24 +19094,24 @@
         "articles": 13,
         "sections": 4
       },
-      "hero_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Modern tech company open office",
-      "hero_credit_name": "Marvin Meyer",
-      "hero_credit_url": "https://unsplash.com/photos/1573804633927-bfcbcd909acd",
+      "hero_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Robot hand touching glowing digital interface",
+      "hero_credit_name": "Alex Knight",
+      "hero_credit_url": "https://unsplash.com/photos/1485827404703-89b55fcc595e",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Modern tech company open office",
+      "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Robot hand touching glowing digital interface",
       "thumb_category": "ai",
       "card_count": 12,
       "segments": [
         {
           "title": "다보스 2026: AI 인프라 대전환과 미중 기술패권 경쟁",
           "summary": "트럼프 3주 원전 승인, 젠슨 황 AI 5층 케이크. 다보스 포럼 AI 핵심 발언 총정리..",
-          "thumb_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Matrix green binary code wall on black screen",
+          "thumb_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Abstract semiconductor lattice grid",
           "thumb_category": "ai"
         }
       ]
@@ -19077,32 +19125,32 @@
         "articles": 25,
         "sections": 6
       },
-      "hero_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Planet Earth viewed from space with city lights",
-      "hero_credit_name": "NASA",
-      "hero_credit_url": "https://unsplash.com/photos/1451187580459-43490279c0fa",
+      "hero_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Aerial view of city lights glowing at night",
+      "hero_credit_name": "Maximalfocus",
+      "hero_credit_url": "https://unsplash.com/photos/1504711434969-e33886168f5c",
       "hero_source": "handpick_default",
-      "thumb_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Planet Earth viewed from space with city lights",
+      "thumb_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Aerial view of city lights glowing at night",
       "thumb_category": "default",
       "card_count": 8,
       "segments": [
         {
           "title": "이란전쟁 33일 — 종전 임박인가, 장기전인가",
           "summary": "Operation Epic Fury 개전 33일. 호르무즈 봉쇄로 글로벌 원유 공급 20% 차단.",
-          "thumb_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Aerial view of city lights glowing at night",
+          "thumb_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Tech team collaborating on laptops in office",
           "thumb_category": "default"
         },
         {
           "title": "세계 경제 충격파 분석",
           "summary": "트럼프 2~3주 내 철수 시사 vs 이란 6개월 전쟁 준비. 5대 경제 충격파와 테크 산업 영향, 한국 경제 분석..",
-          "thumb_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Tech team collaborating on laptops in office",
+          "thumb_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Planet Earth viewed from space with city lights",
           "thumb_category": "default"
         }
       ]

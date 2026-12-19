@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="ko">
 <head>
 <meta charset="utf-8"/>
@@ -50,8 +51,20 @@ div.standalone-item p,div.pick-item p{margin:0;font-size:14px;color:#cbd5e1}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
   color:var(--muted);font-size:12px;text-align:center}
 </style>
-</head>
-<body>
+<link href="../theme-modern.css" rel="stylesheet"/><script defer="" src="../app.js?v=7"></script></head>
+<body class="reader-mode"><nav class="reader-nav">
+<div class="reader-nav-inner">
+<a class="reader-nav-logo" href="../index.html">JFNB</a>
+<div class="reader-nav-links">
+<a href="../index.html">홈</a>
+<a href="../archive.html">아카이브</a>
+<a href="../about.html">소개</a>
+<a href="../saved.html">⭐ 보관함 <span data-jfnb-count=""></span></a>
+<span class="reader-nav-unread" data-jfnb-unread=""></span>
+<span class="reader-nav-auth" data-jfnb-auth=""></span>
+</div>
+</div>
+</nav>
 <div class="wrap">
 <header>
 <h1>📰 주간 외신 브리핑</h1>
@@ -59,7 +72,6 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p class="method">누적 기사 수 × 보도 지속성 기반 TOP 스토리 · 일간 브리핑 6일치 145건 분석</p>
 </header>
 <main>
-
 <section>
 <div class="sec-head"><span>📈</span><h2>이번 주 시장 동향</h2></div>
 <p class="sec-desc">12/11(금) 종가 → 12/18(금) 종가 기준</p>
@@ -75,12 +87,10 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 </div>
 <p class="note">※ SOX·미 국채(10년·2년)·USD/KRW·DXY·WTI는 데이터 소스 이용 등급 제한으로 조회되지 않아 수록하지 않았다. Bitcoin은 12/11 → 12/18 일간 종가 기준(12/19 종가 $47,174). 일별 등락률은 나스닥 종합지수 기준(미국 현지 날짜).</p>
 </section>
-
 <section>
 <div class="sec-head"><span>🔥</span><h2>이번 주 TOP 스토리</h2></div>
 <p class="sec-desc">12/14~12/19 일간 브리핑 수록 기사 145건을 스토리 클러스터로 묶어 주간 점수 순으로 정렬 (동점은 모멘텀 → 최신 보도일 → 다매체 보도 수 순)</p>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="0" data-card-title='1. AI발 사이버공격 물결 2주째 — 라이언에어 50만 명 유출·메릴랜드 비상사태, 英 "러시아가 에너지망 공격", 올스테이트 "AI 공격" 시인, 英 "사상 최악의 해"' data-card-type="cluster" id="art-0">
 <h3>1. AI발 사이버공격 물결 2주째 — 라이언에어 50만 명 유출·메릴랜드 비상사태, 英 "러시아가 에너지망 공격", 올스테이트 "AI 공격" 시인, 英 "사상 최악의 해"</h3>
 <div class="meta">
 <span>📰 14건</span><span>📅 6일 보도</span><span>🔥 지속 (×1.8)</span>
@@ -100,8 +110,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>지난주 2위였던 사이버공격 연쇄가 이번 주 1위로 올라섰다. 피해 범위가 항공·유통·보험·증권·정부·에너지망으로 넓어졌고, 올스테이트가 처음으로 'AI 기반 공격'을 공식 인정하면서 AI로 자동화된 공격이 대기업 핵심 시스템을 몇 주씩 세울 수 있다는 점이 확인됐다. 영국은 러시아를 공식 지목해 제재에 나섰고, 북한의 암호화폐 탈취도 사상 최대를 기록했다. 공격이 AI 코딩 에이전트 같은 새 도구까지 노리기 시작했다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="1" data-card-title="2. AI 자금 시험대와 상장 레이스 — OpenAI 4분기 목표 미달·상장 준비, Anthropic '매수' 일색, JP모건 &quot;2027년 정점&quot;, 싱가포르 은행 440억 달러 증발" data-card-type="cluster" id="art-1">
 <h3>2. AI 자금 시험대와 상장 레이스 — OpenAI 4분기 목표 미달·상장 준비, Anthropic '매수' 일색, JP모건 "2027년 정점", 싱가포르 은행 440억 달러 증발</h3>
 <div class="meta">
 <span>📰 14건</span><span>📅 6일 보도</span><span>🔥 지속 (×1.8)</span>
@@ -121,8 +130,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>지난주 1위였던 'AI 돈줄 불안'이 이번 주에는 기업별 성적표로 갈렸다. OpenAI는 매출 목표 미달 보도 속에 광고·개인투자자 대응 등 내년 상장 준비에 들어갔고, 이미 상장한 Anthropic은 주관사 '매수' 리포트와 '조 단위 매출' 기대를 받았다. 오라클 실적이 공급 우려를 잠시 누그러뜨렸지만, JP모건의 '2027년 정점'론과 싱가포르 은행주 급락처럼 대출 쪽 경계는 오히려 넓어졌다. 지수는 주 후반 반등했으나 수집 기사에는 그 원인이 담기지 않았다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="2" data-card-title="3. AI 에이전트 '입구' 전쟁 — OpenAI 스카이다이브·구글 Gemini 에이전트 무료화·메타 뮤즈 안경·클로드 퀵 라이트, 英 CMA &quot;왓츠앱 열어라&quot;" data-card-type="cluster" id="art-2">
 <h3>3. AI 에이전트 '입구' 전쟁 — OpenAI 스카이다이브·구글 Gemini 에이전트 무료화·메타 뮤즈 안경·클로드 퀵 라이트, 英 CMA "왓츠앱 열어라"</h3>
 <div class="meta">
 <span>📰 13건</span><span>📅 5일 보도</span><span>🔥 지속 (×1.8)</span>
@@ -141,8 +149,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>지난주 '유통 통로' 경쟁이 이번 주에는 '말로 쓰는 에이전트'로 구체화됐다. OpenAI·Anthropic이 나란히 음성 입력·조작 기능을 냈고, 구글은 무료화, 메타는 안경, 애플은 유료 구독 연동으로 각자의 입구를 넓혔다. 영국 경쟁당국이 왓츠앱 개방을 명령하면서 지난주 조사 단계였던 '플랫폼 문지기' 문제가 실제 규제 조치로 넘어갔다. 기업용에서는 코파일럿 8천만 명, JP모건 대규모 배치처럼 사용량 수치가 나오기 시작했다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="3" data-card-title="4. 'AI 통제' 요구가 정상회의·법정으로 — G20 버넘·시진핑 'AI 안전 협정' 시동, 美 4개 주 프런티어 AI 제소, 백악관 안전 협약 8곳으로" data-card-type="cluster" id="art-3">
 <h3>4. 'AI 통제' 요구가 정상회의·법정으로 — G20 버넘·시진핑 'AI 안전 협정' 시동, 美 4개 주 프런티어 AI 제소, 백악관 안전 협약 8곳으로</h3>
 <div class="meta">
 <span>📰 13건</span><span>📅 5일 보도</span><span>🔥 지속 (×1.8)</span>
@@ -161,8 +168,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>G20은 '도럴 선언'으로 폐막했고, 트럼프는 "중국이 가드레일을 하면 우리도 한다"며 AI 안전 규제를 중국과 연동하겠다고 했다. 버넘 총리는 영국이 G20 의장국을 맡는 내년에 협정을 마무리하길 원하지만 미·중을 함께 끌어들이는 것은 "도전"이라고 인정했다. 연방 규제가 지지부진한 사이 주 정부는 소송으로, 백악관은 자발적 협약으로 각자 길을 가고 있다. 4개 주 소송의 첫 심리 일정은 수집 기사에 담기지 않았다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="4" data-card-title='5. 엔비디아 이중고와 미·중 칩 전선 — 젠슨 황 비공개 청문회·주가 반납, 허용 칩 4종 中 출하 중단, G20 트럼프·시진핑 "칩 협력" 합의' data-card-type="cluster" id="art-4">
 <h3>5. 엔비디아 이중고와 미·중 칩 전선 — 젠슨 황 비공개 청문회·주가 반납, 허용 칩 4종 中 출하 중단, G20 트럼프·시진핑 "칩 협력" 합의</h3>
 <div class="meta">
 <span>📰 11건</span><span>📅 5일 보도</span><span>🔥 지속 (×1.8)</span>
@@ -181,8 +187,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>지난주 3위 '대중 칩 통제'의 초점이 엔비디아 자체로 옮겨 왔다. CEO가 하원 정보위에 불려 가고 밀수 유통망과의 연결이 보도되는 가운데, 시장에서는 2027년 매출 성장 전망을 75%에서 55~60%로 낮춰야 바닥이 나온다는 요구까지 나왔다. G20에서 트럼프는 중국에 칩을 더 수출할 뜻을 비쳤지만 무엇을 어떻게 풀지는 정해지지 않았다. 그 사이 화웨이 100만 개, 하이곤 신제품처럼 중국 내 대체가 빨라지고 있다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="5" data-card-title="6. 메모리 대란 계속 — 위키미디어 하드웨어 비용 3배, '재생 RAM' 스마트폰 5천만 대, 애플-마이크론 85억 달러, 마이크론 매출 4배" data-card-type="cluster" id="art-5">
 <h3>6. 메모리 대란 계속 — 위키미디어 하드웨어 비용 3배, '재생 RAM' 스마트폰 5천만 대, 애플-마이크론 85억 달러, 마이크론 매출 4배</h3>
 <div class="meta">
 <span>📰 6건</span><span>📅 5일 보도</span><span>🔥 지속 (×1.8)</span>
@@ -201,8 +206,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>AI 수요가 메모리를 빨아들이며 스마트폰·비영리 서버까지 비용 부담이 번지고 있다. 애플은 장기 계약으로 물량을 잡았고, 마이크론은 사상 최대급 실적을 냈지만 올해 주가가 세 배로 오른 탓에 시장은 다음 분기 전망에 더 민감해졌다. 재생 RAM 확산처럼 소비자가 알기 어려운 '품질 절충'도 나타나기 시작했다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="6" data-card-title="7. 빅테크 규제·소송 철퇴 — EU 틱톡 '중독 설계' 19.1억 유로, 구글 FTC 10억 달러, 메타 10대 '하루 2시간', 그록 자살방조 소송" data-card-type="cluster" id="art-6">
 <h3>7. 빅테크 규제·소송 철퇴 — EU 틱톡 '중독 설계' 19.1억 유로, 구글 FTC 10억 달러, 메타 10대 '하루 2시간', 그록 자살방조 소송</h3>
 <div class="meta">
 <span>📰 7건</span><span>📅 4일 보도</span><span>📈 관심 (×1.0)</span>
@@ -220,8 +224,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>한 주 사이 미국·EU·영국에서 제재와 판결이 잇달아 확정됐다. EU는 콘텐츠가 아니라 '설계' 자체를 위법으로 보고 기능 변경까지 요구했고, 메타는 영국 규제기관이 전 세계 매출 기준으로 과징금을 매길 권한을 다투다 졌다. 틱톡은 항소를 예고했고, 그록 소송은 챗봇 대화가 사망 사건의 책임 근거로 다뤄지는 흐름을 이어 간다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="7" data-card-title="8. 새 모델 연말 러시 — 구글 제미나이 티타늄·헬륨·Lyria 4, 미스트랄 소형 오픈웨이트, 싱킹머신즈 실시간 모델, GPT-6.3 '감시 놀이'" data-card-type="cluster" id="art-7">
 <h3>8. 새 모델 연말 러시 — 구글 제미나이 티타늄·헬륨·Lyria 4, 미스트랄 소형 오픈웨이트, 싱킹머신즈 실시간 모델, GPT-6.3 '감시 놀이'</h3>
 <div class="meta">
 <span>📰 7건</span><span>📅 4일 보도</span><span>📈 관심 (×1.0)</span>
@@ -239,8 +242,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>구글이 한 주에 음악·보안·경량 모델 세 가지를 내놓았고, 보안 모델은 처음부터 접근을 제한하는 '더 엄격한 등급'을 두었다. 새 모델이 나올수록 능력이 곧바로 위험으로 이어지는 사례(GPT-6.3 감시 영상)도 함께 퍼지고 있다. 유럽(미스트랄)과 신생 연구소(싱킹머신즈)는 오픈웨이트·실시간이라는 틈새로 중국·빅테크와 맞서고 있다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="8" data-card-title="9. 자동차 판도 변화 — 美 상원 중국차 2042년까지 판매 금지, 테슬라 FSD EU 27개국 승인, 코디악 무인 트럭 상용 운행" data-card-type="cluster" id="art-8">
 <h3>9. 자동차 판도 변화 — 美 상원 중국차 2042년까지 판매 금지, 테슬라 FSD EU 27개국 승인, 코디악 무인 트럭 상용 운행</h3>
 <div class="meta">
 <span>📰 6건</span><span>📅 4일 보도</span><span>📈 관심 (×1.0)</span>
@@ -258,8 +260,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 <p>미국은 중국차를 사실상 20년 가까이 막는 법을 양원에서 통과시켰고, 디트로이트 빅3가 이를 지지했다. 비판론자들은 값싼 전기차가 미국 시장에서 빠진다고 지적한다. 자율주행은 테슬라의 EU 진입과 코디악의 무인 화물 운송으로 상용화 단계가 한 칸씩 올라갔다.</p>
 </div>
 </article>
-
-<article class="cluster-card">
+<article class="cluster-card jfnb-card" data-card-index="9" data-card-title="10. 애플 하드웨어 숨 고르기 — 애플워치 '상시 듣기' 연기, 비전 프로 재고 바닥, 2027년 20주년 로드맵·휴스턴 맥미니" data-card-type="cluster" id="art-9">
 <h3>10. 애플 하드웨어 숨 고르기 — 애플워치 '상시 듣기' 연기, 비전 프로 재고 바닥, 2027년 20주년 로드맵·휴스턴 맥미니</h3>
 <div class="meta">
 <span>📰 5건</span><span>📅 3일 보도</span><span>📈 관심 (×1.0)</span>
@@ -277,76 +278,61 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 </div>
 </article>
 </section>
-
 <section class="standalone">
 <div class="sec-head"><span>🎯</span><h2>단독 하이라이트</h2></div>
 <p class="sec-desc">TOP 10에 들지 않았지만 주목할 만한 스토리</p>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="10" data-card-title="메타·MS 동시 장애 — 인스타·페북·왓츠앱 수 시간 먹통, 애저 11시간 장애에 인도 인디고 수백 편 결항 (12/15)" data-card-type="cluster" id="art-10">
 <h3>메타·MS 동시 장애 — 인스타·페북·왓츠앱 수 시간 먹통, 애저 11시간 장애에 인도 인디고 수백 편 결항 (12/15)</h3>
 <p>메타의 세 서비스가 아시아·유럽·미국에서 몇 시간 동안 제대로 작동하지 않았고, 같은 날 마이크로소프트 장애로 인도 최대 항공사 인디고가 수백 편을 취소했으며 유럽에서는 팀즈·셰어포인트가 막혔다. 아르스테크니카는 MS가 '코드 레드'를 선언한 지 한 달 만에 또 11시간짜리 애저 장애가 났다고 짚었다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="11" data-card-title="텍사스 반도체 투자 러시 — 삼성 1,330억 달러·공장 3곳 추가, TSMC 226억 달러 확정 (12/17~12/18)" data-card-type="cluster" id="art-11">
 <h3>텍사스 반도체 투자 러시 — 삼성 1,330억 달러·공장 3곳 추가, TSMC 226억 달러 확정 (12/17~12/18)</h3>
 <p>삼성전자가 미국 투자 규모를 370억 달러 이상에서 최대 1,330억 달러로 늘리고 텍사스에 공장 3곳을 더 짓기로 했다. 같은 날 TSMC도 텍사스 226억 달러 공장을 확인했다. 한편 미국·한국 당국은 '미국이 삼성 지분 15%를 요구했다'는 FT 보도를 부인했다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="12" data-card-title="AI 스타트업 몸값 행진 — 램프 780억·퍼플렉시티 350억·클릭하우스 250억 달러, 이레귤러 3배 (12/15~12/17)" data-card-type="cluster" id="art-12">
 <h3>AI 스타트업 몸값 행진 — 램프 780억·퍼플렉시티 350억·클릭하우스 250억 달러, 이레귤러 3배 (12/15~12/17)</h3>
 <p>자금 경계론(2위)과 별개로 비상장 AI·핀테크 기업에는 돈이 몰렸다. 램프는 6개월 만에 몸값을 두 배로 키웠고, 퍼플렉시티 라운드에는 엔비디아가, 클릭하우스 라운드는 골드만삭스가 이끌었다. OpenAI·Anthropic의 '폭주 에이전트' 시험에 관여한 이레귤러는 기업가치 15억 달러, '소 AI 목걸이' 홀터는 53억 달러를 인정받았다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="13" data-card-title="양자 위협 앞당겨진 시계 — 인터넷 암호 'P-256' 비상, MS 양자내성 암호 전환 2027년으로 (12/16, 12/19)" data-card-type="cluster" id="art-13">
 <h3>양자 위협 앞당겨진 시계 — 인터넷 암호 'P-256' 비상, MS 양자내성 암호 전환 2027년으로 (12/16, 12/19)</h3>
 <p>타원곡선 암호 P-256이 예상보다 빨리 양자컴퓨터에 뚫릴 수 있다는 우려에 은행·정부·빅테크가 경계 태세에 들어갔고, 서클은 포스트 양자 조치를 발표했다. 마이크로소프트는 NSA가 AI가 찾아낸 취약점을 근거로 전환을 촉구하자 자사 일정을 2027년으로 당겼다. 지난주 OpenAI·Anthropic의 2027년 상반기 전환 발표에 이은 흐름이다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="14" data-card-title='뉴욕 연은 윌리엄스 "추가 금리 인상 필요" — 근거는 AI (12/17)' data-card-type="cluster" id="art-14">
 <h3>뉴욕 연은 윌리엄스 "추가 금리 인상 필요" — 근거는 AI (12/17)</h3>
 <p>윌리엄스 총재는 물가가 계속 내려갈 것으로 보면서도 AI가 경제에 미치는 영향을 들어 연준이 금리를 더 올려야 한다고 말했다. 블룸버그는 AI 우려와 금리 인상 전망이 겹치며 주식시장이 밀렸다고 전했다. 지난주 연준 인상과 11월 CPI 3.7%에 이은 발언이다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="15" data-card-title='AI 전력 확보전 — 텍사스 "데이터센터가 전력 수요 3배로", 소형원전 안타레스 9.35억 달러, 핵융합 엑시머 설계 공개 (12/14~12/19)' data-card-type="cluster" id="art-15">
 <h3>AI 전력 확보전 — 텍사스 "데이터센터가 전력 수요 3배로", 소형원전 안타레스 9.35억 달러, 핵융합 엑시머 설계 공개 (12/14~12/19)</h3>
 <p>텍사스 주정부 감사는 계획된 데이터센터가 모두 들어서면 전력 수요가 세 배가 되고 오스틴만 한 땅을 차지한다고 봤다. 미군용 소형모듈원전을 짓는 안타레스는 5개월 새 9억3,500만 달러를 모았고, 유럽은 배터리·저장·합성연료 스타트업에, 핵융합 스타트업 엑시머는 발전소 설계를 동료 심사 논문으로 공개했다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="16" data-card-title="우주 데이터센터 — FCC, 스페이스X '스타마인드' 100만 기 환경 검토 없이 승인 (12/14, 12/16)" data-card-type="cluster" id="art-16">
 <h3>우주 데이터센터 — FCC, 스페이스X '스타마인드' 100만 기 환경 검토 없이 승인 (12/14, 12/16)</h3>
 <p>FCC는 우주가 미국 영토가 아니라는 이유로 NEPA 환경 검토를 생략하고 궤도 데이터센터 100만 기 네트워크를 허가했다. 와이어드는 태양광이 '공짜'라는 구상과 달리 장비를 궤도에 올리는 발사 에너지가 막대하다는 계산을 내놨다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="17" data-card-title="중국 AI 산업의 실속 — 알리바바 '해피완' 매출 목표 초과, 바이트댄스 &quot;5년 된 칩 재활용&quot;, '재시도 세금' (12/14~12/19)" data-card-type="cluster" id="art-17">
 <h3>중국 AI 산업의 실속 — 알리바바 '해피완' 매출 목표 초과, 바이트댄스 "5년 된 칩 재활용", '재시도 세금' (12/14~12/19)</h3>
 <p>알리바바는 영상 모델 해피완의 일일 매출 급증으로 AI 매출 성장 목표를 넘어섰고, 바이트댄스 CEO는 AI 숏드라마가 연산을 독식하지 않으며 용도를 바꾼 5년 된 칩에서 돈다고 설명했다. 반면 애널리스트들은 '초당 몇 센트'라는 중국 영상 생성기의 실제 비용이 반복 생성 탓에 훨씬 높다고 지적했다. 앤트그룹은 홍콩에서 프런티어 AI 투자를 늘린다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="18" data-card-title="예측시장·24시간 거래 — 24개 주, CFTC 스포츠 베팅 허용 규칙에 소송, 코인베이스 美 주식 '무기한 선물' (12/16)" data-card-type="cluster" id="art-18">
 <h3>예측시장·24시간 거래 — 24개 주, CFTC 스포츠 베팅 허용 규칙에 소송, 코인베이스 美 주식 '무기한 선물' (12/16)</h3>
 <p>뉴욕·오하이오 등 24개 주 검찰총장이 칼시·폴리마켓의 스포츠 베팅을 허용한 CFTC 규칙을 막아 달라며 소송을 냈다. 같은 날 코인베이스는 JP모건·엔비디아·애플 등 55개 종목의 만기 없는 주식 선물을 미국 고객에게 상장했다. 지난주 하루 23시간 거래 개시에 이어 주식시장의 '암호화폐식' 변화가 이어진다.</p>
 </div>
-
-<div class="standalone-item">
+<div class="standalone-item jfnb-card" data-card-index="19" data-card-title="'GTA 6', 美 게임 사상 최대 출시 기록 (12/16, 12/18)" data-card-type="cluster" id="art-19">
 <h3>'GTA 6', 美 게임 사상 최대 출시 기록 (12/16, 12/18)</h3>
 <p>서카나 집계로 GTA 6가 출시 한 달 달러 매출 기준 미국 비디오게임 사상 최대 출시 성과를 냈다. 한편 엑스박스는 GTA 6 업적 이름을 악용한 '욕설 대량 신고'로 정지된 계정들을 복구해야 했다. 지난주 게임 어워드 8관왕에 이은 흥행 확인이다.</p>
 </div>
 </section>
-
 <section class="picks">
 <div class="sec-head"><span>💡</span><h2>Claude's Pick</h2></div>
-
-<div class="pick-item">
+<div class="pick-item jfnb-card" data-card-index="20" data-card-title="🧬 Anthropic, 클로드가 낸 생물학 '추측' 수만 건에 최대 1억 달러 검증비 (12/19)" data-card-type="cluster" id="art-20">
 <h3>🧬 Anthropic, 클로드가 낸 생물학 '추측' 수만 건에 최대 1억 달러 검증비 (12/19)</h3>
 <p>Anthropic이 클로드 에이전트가 만든 생물학 가설 수만 건을 공개하고, 이를 실험으로 확인할 과학자들에게 최대 1억 달러를 내걸었다. AI가 가설을 대량으로 내고 사람이 실험실에서 걸러내는 분업을 공식화한 것이다(와이어드는 AI가 연구 우선순위를 정하는 방식에 반대하는 과학자도 있다고 전했다). 선정 이유: 같은 주 Anthropic은 '속도 조절'을 외치는 회사(4위)이자 월가가 '조 단위 매출'을 기대하는 상장사(2위)였고, 영국 직원 평균 연봉이 120만 파운드로 두 배가 됐다는 공시와 사이버국장 지명자의 Anthropic 주식 매입 논란까지 겹쳤다. 'AI가 과학을 한다'는 주장이 실험실에서 검증되는 첫 대규모 시험대다.</p>
 </div>
-
-<div class="pick-item">
+<div class="pick-item jfnb-card" data-card-index="21" data-card-title="🔕 'AI 끄기' 버튼이 상품이 됐다 — 구글 학교 AI 검색 끄기, 어도비 생성형 AI 일괄 끄기, 애플워치 상시 듣기 연기 (12/15, 12/17)" data-card-type="cluster" id="art-21">
 <h3>🔕 'AI 끄기' 버튼이 상품이 됐다 — 구글 학교 AI 검색 끄기, 어도비 생성형 AI 일괄 끄기, 애플워치 상시 듣기 연기 (12/15, 12/17)</h3>
 <p>구글은 FTC 합의로 학교가 AI 모드·AI 요약을 끌 수 있게 했고, 어도비는 포토샵·라이트룸의 생성형 AI 기능을 한꺼번에 끄는 설정을 내놨다. 애플은 대화를 늘 듣는 애플워치 기능 출시를 무기한 미뤘다. 선정 이유: 한 해 내내 'AI를 어디에나 넣는' 경쟁이었다면, 연말에는 규제(7위)와 이용자 반발이 '끌 수 있는 권리'를 끌어냈다. AI 기능을 기본값으로 밀어붙이던 제품 전략이 선택형으로 바뀌는 신호일 수 있다.</p>
 </div>
 </section>
-
 <section>
 <div class="sec-head"><span>📊</span><h2>주간 통계</h2></div>
 <div class="stats-grid">
@@ -363,8 +349,59 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);
 </section>
 </main>
 </div>
-<footer>
-<p>Generated by Claude | Weekly Briefing v1.9</p>
+
+<footer class="reader-footer">
+<div class="scroll-to-top-wrap">
+<button class="scroll-to-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" type="button">↑ 맨 위로</button>
+</div>
+<a href="../archive.html">← 아카이브로 돌아가기</a>
+<div class="footer-counter" id="visitor-counter-wrap" style="display:none;">
+    Today: <span class="counter-number" id="visitor-count-daily">0</span>
+      |  
+    Total: <span class="counter-number" id="visitor-count">0</span>
+</div>
 </footer>
-</body>
+<script>
+(function(){
+  var API_BASE='https://abacus.jasoncameron.dev';
+  var NAMESPACE='hong4137-briefing';
+  var LS_KEY='jfnb-visited-date';
+  function getKstDate(){
+    return new Date(Date.now()+9*3600*1000).toISOString().slice(0,10);
+  }
+  function getKstDailyKey(){ return 'daily-'+getKstDate(); }
+  var todayStr=getKstDate();
+  var hasVisited=false;
+  try{ hasVisited=(localStorage.getItem(LS_KEY)===todayStr); }catch(e){}
+  var mode=hasVisited?'get':'hit';
+  var totalVal=null,dailyVal=null;
+  var wrap=document.getElementById('visitor-counter-wrap');
+  var sDly=document.getElementById('visitor-count-daily');
+  var sTot=document.getElementById('visitor-count');
+  function renderUI(){
+    if(!wrap||totalVal===null)return;
+    wrap.style.display='';
+    if(sTot)sTot.textContent=totalVal.toLocaleString();
+    if(sDly)sDly.textContent=dailyVal!==null?dailyVal.toLocaleString():'...';
+  }
+  fetch(API_BASE+'/'+mode+'/'+NAMESPACE+'/global')
+    .then(function(r){return r.ok?r.json():Promise.reject();})
+    .then(function(d){
+      var t=d.value!=null?d.value:d.count;
+      if(typeof t!=='number')return;
+      totalVal=t;
+      if(!hasVisited){try{localStorage.setItem(LS_KEY,todayStr);}catch(e){}}
+      renderUI();
+    })
+    .catch(function(){});
+  fetch(API_BASE+'/'+mode+'/'+NAMESPACE+'/'+getKstDailyKey())
+    .then(function(r){return r.ok?r.json():{value:0};})
+    .then(function(d){
+      var v=d.value!=null?d.value:d.count;
+      dailyVal=typeof v==='number'?v:0;
+      renderUI();
+    })
+    .catch(function(){dailyVal=0;renderUI();});
+})();
+</script></body>
 </html>
