@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI발 해킹 폭증에 보안업계 한계 | 美 상원 칩 수출통제 통과 | 호주 내무부 해킹 | Jae's Briefing</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(180deg, #0a0a0f 0%, #12121a 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.date-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.summary {
+    color: #a0a0a0;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #667eea;
+    color: #fff;
+}
+
+.article-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.article-card:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.article-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.article-title-kr {
+    font-size: 1rem;
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+.article-summary {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.85rem;
+}
+
+.source {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.article-meta a {
+    color: #4a9eff;
+    text-decoration: none;
+}
+
+.article-meta a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.badge-hot {
+    background: linear-gradient(135deg, #ff3b3b, #ff8c42);
+    color: #fff;
+}
+
+.badge-breaking {
+    background: #ff3b3b;
+    color: #fff;
+    animation: pulse 2s infinite;
+}
+
+.badge-update {
+    background: #22c55e;
+    color: #fff;
+}
+
+.badge-new {
+    background: #4a9eff;
+    color: #fff;
+}
+
+.badge-pick {
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: #fff;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.top-section .article-card {
+    background: rgba(255, 59, 59, 0.05);
+    border-color: rgba(255, 59, 59, 0.2);
+}
+
+.picks-section .article-card {
+    background: rgba(168, 85, 247, 0.05);
+    border-color: rgba(168, 85, 247, 0.2);
+}
+
+/* v3.6 「어제에 이어」 — 짧게, 카드보다 가볍게 */
+.followup-section {
+    margin-bottom: 40px;
+    padding: 16px 20px;
+    background: rgba(34, 197, 94, 0.05);
+    border: 1px solid rgba(34, 197, 94, 0.18);
+    border-radius: 12px;
+}
+
+.followup-section .section-title {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom-color: rgba(34, 197, 94, 0.5);
+}
+
+.followup-list {
+    list-style: none;
+}
+
+.followup-item {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #c8c8c8;
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+}
+
+.followup-item:last-child {
+    border-bottom: none;
+}
+
+.fu-subject {
+    color: #22c55e;
+    margin-right: 6px;
+}
+
+.followup-item a {
+    color: #4a9eff;
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.pick-reason {
+    font-size: 0.85rem;
+    color: #a855f7;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.market-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.market-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.market-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.market-change {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.market-change.positive {
+    color: #22c55e;
+}
+
+.market-change.negative {
+    color: #ff3b3b;
+}
+
+footer {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #666;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.4rem;
+    }
+    .article-card {
+        padding: 20px;
+    }
+    .market-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<div class="date-badge">2026년 12월 21일 월요일</div>
+<h1 class="title">AI발 해킹에 보안업계 &#x27;한계&#x27; | 美 상원 칩 수출통제 3법 통과 | 호주 내무부까지 뚫린 해킹 물결</h1>
+<p class="summary">AI가 지휘하는 사이버 공격이 급증하면서 CISO와 보안업체들이 &#x27;한계&#x27;를 호소하고, 호주에서는 내무부까지 해킹 물결에 휩쓸렸다. 미 상원은 엔비디아 밀반출 스캔들 속에 칩 수출통제 법안 3건을 통과시켜 하원으로 넘겼다. AI 전력 수요에 소형모듈원전(SMR) 경쟁이 붙었고, 폴리마켓 내부자 거래 재판은 엇갈린 평결로 끝났다.</p>
+</header>
+<section class="section followup-section">
+<h2 class="section-title">🔁 어제에 이어</h2>
+<ul class="followup-list">
+<li class="followup-item" data-prev="2026-12-19#art-3">
+<b class="fu-subject">Anthropic</b> Anthropic 주가가 12% 급등하며 사상 처음으로 시가총액 2조 달러 위에서 장을 마쳤다. 11월 기록적 IPO 뒤 나스닥 데뷔 초반의 부진을 털어낸 흐름이다.
+<a href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html" target="_blank">원문</a> · <a href="2026-12-19.html#art-3">어제 기사</a>
+</li>
+<li class="followup-item" data-prev="2026-12-19">
+<b class="fu-subject">메가스피드·칩 밀반출</b> 대만 경제부가 AI 칩 밀반출 문제로 미국 수출 블랙리스트에 오른 자국 기업들이 대만 국내 규정도 어겼는지 조사하겠다고 밝혔다.
+<a href="https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion" target="_blank">원문</a> · <a href="2026-12-19.html">어제 기사</a>
+</li>
+</ul>
+</section>
+<section class="section top-section">
+<h2 class="section-title">🔥 TOP Headlines</h2>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Cybersecurity leaders are not alright</h3>
+<p class="article-title-kr">AI발 사이버 공격 폭증에 &quot;보안 책임자들이 버티지 못한다&quot;… 보안업계 &#x27;한계 상황&#x27;</p>
+<p class="article-summary">AI가 주도하는 사이버 공격이 크게 늘면서 기업 보안 책임자(CISO)들이 범죄 조직과 국가 배후 공격자를 막아낼 수 있을지 불안을 호소하고 있다. 일부는 최악은 아직 오지 않았다고 본다. Guardian은 공격을 지휘하는 AI 시스템이 등장하며 보안업체들이 &#x27;포화 상태&#x27;에 빠졌고 &#x27;매우 험난한 한 해&#x27;가 예상된다고 전했고, BBC는 최근 두 달 사이 해킹이 폭발적으로 늘어 공공 서비스와 대형 브랜드가 잇따라 피해를 입었다고 짚었다. 마이크로소프트 사티아 나델라 CEO는 방어자들에게 최신 AI 역량을 먼저, 더 싸게 제공해야 한다고 촉구했다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Hero, BBC, Guardian, Bloomberg 다매체 보도</span>
+<a href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Australia&#x27;s Home Affairs department hit in latest wave of cyber-attacks</h3>
+<p class="article-title-kr">호주 내무부도 뚫렸다… 쉼 없는 해킹 물결, 정부 기관까지 확산</p>
+<p class="article-summary">호주 내무부가 사이버 공격을 받았다고 밝혔다. Bloomberg는 전례 없는 전국적 해킹 물결 속에서 공격당한 정부 사이트 가운데 가장 상징적인 곳이라고 전했다. 같은 기간 대형 할인점 케이마트가 제3자 서비스 업체 요트포(Yotpo) 해킹으로 데이터를 잃은 기업 명단에 합류했고, 슈퍼마켓 체인 알디의 호주 법인도 일부 시스템이 &#x27;보안 사고&#x27;에 영향을 받았다고 공지했다. Guardian은 AI를 활용한 데이터 유출이 더 이어질 수 있다며 &#x27;해코칼립스&#x27;에 끝이 보이지 않는다고 평가했다.</p>
+<div class="article-meta">
+<span class="source">BBC Hero, Bloomberg, Guardian 다매체 보도</span>
+<a href="https://bbc.com/news/articles/cqp8686d0k52o" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">US Senate passes chip export restrictions in wake of Nvidia scandal</h3>
+<p class="article-title-kr">美 상원, 엔비디아 스캔들 속 칩 수출통제 법안 3건 통과… 하원으로</p>
+<p class="article-summary">미 상원이 엔비디아 칩 밀반출 스캔들을 계기로 AI 칩 수출통제 법안을 통과시켜 하원으로 넘겼다. CNBC에 따르면 법안에는 주목받아 온 AI Overwatch Act, Chip Security Act, MATCH Act의 조항이 담겼다. SCMP는 이 3개 법안이 중국의 보복과 동맹국과의 마찰을 부를 수 있다고 지적했고, 의회는 성탄절 전 하원 표결을 목표로 서두르고 있다. TechCrunch는 하원이 월요일에 법안을 다룰 수 있다고 전했다.</p>
+<div class="article-meta">
+<span class="source">SCMP, CNBC, TechCrunch, Bloomberg 다매체 보도</span>
+<a href="https://scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Countries are racing to build small nuclear reactors. They disagree on who should pay</h3>
+<p class="article-title-kr">소형원전(SMR) 건설 경쟁… &quot;누가 돈을 낼 것인가&quot;는 나라마다 제각각</p>
+<p class="article-summary">원자력이 다시 주목받으면서 각국 정부가 더 싸고 빨리 지을 수 있는 소형모듈원전(SMR)으로 눈을 돌리고 있지만, 비용을 누가 부담할지에 대해선 생각이 갈린다. 같은 날 Bloomberg는 아마존이 미국 펜실베이니아의 비스트라(Vistra) 원전 부지에 차세대 소형 원자로 12기를 짓는 프로젝트에 투자할 계획이라고 보도했다. AI 데이터센터 전력 확보 경쟁이 원전 투자로 이어지는 흐름이다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero, Bloomberg</span>
+<a href="https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case</h3>
+<p class="article-title-kr">폴리마켓 &#x27;마두로 체포 베팅&#x27; 특수부대원, 내부자거래 무죄·통신사기 유죄</p>
+<p class="article-summary">니콜라스 마두로 체포 작전에 베팅해 40만 달러 넘게 번 미군 특수부대원 개넌 켄 밴다이크 사건에서 엇갈린 평결이 나왔다. 배심원단은 통신사기 혐의는 유죄로 봤지만 내부자 거래 등 나머지 4개 혐의는 무죄로 판단했다. 예측시장의 내부자 거래를 단속하려는 미 연방 당국에는 타격이라는 평가다.</p>
+<div class="article-meta">
+<span class="source">Wired Hero, CNBC</span>
+<a href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-hot">HOT</span>
+<h3 class="article-title">I Let OpenAI&#x27;s Skydive Loose on My iPhone—and I Could Barely Keep Up</h3>
+<p class="article-title-kr">오픈AI &#x27;스카이다이브&#x27;, 윈도우·저가 요금제로 확대… &quot;따라가기 벅찰 만큼 빠르다&quot;</p>
+<p class="article-summary">오픈AI가 이번 주 macOS용으로 내놓은 음성 기반 컴퓨터 조작 모드 &#x27;스카이다이브&#x27;를 ChatGPT 윈도우 데스크톱 앱에도 출시하고, 더 저렴한 ChatGPT 요금제에도 열었다. Wired 기자가 아이폰에서 써 본 결과 스카이다이브는 캔디크러시를 플레이하고 틱톡 DM에 답하고 닥터마틴 신발값을 흥정해 20달러를 깎아냈다. 기자는 &#x27;무서울 만큼 빠르다&#x27;고 평했다.</p>
+<div class="article-meta">
+<span class="source">Wired Hero, The Verge</span>
+<a href="https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section ai-section">
+<h2 class="section-title">🤖 AI/기술</h2>
+<article class="article-card">
+<h3 class="article-title">How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI</h3>
+<p class="article-title-kr">콘솔 전용 GTA VI, 팬들이 AI 써서 PC로 &#x27;불법 이식&#x27;</p>
+<p class="article-summary">공식 PC판이 없는 GTA VI를 팬들이 AI의 도움을 받아 PC에서 돌리고 있다. 다만 애널리스트들은 향후 PC판 판매에 미칠 영향은 작을 것으로 본다. The Verge는 미국 역대 최대 게임 출시 기록을 세운 GTA VI가 결국 사람의 손으로 만든 결과물이라며 &#x27;AI는 GTA VI를 만들 수 없다&#x27;고 짚었다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero, The Verge</span>
+<a href="https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">I asked an AI bot to make my phone calls. Here&#x27;s what happened</h3>
+<p class="article-title-kr">AI 비서가 대신 거는 전화 수백만 통… &quot;편리하지만 경고도 있다&quot;</p>
+<p class="article-summary">사람 대신 전화를 거는 AI 봇이 이미 수백만 건 단위로 쓰이고 있다. BBC 기자가 직접 AI에 전화를 맡겨 본 체험기로, 편리함과 함께 주의할 점도 짚었다. ZDNet도 구글의 새 무료 제미나이 에이전트에 전화를 맡겨 본 결과 &#x27;실제로 작동했다&#x27;고 전했다.</p>
+<div class="article-meta">
+<span class="source">BBC Hero, ZDNet</span>
+<a href="https://bbc.com/news/articles/cm0eve81dlxro" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Anthropic to block Claude from being used to pretrain new AI models</h3>
+<p class="article-title-kr">Anthropic, 클로드를 새 AI 모델 &#x27;사전학습&#x27;에 쓰지 못하게 막는다</p>
+<p class="article-summary">Anthropic이 자사 클로드를 새 AI 모델의 사전학습에 쓰는 것을 막겠다고 밝혔다. 회사 스스로 &#x27;이 방식은 인기가 없을 것&#x27;이라고 인정했다. TechCrunch는 안전을 위한 조치인지, 경쟁사를 &#x27;무력화&#x27;하려는 것인지 논란이 일고 있다고 전했다.</p>
+<div class="article-meta">
+<span class="source">CNBC, TechCrunch</span>
+<a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</h3>
+<p class="article-title-kr">오픈AI &quot;또 하나의 밀레니엄 난제 풀었다&quot;</p>
+<p class="article-summary">오픈AI가 수십 년간 세계 최고 수학자들도 풀지 못한 밀레니엄 상 문제 하나를 또 풀었다고 주장했다. 검증되면 최근 이어지고 있는 AI의 획기적 성과 목록에 하나가 더해진다.</p>
+<div class="article-meta">
+<span class="source">The Verge</span>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">a16z star Martin Casado on why we shouldn&#x27;t fear an AI security apocalypse</h3>
+<p class="article-title-kr">a16z 마틴 카사도 &quot;AI 보안 종말론은 과장&quot;</p>
+<p class="article-summary">앤드리슨 호로위츠의 스타 AI 투자자 마틴 카사도는 AI에 대해 걱정되는 것이 여럿 있지만 사이버보안은 두렵지 않다고 말했다. AI발 해킹 급증으로 보안업계가 경고음을 내는 가운데 나온 반론이다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch Hero</span>
+<a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Modelling agencies urge fashion brands to disclose use of AI-generated models</h3>
+<p class="article-title-kr">모델 에이전시들 &quot;AI 모델 쓰면 밝혀라&quot;… 패션 브랜드에 공개 촉구</p>
+<p class="article-summary">주요 모델 에이전시들이 비용 압박 속에 브랜드들이 AI 생성 이미지를 쓰면서 예약이 줄고 있다며, AI 모델 사용 사실을 공개하라고 요구하고 나섰다. 모델들은 자신의 미래를 걱정하고 있다.</p>
+<div class="article-meta">
+<span class="source">Guardian Hero</span>
+<a href="https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">FAA whistleblower says AI rollout is leaving air traffic controllers &#x27;confused and frustrated&#x27;</h3>
+<p class="article-title-kr">美 FAA 내부고발 &quot;AI 도입 서두르다 관제사들 혼란&quot;</p>
+<p class="article-summary">미 연방항공청(FAA)의 한 항공관제사가 &#x27;SMART&#x27;라는 AI 도구의 &#x27;성급한 도입&#x27;으로 동료들이 혼란스러워하고 좌절하고 있다고 밝혔다. 안전이 핵심인 공공 업무에 AI를 들이는 속도를 둘러싼 우려다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch</span>
+<a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section econ-section">
+<h2 class="section-title">💰 경제/비즈니스</h2>
+<article class="article-card">
+<h3 class="article-title">Sequoia&#x27;s returns hold up, most of its peers do not, UC&#x27;s portfolio indicates</h3>
+<p class="article-title-kr">캘리포니아대 포트폴리오로 본 VC 성적표… 세쿼이아만 버텼다</p>
+<p class="article-summary">캘리포니아대(UC) 기금 포트폴리오 자료를 보면 세쿼이아의 수익률은 유지됐지만 다른 벤처캐피털 대부분은 그렇지 못했다. TechCrunch는 벤처에서 한 번의 대박 펀드가 다음 펀드를 보장하지 않으며, 운용사와 결별하기도 생각보다 어렵다고 짚었다.</p>
+<div class="article-meta">
+<span class="source">TechCrunch</span>
+<a href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Tesla spent 2026 quietly quitting the car business</h3>
+<p class="article-title-kr">테슬라, 2026년 내내 조용히 &#x27;자동차 사업&#x27;에서 손 뗐다</p>
+<p class="article-summary">The Verge는 테슬라가 올해 로봇과 사이버캡 쪽으로 무게를 옮기며 사실상 자동차 사업에서 조용히 발을 빼 왔다고 분석했다. 같은 시기 테슬라는 오토파일럿 마케팅이 소비자를 오도했다는 캘리포니아 차량국(DMV) 판단을 뒤집으려다 패소했다(Bloomberg).</p>
+<div class="article-meta">
+<span class="source">The Verge, Bloomberg</span>
+<a href="https://theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Robot vacuum maker Dreame faces scrutiny amid reports of CES withdrawal</h3>
+<p class="article-title-kr">中 로봇청소기 드리미, CES 불참설 속 재무 점검 대상에</p>
+<p class="article-summary">중국 로봇청소기 업체 드리미가 CES 불참 보도 속에 재무 상태를 둘러싼 의문에 휩싸였다. 회사는 CES 참가 취소 여부는 밝히지 않은 채 &#x27;글로벌 입지를 계속 넓히겠다&#x27;고만 했다.</p>
+<div class="article-meta">
+<span class="source">SCMP Hero</span>
+<a href="https://scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal?module=top_story&amp;pgtype=section" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section platform-section">
+<h2 class="section-title">📱 플랫폼/프라이버시</h2>
+<article class="article-card">
+<h3 class="article-title">How long can organisations keep your data, and should you be concerned?</h3>
+<p class="article-title-kr">탈퇴해도 남는 내 정보… 기업은 데이터를 얼마나 보관할 수 있나</p>
+<p class="article-summary">최근 몇 주 사이 휴지 브랜드부터 축구 클럽까지 각종 기업 고객이 해킹 피해에 휘말렸다. 거래를 끊거나 계정을 닫아도 데이터는 수년간 보관될 수 있다며, Guardian이 보관 기한과 대처법을 정리했다.</p>
+<div class="article-meta">
+<span class="source">Guardian Hero</span>
+<a href="https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">Celebrities Aren&#x27;t the Worst Part of the Border Control Data Exposures</h3>
+<p class="article-title-kr">국경관리 여행 데이터 노출 파문… 여러 나라 조사 착수, 피해자 통보는 아직</p>
+<p class="article-summary">Wired가 폭로한 광범위한 여행 데이터 노출 이후 여러 나라가 결함 조사에 들어갔다. 그러나 영향을 받은 개인들은 아직 개인정보 위험에 대해 통보받지 못했다.</p>
+<div class="article-meta">
+<span class="source">Wired</span>
+<a href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">His stunning exam results sparked suspicions of AI cheating - then he was found dead</h3>
+<p class="article-title-kr">놀라운 시험 성적에 &#x27;AI 부정행위&#x27; 의심받던 한국 학습 코치, 숨진 채 발견</p>
+<p class="article-summary">뛰어난 시험 성적으로 AI 부정행위 의혹을 받던 학습 코치 이진우 씨가 숨진 채 발견됐다. BBC는 그의 죽음이 한국 청년의 미래를 시험이 좌우하는 현실을 드러냈다고 전했다.</p>
+<div class="article-meta">
+<span class="source">BBC</span>
+<a href="https://bbc.com/news/articles/cwgklldrp8lko" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section hw-section">
+<h2 class="section-title">🔧 하드웨어/기타</h2>
+<article class="article-card">
+<h3 class="article-title">SpaceX aborts test flight of Starship, largest rocket ever flown</h3>
+<p class="article-title-kr">스페이스X, 스타십 시험비행 중단… 지상 추진제 설비 누출</p>
+<p class="article-summary">스페이스X가 역대 최대 로켓 스타십의 시험비행 발사를 중단했다. 회사 측은 로켓의 지상 쪽 추진제 공급 시스템에서 누출이 발견됐다고 설명했다.</p>
+<div class="article-meta">
+<span class="source">CNBC Hero</span>
+<a href="https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">A Kill Switch for AI Chips Is a Security Nightmare</h3>
+<p class="article-title-kr">&quot;AI 칩 킬스위치는 보안 악몽&quot;</p>
+<p class="article-summary">Wired는 AI 칩에 원격 차단 장치(킬스위치)를 넣자는 구상이 오히려 보안상 악몽이 될 수 있다고 지적했다. 미 상원이 칩 수출통제 법안을 통과시킨 시점과 맞물린 논쟁이다.</p>
+<div class="article-meta">
+<span class="source">Wired</span>
+<a href="https://wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<h3 class="article-title">It sure looks like LG tried to cheat on TV benchmarks earlier this year</h3>
+<p class="article-title-kr">LG·삼성 등 TV 펌웨어에 &#x27;RTINGS 측정&#x27; 흔적… 벤치마크 조작 의혹</p>
+<p class="article-summary">제품 테스트 사이트 RTINGS가 삼성, 하이센스, TCL, LG 등 여러 제조사 TV 펌웨어에서 자사 이름과 측정 테스트를 가리키는 문자열을 다수 발견했다. The Verge는 특히 LG가 올해 초 벤치마크에서 부정을 시도한 것으로 보인다고 짚었다.</p>
+<div class="article-meta">
+<span class="source">The Verge</span>
+<a href="https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<section class="section picks-section">
+<h2 class="section-title">💎 Claude's Pick</h2>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">FTC and DOJ say that reverse acquihires need to go through antitrust review</h3>
+<p class="article-title-kr">FTC·DOJ &quot;&#x27;역인수고용&#x27;도 반독점 심사 대상&quot;</p>
+<p class="article-summary">빅테크가 스타트업의 인재와 기술을 함께 흡수하는 이른바 &#x27;역(逆)인수고용(reverse acquihire)&#x27;이 AI 시대에 흔해지자, 미 연방거래위원회(FTC)와 법무부(DOJ)가 이런 거래도 반독점 심사를 거쳐야 한다는 정책 성명을 냈다.</p>
+<p class="pick-reason">선정 이유: 규제/정책 변화 초기 신호 + 대기업 조용한 움직임 — AI 인재 M&amp;A 구조 전반에 영향, 투자 관점 의미</p>
+<div class="article-meta">
+<span class="source">The Verge</span>
+<a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Trump&#x27;s Asia Policy Raises Risks for US Allies</h3>
+<p class="article-title-kr">트럼프 &#x27;주한미군 철수&#x27; 시사·대만 반도체 발언… 동맹 리스크 커진다</p>
+<p class="article-summary">Bloomberg는 트럼프 대통령이 주한미군을 철수할 수 있다고 시사하고 대만 반도체 산업에 대해 발언한 것이 미국 외교 정책에 의문을 키우고 있다고 분석했다.</p>
+<p class="pick-reason">선정 이유: 한국 시장 연관성 + 반도체 공급망 — 정책 리스크 초기 신호</p>
+<div class="article-meta">
+<span class="source">Bloomberg</span>
+<a href="https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video" target="_blank">원문 보기 →</a>
+</div>
+</article>
+<article class="article-card">
+<span class="badge badge-pick">PICK</span>
+<h3 class="article-title">Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months</h3>
+<p class="article-title-kr">오라클·오픈AI 뉴멕시코 데이터센터 가스관, 또 3개월 지연</p>
+<p class="article-summary">오라클이 오픈AI를 위해 뉴멕시코에 짓고 있는 대형 데이터센터에 전력을 공급할 천연가스 파이프라인 완공이 다시 3개월 늦춰졌다. Bloomberg는 AI 인프라 투자 사이클이 자금 조달 부담이라는 새 과제에 부딪혔다는 분석도 함께 내놨다.</p>
+<p class="pick-reason">선정 이유: AI 인프라 + 투자 관점 — 전력 병목이 AI 데이터센터 일정을 좌우하는 신호</p>
+<div class="article-meta">
+<span class="source">Bloomberg</span>
+<a href="https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months" target="_blank">원문 보기 →</a>
+</div>
+</article>
+</section>
+<footer>
+<p>Jae's Briefing | AI·기술·반도체 외신 브리핑</p>
+<p>기사 25건 | 섹션 6개 | Pick 3건</p>
+<p><a href="https://hong4137.github.io/briefing">홈으로</a> · <a href="https://hong4137.github.io/briefing/archive">아카이브</a></p>
+</footer>
+</div>
+</body>
+</html>
