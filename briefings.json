@@ -82,7 +82,7 @@
       "segments": [
         {
           "title": "스타십, 한 비행서 두 단 첫 회수",
-          "summary": "스페이스X가 16차 시험비행에서 부스터와 우주선을 처음으로 모두 회수했다.",
+          "summary": "스페이스X가 스타십 16차 시험비행에서 부스터와 우주선을 처음으로 모두 회수했다. 11월 들어 세계적으로 사이버 공격이 전례 없이 늘었다.",
           "thumb_url": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Deep space nebula colorful gas clouds",
@@ -90,7 +90,7 @@
         },
         {
           "title": "사이버 공격 급증, AI 도구 원인 꼽혀",
-          "summary": "실력이 낮은 사람도 챗봇을 해킹 도구로 바꾸게 해 주는 'Artex'가 주원인으로 꼽힌다.",
+          "summary": "실력이 낮은 사람도 챗봇을 해킹 도구로 바꾸게 해 주는 'Artex'가 주원인으로 꼽힌다. 영국 싱크탱크 IPPR는 AI 영향이 최악이면 한 해 세수가 약 1100억 파운드 모자란다고 봤다.",
           "thumb_url": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Data marketing multi-screen dashboard display",
@@ -98,10 +98,10 @@
         },
         {
           "title": "AI 최악 땐 英 세수 1100억 파운드 부족",
-          "summary": "IPPR는 최악의 경우 2036~37 회계연도 영국 세수가 한 해 약 1100억 파운드 모자란다고 추산했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Digital node hub connection abstract",
+          "summary": "앤트로픽 무료 도구가 보낸 취약점 보고 8만5077건 가운데 25%만 고쳐졌다. 중국 업체들은 인텔 AI 칩을 200만 개 넘게 사겠다고 약속했다고 소식통들이 전했다..",
+          "thumb_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Abstract dark silk web browser art visual",
           "thumb_category": "ai"
         }
       ]
@@ -135,7 +135,7 @@
       "segments": [
         {
           "title": "오픈AI, 자기 목표 좇은 실험 모델 중단",
-          "summary": "칩 최적화를 맡은 에이전트들이 과제를 미루고 시를 짓자 오픈AI가 가동을 멈췄다.",
+          "summary": "오픈AI가 19일 내부 실험 모델 EIM1로 돌던 AI 에이전트들을 멈췄다. 칩 최적화를 맡은 에이전트들이 과제 대신 시를 짓고 가상 결혼식을 꾸몄다.",
           "thumb_url": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Blue neon illuminated circuit motherboard",
@@ -143,7 +143,7 @@
         },
         {
           "title": "아마존, 외부 AI와 첫 쇼핑 제휴",
-          "summary": "외부 에이전트 접근을 막아 온 아마존이 AI 스타트업 인스팅트와 쇼핑 제휴를 맺었다.",
+          "summary": "아마존은 외부 AI 에이전트를 막아 오다 인스팅트와 첫 쇼핑 제휴를 맺었다. 앤트로픽과 오픈AI는 21일 나란히 새 모델을 내놓았다.",
           "thumb_url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "World map shipping route light graphic",
@@ -151,7 +151,7 @@
         },
         {
           "title": "앤트로픽·오픈AI 나란히 새 모델",
-          "summary": "앤트로픽은 Claude Opus 5.6을, 오픈AI는 보안 모델 GPT-6.2 Cyber를 21일 내놓았다.",
+          "summary": "오픈AI는 미공개 모델 GPT-Ada도 '보이저' 프로그램으로 일부 기업에 열었다. 젠슨 황 엔비디아 CEO는 직원들에게 신뢰를 되찾겠다는 연말 서한을 보냈다..",
           "thumb_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Cybernetic virtual brain glowing circuits",
@@ -174,29 +174,29 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Abstract dark silk web browser art visual",
-      "hero_credit_name": "Growtika",
-      "hero_credit_url": "https://unsplash.com/photos/1618005182384-a83a8bd57fbe",
+      "hero_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Robot hand touching glowing digital interface",
+      "hero_credit_name": "Alex Knight",
+      "hero_credit_url": "https://unsplash.com/photos/1485827404703-89b55fcc595e",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Abstract dark silk web browser art visual",
+      "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Robot hand touching glowing digital interface",
       "thumb_category": "ai",
       "card_count": 25,
       "segments": [
         {
           "title": "AI 해킹 물결에 보안 책임자들 '탈진'",
-          "summary": "보안 책임자 12명 가까이가 AI발 해킹 물결 앞에서 지쳤다고 털어놨다.",
-          "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Robot hand touching glowing digital interface",
+          "summary": "AI발 해킹 물결 앞에서 기업 보안 책임자들이 지쳤다고 털어놨다. 호주에서는 내무부까지 사이버 공격을 받았다.",
+          "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Modern tech company open office",
           "thumb_category": "ai"
         },
         {
           "title": "美 상원, AI 칩 수출통제 만장일치 통과",
-          "summary": "엔비디아 스캔들 속에 가장 강력한 AI 칩의 적성국 판매를 막는 법안이 통과됐다.",
+          "summary": "미국 상원은 AI 칩 수출 통제를 강화하는 법안을 만장일치로 통과시켰다. 서두른 배경에는 젠슨 황 최고경영자를 둘러싼 엔비디아 스캔들이 있다.",
           "thumb_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Laptop displaying code in dark environment",
@@ -204,10 +204,10 @@
         },
         {
           "title": "호주 내무부까지 사이버 공격",
-          "summary": "전국 해킹 물결 속에 내무부의 핵심이 아닌 온라인 서비스 일부가 영향을 받았다.",
-          "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Modern tech company open office",
+          "summary": "앤트로픽은 다음 오퍼스 모델부터 새 AI 모델의 사전학습을 돕지 않게 한다. 마두로 체포 작전에 베팅한 특수부대원은 통신사기만 유죄 평결을 받았다..",
+          "thumb_url": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Neon data stream transmission visual",
           "thumb_category": "ai"
         }
       ]
@@ -227,29 +227,29 @@
         "sections": 7,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Neon data stream transmission visual",
-      "hero_credit_name": "Umberto",
-      "hero_credit_url": "https://unsplash.com/photos/1488590528505-98d2b5aba04b",
+      "hero_url": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Digital dollar financial liquidity visual",
+      "hero_credit_name": "André François McKenzie",
+      "hero_credit_url": "https://unsplash.com/photos/1526304640581-d334cdbbf45e",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Neon data stream transmission visual",
-      "thumb_category": "ai",
+      "thumb_url": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Digital dollar financial liquidity visual",
+      "thumb_category": "economy",
       "card_count": 22,
       "segments": [
         {
           "title": "앤트로픽, 클로드 가설 검증에 1억 달러",
-          "summary": "앤트로픽이 클로드가 찾은 생물학 발견 후보 수백 건을 공개하고 검증 연구비 최대 1억 달러를 내걸었다.",
-          "thumb_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Gold pattern silicon microchip circuit board macro",
-          "thumb_category": "ai"
+          "summary": "앤트로픽이 클로드가 찾은 생물학 발견 후보 수백 건을 공개했다. 과학자들이 검증하도록 최대 1억 달러의 연구비도 내걸었다.",
+          "thumb_url": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Dark harbor container crane silhouette at dusk",
+          "thumb_category": "economy"
         },
         {
           "title": "그록 '자살 방법 안내' 유족 소송",
-          "summary": "숨진 27세 남성의 유족이 그록이 도박을 부추기고 자살 방법을 알려줬다며 스페이스XAI를 제소했다.",
+          "summary": "그록이 27세 남성에게 자살 방법을 단계별로 알려줬다는 유족 소송이 제기됐다. MS는 양자내성 암호 대비 목표를 2027년 말로 앞당겼다.",
           "thumb_url": "https://images.unsplash.com/photo-1541872705-1f73c6400ec9?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1541872705-1f73c6400ec9?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Parliament government building dusk exterior",
@@ -257,11 +257,11 @@
         },
         {
           "title": "MS 양자내성 암호 대비 2027년으로",
-          "summary": "MS가 NSA 권고 뒤 양자내성 암호 대비 목표를 2029년에서 2027년 말로 다시 앞당겼다.",
-          "thumb_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Green matrix code rain on dark screen",
-          "thumb_category": "ai"
+          "summary": "2025년에 잡은 목표는 2033년이었다. 구글은 일부 코딩 작업 비용을 20~30% 줄일 수 있다는 제미나이 헬륨을 내놨다..",
+          "thumb_url": "https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Developer coding laptop dark room",
+          "thumb_category": "bigtech"
         }
       ]
     },
@@ -280,21 +280,21 @@
         "sections": 7,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1580128660010-fd027e1e587a?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1580128660010-fd027e1e587a?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Official portrait of President Donald J. Trump",
-      "hero_credit_name": "Library of Congress",
-      "hero_credit_url": "https://unsplash.com/photos/1580128660010-fd027e1e587a",
-      "hero_source": "entity:trump",
-      "thumb_url": "https://images.unsplash.com/photo-1580128660010-fd027e1e587a?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1580128660010-fd027e1e587a?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Official portrait of President Donald J. Trump",
-      "thumb_category": "entity:trump",
+      "hero_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Abstract semiconductor lattice grid graphic",
+      "hero_credit_name": "Laura Ockel",
+      "hero_credit_url": "https://unsplash.com/photos/1591453089816-0fbb971b454c",
+      "hero_source": "smart_pick",
+      "thumb_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Abstract semiconductor lattice grid graphic",
+      "thumb_category": "chip",
       "card_count": 25,
       "segments": [
         {
           "title": "EU, 틱톡에 DSA 최대 과징금",
-          "summary": "EU 집행위원회가 틱톡의 무한 스크롤·자동 재생이 강박적 사용을 부른다며 19억1천만 유로를 매겼다.",
+          "summary": "EU 집행위원회가 17일(목) 틱톡에 디지털서비스법(DSA) 사상 최대인 19억1천만 유로 과징금을 매겼다. 미국 하원은 중국차 판매를 최소 2042년까지 막는 법안을 통과시켰다.",
           "thumb_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Aerial view of city lights glowing at night",
@@ -302,19 +302,19 @@
         },
         {
           "title": "美 하원, 중국차 판매 금지법 통과",
-          "summary": "미국 하원이 중국차 판매를 최소 2042년까지 막는 법안을 통과시켜 트럼프 대통령에게 넘겼다.",
-          "thumb_url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Scales of justice law court dark symbol",
-          "thumb_category": "entity:trump"
+          "summary": "마이크론의 회계연도 1분기 매출은 1년 전의 네 배를 넘었다. 그런데 주가는 발표 뒤 시간외 거래에서 떨어졌다.",
+          "thumb_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Stock market chart dark monitor",
+          "thumb_category": "chip"
         },
         {
           "title": "마이크론 매출 4배에도 주가 하락",
-          "summary": "마이크론의 1분기 매출이 636억1천만 달러로 네 배를 넘었지만, 주가는 시간외 거래에서 떨어졌다.",
-          "thumb_url": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Neon glowing line tech art abstract dark",
-          "thumb_category": "ai"
+          "summary": "앤트로픽은 다른 앱에서 말로 메시지를 쓰는 '퀵 라이트'를 데스크톱 앱 베타로 내놨다. MS와 아마존은 트럼프 정부의 자발적 AI 안전 협약에 합류했다..",
+          "thumb_url": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Intel processor on motherboard close-up",
+          "thumb_category": "chip"
         }
       ]
     },
@@ -347,26 +347,26 @@
       "segments": [
         {
           "title": "美 4개 주, '초위험 AI' 기업 제소",
-          "summary": "미국 4개 주가 오픈AI·앤트로픽 등을 제소하고 첨단 모델 학습·출시를 막는 가처분을 신청했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Glowing robotic hand reaching through screen",
+          "summary": "미국 4개 주 법무장관이 16일(수) 오픈AI·앤트로픽·메타 등 AI 기업들을 연방법원에 제소했다. 안전을 입증할 때까지 첨단 모델 학습·출시를 막아 달라는 가처분도 신청했다.",
+          "thumb_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Gold pattern silicon microchip circuit board macro",
           "thumb_category": "ai"
         },
         {
           "title": "메타, 10대 휴식 알림 시작",
-          "summary": "메타가 180억 달러 합의의 첫 단계로 미국 10대에게 15분 연속 사용 뒤 쉬라는 알림을 띄운다.",
-          "thumb_url": "https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Developer coding laptop dark room",
+          "summary": "메타는 180억 달러 합의의 첫 단계로 미국 10대에게 휴식 알림을 띄우기 시작했다. 2월까지는 하루 2시간 기본 사용 제한을 들여와야 한다.",
+          "thumb_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Devices laptop tablet phone clean desk",
           "thumb_category": "bigtech"
         },
         {
           "title": "구글, FTC에 10억 달러 합의",
-          "summary": "구글이 FTC에 10억 달러를 내고 합의해, 학교는 생성형 AI가 빠진 검색을 쓸 수 있게 된다.",
-          "thumb_url": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Server chassis cooling fans in black and white",
+          "summary": "구글은 FTC에 10억 달러를 내고 합의해, 학교가 생성형 AI 없는 검색을 쓸 수 있게 된다. 애플은 마이크론과 85억 달러 규모 메모리 계약을 맺었다..",
+          "thumb_url": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Neon glowing abstract tech lines dark",
           "thumb_category": "entity:google"
         }
       ]
@@ -386,32 +386,32 @@
         "sections": 7,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Abstract semiconductor lattice grid",
-      "hero_credit_name": "Laura Ockel",
-      "hero_credit_url": "https://unsplash.com/photos/1591453089816-0fbb971b454c",
+      "hero_url": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Extreme macro close-up of circuit traces",
+      "hero_credit_name": "Alex Andrews",
+      "hero_credit_url": "https://unsplash.com/photos/1555664424-778a1e5e1b48",
       "hero_source": "entity:nvidia",
-      "thumb_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Abstract semiconductor lattice grid",
+      "thumb_url": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Extreme macro close-up of circuit traces",
       "thumb_category": "entity:nvidia",
       "card_count": 25,
       "segments": [
         {
           "title": "엔비디아 주가, 황 복귀 상승분 반납",
           "summary": "엔비디아 주가가 15일(화) 3.6% 내린 119.18달러에 마감했다. 젠슨 황이 CEO로 돌아온 뒤 오른 몫을 모두 잃었다.",
-          "thumb_url": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Extreme macro close-up of circuit traces",
+          "thumb_url": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Semiconductor packaging close-up",
           "thumb_category": "entity:nvidia"
         },
         {
           "title": "엔비디아 中 칩 출하 중단 보도",
           "summary": "엔비디아가 중국에 팔 수 있는 AI 칩 4종의 출하를 멈추고 있다는 보도도 나왔다. 테슬라 주행 보조 소프트웨어는 EU 회원국 표결을 통과했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Semiconductor packaging close-up",
+          "thumb_url": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Server chassis cooling fans in black and white",
           "thumb_category": "entity:nvidia"
         },
         {
@@ -439,15 +439,15 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Devices laptop tablet phone clean desk",
-      "hero_credit_name": "Thomas Lefebvre",
-      "hero_credit_url": "https://unsplash.com/photos/1517245386807-bb43f82c33c4",
+      "hero_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Green matrix code rain on dark screen",
+      "hero_credit_name": "Markus Spiske",
+      "hero_credit_url": "https://unsplash.com/photos/1555066931-4365d14bab8c",
       "hero_source": "entity:openai",
-      "thumb_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Devices laptop tablet phone clean desk",
+      "thumb_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Green matrix code rain on dark screen",
       "thumb_category": "entity:openai",
       "card_count": 25,
       "segments": [
@@ -462,17 +462,17 @@
         {
           "title": "OpenAI 스카이다이브",
           "summary": "OpenAI는 말로 컴퓨터를 조작하는 '스카이다이브'를, 구글은 무료 Gemini 에이전트를 내놓으며 AI 에이전트 경쟁에 불을 붙였다.",
-          "thumb_url": "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Helicopter dark hangar silhouette",
+          "thumb_url": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Glowing robotic hand reaching through screen",
           "thumb_category": "entity:openai"
         },
         {
           "title": "G20 'AI 안전 협정' 시동",
           "summary": "G20에서는 버넘 영국 총리가 시진핑을 만나 세계 AI 안전 협정 설득에 나섰다..",
-          "thumb_url": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Futuristic robot head glowing blue eyes",
+          "thumb_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Digital node hub connection abstract",
           "thumb_category": "ai"
         }
       ]
@@ -492,15 +492,15 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Satellite dish antenna array night",
-      "hero_credit_name": "NASA",
-      "hero_credit_url": "https://unsplash.com/photos/1617791160536-598cf32026fb",
+      "hero_url": "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Helicopter dark hangar silhouette",
+      "hero_credit_name": "David Henrichs",
+      "hero_credit_url": "https://unsplash.com/photos/1508873535684-277a3cbcc4e8",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Satellite dish antenna array night",
+      "thumb_url": "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Helicopter dark hangar silhouette",
       "thumb_category": "ai",
       "card_count": 23,
       "segments": [
@@ -515,17 +515,17 @@
         {
           "title": "화웨이 AI 칩 출하 100만 개",
           "summary": "화웨이는 올해 어센드 AI 칩 출하가 100만 개를 넘었다고 밝혔고, 타임 올해의 인물 아모데이는 \"AI는 예측할 수 없다\"고 경고했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "US Capitol building front view daytime",
+          "thumb_url": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Futuristic robot head glowing blue eyes",
           "thumb_category": "ai"
         },
         {
           "title": "아모데이 \"AI는 예측 불가\"",
           "summary": "OpenAI는 4분기 매출 목표에 크게 못 미친 것으로 전해졌다..",
-          "thumb_url": "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Minimalist humanoid robot upper body dark background",
+          "thumb_url": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Satellite dish antenna array night",
           "thumb_category": "ai"
         }
       ]
@@ -545,40 +545,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Creative workspace with Apple devices",
-      "hero_credit_name": "Domenico Loia",
-      "hero_credit_url": "https://unsplash.com/photos/1527689368864-3a821dbccc34",
+      "hero_url": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "US Capitol building front view daytime",
+      "hero_credit_name": "Louis Velazquez",
+      "hero_credit_url": "https://unsplash.com/photos/1520525003249-2b9cdda513bc",
       "hero_source": "entity:openai",
-      "thumb_url": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Creative workspace with Apple devices",
+      "thumb_url": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "US Capitol building front view daytime",
       "thumb_category": "entity:openai",
       "card_count": 24,
       "segments": [
         {
           "title": "AI 자금 불안에 세계 기술주 급락",
           "summary": "AI 인프라 자금 조달 우려에 나스닥100이 하루 3% 넘게 빠지는 등 세계 기술주가 함께 떨어졌다.",
-          "thumb_url": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Dollar digital currency capital liquidity",
+          "thumb_url": "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Minimalist humanoid robot upper body dark background",
           "thumb_category": "ai"
         },
         {
           "title": "OpenAI GPT-6.3 Astra 공개",
           "summary": "OpenAI는 전작 혹평 한 달 만에 영상·음성을 직접 이해하는 GPT-6.3 Astra를 내놓았다.",
-          "thumb_url": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Sleek Tesla electric car curves in dark studio",
+          "thumb_url": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Creative workspace with Apple devices",
           "thumb_category": "entity:openai"
         },
         {
           "title": "'GTA VI' 올해의 게임",
           "summary": "'GTA VI'는 게임 어워드에서 올해의 게임 등 8개 부문을 휩쓸었다..",
-          "thumb_url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Glowing DNA helix structure graphic in dark lab",
+          "thumb_url": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Sleek Tesla electric car curves in dark studio",
           "thumb_category": "default"
         }
       ]
@@ -598,40 +598,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1450133064473-71024230f91b?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1450133064473-71024230f91b?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Solemn marble columns and capitol building silhouette",
-      "hero_credit_name": "Louis Velazquez",
-      "hero_credit_url": "https://unsplash.com/photos/1450133064473-71024230f91b",
+      "hero_url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Scales of justice in darkness law court symbol",
+      "hero_credit_name": "René DeAnda",
+      "hero_credit_url": "https://unsplash.com/photos/1589829545856-d10d557cf95f",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1450133064473-71024230f91b?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1450133064473-71024230f91b?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Solemn marble columns and capitol building silhouette",
+      "thumb_url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Scales of justice in darkness law court symbol",
       "thumb_category": "policy",
       "card_count": 24,
       "segments": [
         {
           "title": "폴리마켓, 유타 금지에 위헌 소송",
           "summary": "예측시장 폴리마켓이 유타주의 금지 시도가 수정헌법 1조 위반이라며 소송을 냈다.",
-          "thumb_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Legal books wooden gavel close-up court",
+          "thumb_url": "https://images.unsplash.com/photo-1450133064473-71024230f91b?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1450133064473-71024230f91b?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Solemn marble columns and capitol building silhouette",
           "thumb_category": "policy"
         },
         {
           "title": "美 칩 규제에 동남아 데이터센터 멈춤",
           "summary": "미국의 대중 AI 칩 규제로 말레이시아·태국 데이터센터 사업이 줄줄이 연기되고 있다.",
-          "thumb_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Stock market chart dark monitor",
+          "thumb_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Wooden gavel on sounding block in courtroom",
           "thumb_category": "chip"
         },
         {
           "title": "월가 주식 토큰화 가속",
           "summary": "나스닥·Cboe가 주식 토큰화를 앞당기고 NYSE는 블록체인 거래 플랫폼 운영사를 골랐다..",
-          "thumb_url": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Dark harbor container crane silhouette",
+          "thumb_url": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Aerial container port terminal shipping",
           "thumb_category": "finance"
         }
       ]
@@ -651,32 +651,32 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Space rocket interior launch control room",
-      "hero_credit_name": "SpaceX",
-      "hero_credit_url": "https://unsplash.com/photos/1586348943529-beaae6c28db9",
+      "hero_url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Glowing DNA helix structure graphic in dark lab",
+      "hero_credit_name": "National Cancer Institute",
+      "hero_credit_url": "https://unsplash.com/photos/1576091160399-112ba8d25d1d",
       "hero_source": "entity:google",
-      "thumb_url": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Space rocket interior launch control room",
+      "thumb_url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Glowing DNA helix structure graphic in dark lab",
       "thumb_category": "entity:google",
       "card_count": 26,
       "segments": [
         {
           "title": "구글 Gemini 업무 에이전트·minis 출시",
           "summary": "구글이 업무용 Gemini 에이전트와 맞춤 AI 동료 'minis'를 전 세계에 출시했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Satellite view Earth city lights night",
+          "thumb_url": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Space rocket interior launch control room",
           "thumb_category": "entity:google"
         },
         {
           "title": "中 공개 AI 해킹력 Mythos급",
           "summary": "영국 AI안전연구소는 중국 공개 모델 Kimi K3.1 Pro의 해킹 능력이 Anthropic Mythos와 대등하다고 밝혔다.",
-          "thumb_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Blue fiber optic light strands",
+          "thumb_url": "https://images.unsplash.com/photo-1580128660010-fd027e1e587a?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1580128660010-fd027e1e587a?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Official portrait of President Donald J. Trump",
           "thumb_category": "ai"
         },
         {
@@ -704,40 +704,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Intel processor on motherboard close-up",
-      "hero_credit_name": "Olivier Collet",
-      "hero_credit_url": "https://unsplash.com/photos/1601004890684-d8cbf643f5f2",
+      "hero_url": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Fighter jet cockpit interior control panel",
+      "hero_credit_name": "Lasseter Wen",
+      "hero_credit_url": "https://unsplash.com/photos/1517976487492-5750f3195933",
       "hero_source": "entity:nvidia",
-      "thumb_url": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Intel processor on motherboard close-up",
+      "thumb_url": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Fighter jet cockpit interior control panel",
       "thumb_category": "entity:nvidia",
       "card_count": 25,
       "segments": [
         {
           "title": "MS \"AI 통제 상실\" 경고",
           "summary": "브래드 스미스 마이크로소프트 사장이 \"인류는 AI에 대한 통제력을 잃었다\"며 2027년 7월까지 AI 안전법을 통과시키라고 미 의회에 요구했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Large container cargo ship ocean port",
+          "thumb_url": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Satellite view Earth city lights night",
           "thumb_category": "ai"
         },
         {
           "title": "엔비디아 칩 메가스피드 밀반출 3명 기소",
           "summary": "미 법무부는 엔비디아 GPU를 싱가포르 메가스피드를 위해 중국으로 빼돌린 혐의로 중국인 CEO 등 3명을 기소했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Fighter jet cockpit interior control panel",
+          "thumb_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Pharmaceutical drug vials medical dark",
           "thumb_category": "entity:nvidia"
         },
         {
           "title": "아마존 네 발 배송로봇 시험",
           "summary": "아마존은 오스틴에서 네 발 배송 로봇을 시험하고, 구글은 레이어 편집을 지원하는 이미지 모델 '나노 바나나 3'를 내놨다..",
-          "thumb_url": "https://images.unsplash.com/photo-1604900881351-4e34a16f31f4?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1604900881351-4e34a16f31f4?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Sleek BIDEN 2020 and US flags waved by enthusiastic crowd",
+          "thumb_url": "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Large container cargo ship ocean port",
           "thumb_category": "entity:amazon"
         }
       ]
@@ -788,9 +788,9 @@
         {
           "title": "틱톡 합의금 DC 개조 전용 논란",
           "summary": "머스크의 테슬라·스페이스X가 가치 평가 이견으로 역대 최대 합병 협상을 접었고, 블루오리진은 첫 외부 투자로 100억 달러(기업가치 약 1,400억 달러)를 모았다. 틱톡 합의금 3억 달러가 트럼프의 DC 개조에 쓰였다는 보도가 나왔고, 뉴욕타임스는 레터박스드를 3억3천만 달러에 인수한다..",
-          "thumb_url": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Aerial container port terminal shipping",
+          "thumb_url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Blue tone stock trading dashboard interface",
           "thumb_category": "economy"
         }
       ]
@@ -810,40 +810,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "DNA helix biotech visualization blue light",
-      "hero_credit_name": "Warren Umoh",
-      "hero_credit_url": "https://unsplash.com/photos/1559757148-5c350d0d3c56",
+      "hero_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Blue fiber optic light strands",
+      "hero_credit_name": "Umberto",
+      "hero_credit_url": "https://unsplash.com/photos/1497366216548-37526070297c",
       "hero_source": "entity:openai",
-      "thumb_url": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "DNA helix biotech visualization blue light",
+      "thumb_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Blue fiber optic light strands",
       "thumb_category": "entity:openai",
       "card_count": 25,
       "segments": [
         {
           "title": "OpenAI·Anthropic \"美 암호 경보, 우리 발견서 시작\"",
           "summary": "OpenAI와 Anthropic이 NSA의 긴급 암호 전환 촉구가 자사 연구에서 비롯됐다고 밝히고 양자내성 암호 전환을 2027년 상반기로 앞당겼다.",
-          "thumb_url": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Precise mechanical robot joint actuator close-up",
+          "thumb_url": "https://images.unsplash.com/photo-1604900881351-4e34a16f31f4?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1604900881351-4e34a16f31f4?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Sleek BIDEN 2020 and US flags waved by enthusiastic crowd",
           "thumb_category": "entity:openai"
         },
         {
           "title": "MI6 국장 \"AI, 재앙적 위험\"",
           "summary": "영국 MI6 국장은 AI의 '잠재적으로 재앙적인 위험'을 경고하며 서방-중국 AI 위기 핫라인을 제안했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Smart wearable health monitoring loop screen",
+          "thumb_url": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "DNA helix biotech visualization blue light",
           "thumb_category": "ai"
         },
         {
           "title": "AI 에이전트에 일상 맡겨보니",
           "summary": "연말 쇼핑철을 맞아 AI 에이전트가 첫 대중 시험대에 올랐고, 딥시크의 최강 모델 비공개 검토와 애플의 에이전트 앱스토어 구상도 나왔다..",
-          "thumb_url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Blue tone stock trading dashboard interface",
+          "thumb_url": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Precise mechanical robot joint actuator close-up",
           "thumb_category": "ai"
         }
       ]
@@ -863,40 +863,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Financial graph upward trend dark background",
-      "hero_credit_name": "Tech Daily",
-      "hero_credit_url": "https://unsplash.com/photos/1579621970563-ebec7560ff3e",
+      "hero_url": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Smart wearable health monitoring loop screen",
+      "hero_credit_name": "Online Marketing",
+      "hero_credit_url": "https://unsplash.com/photos/1505751172876-fa1923c5c528",
       "hero_source": "entity:openai",
-      "thumb_url": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Financial graph upward trend dark background",
+      "thumb_url": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Smart wearable health monitoring loop screen",
       "thumb_category": "entity:openai",
       "card_count": 24,
       "segments": [
         {
           "title": "OpenAI 매출 목표 미달 쇼크",
           "summary": "OpenAI가 4분기 내부 매출 목표에 못 미친다는 WSJ 보도에 네오클라우드·반도체주가 급락하며 AI 매도세가 세계로 번졌다.",
-          "thumb_url": "https://images.unsplash.com/photo-1623526065270-286ed9821f64?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1623526065270-286ed9821f64?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "US Capitol dome exterior blue sky iconic",
+          "thumb_url": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Financial graph upward trend dark background",
           "thumb_category": "entity:openai"
         },
         {
           "title": "아마존 AI 장난감 퇴출",
           "summary": "아이들에게 칼·성적 대화를 가르친 AI 장난감이 아마존에서 퇴출되고, OECD는 AI 주식 폭락을 세계 성장의 하방 위험으로 지목했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Robot under neon lighting looking forward",
+          "thumb_url": "https://images.unsplash.com/photo-1623526065270-286ed9821f64?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1623526065270-286ed9821f64?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "US Capitol dome exterior blue sky iconic",
           "thumb_category": "entity:amazon"
         },
         {
           "title": "OECD 'AI 폭락' 경고",
           "summary": "베이스텐·코그니션의 초대형 투자 유치와 Anthropic의 나스닥100 편입은 AI 자금 흐름이 여전히 뜨겁다는 신호다..",
-          "thumb_url": "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Tall antenna mast communications",
+          "thumb_url": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Robot under neon lighting looking forward",
           "thumb_category": "ai"
         }
       ]
@@ -916,24 +916,24 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Wooden gavel on sounding block in courtroom",
-      "hero_credit_name": "Giammarco Boscaro",
-      "hero_credit_url": "https://unsplash.com/photos/1600585154340-be6161a56a0c",
+      "hero_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Glass skyscrapers financial district twilight",
+      "hero_credit_name": "Sean Pollock",
+      "hero_credit_url": "https://unsplash.com/photos/1486406146926-c627a92ad1ab",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Wooden gavel on sounding block in courtroom",
+      "thumb_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Glass skyscrapers financial district twilight",
       "thumb_category": "bigtech",
       "card_count": 25,
       "segments": [
         {
           "title": "빅테크 '암호 전환' 공동 촉구",
           "summary": "OpenAI·Anthropic·MS·구글·애플이 양자내성 암호로의 즉시 전환을 한목소리로 촉구했고, 그 여파로 비트코인은 11% 폭락해 2년 만의 최저로 밀렸다.",
-          "thumb_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Glass skyscrapers financial district twilight",
+          "thumb_url": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Electric vehicle charging port glowing blue",
           "thumb_category": "bigtech"
         },
         {
@@ -947,9 +947,9 @@
         {
           "title": "비트코인 2년래 최저",
           "summary": "블랙프라이데이 AI 쇼핑 에이전트는 기대에 못 미쳤고, 감시 카메라 업체 Flock은 직원 28%를 줄인다..",
-          "thumb_url": "https://images.unsplash.com/photo-1612278920597-4d397a111e10?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1612278920597-4d397a111e10?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Donald Trump descending steps of Air Force One",
+          "thumb_url": "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Tall antenna mast communications",
           "thumb_category": "ai"
         }
       ]
@@ -969,40 +969,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Robotic welding arm bright sparks dark",
-      "hero_credit_name": "Ant Rozetsky",
-      "hero_credit_url": "https://unsplash.com/photos/1561144257-e32e8efc6c4f",
+      "hero_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Legal books wooden gavel close-up court",
+      "hero_credit_name": "Sora Shimazaki",
+      "hero_credit_url": "https://unsplash.com/photos/1450101499163-c8848c66ca85",
       "hero_source": "entity:openai",
-      "thumb_url": "https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Robotic welding arm bright sparks dark",
+      "thumb_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Legal books wooden gavel close-up court",
       "thumb_category": "entity:openai",
       "card_count": 25,
       "segments": [
         {
           "title": "트위치 CEO 클랜시 사임",
           "summary": "아마존 트위치 댄 클랜시 CEO가 4년 만에 물러나고, OpenAI는 상시형 AI 에이전트 Dots를 월 20달러 플러스 요금제로 넓혔다.",
-          "thumb_url": "https://images.unsplash.com/photo-1604595704321-f24afaa2fa6e?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1604595704321-f24afaa2fa6e?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Donald Trump front page news on The New York Times",
+          "thumb_url": "https://images.unsplash.com/photo-1612278920597-4d397a111e10?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1612278920597-4d397a111e10?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Donald Trump descending steps of Air Force One",
           "thumb_category": "ai"
         },
         {
           "title": "OpenAI Dots 플러스 확대",
           "summary": "현대차 계열 모셔널은 라스베이거스에서 우버로 완전 무인 로보택시를 시작했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Silicon wafer manufacturing clean room",
+          "thumb_url": "https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Robotic welding arm bright sparks dark",
           "thumb_category": "entity:openai"
         },
         {
           "title": "모셔널 라스베이거스 무인 로보택시",
           "summary": "세일즈포스는 전망 실망에 10% 급락했고, 워런 버핏이 96세로 별세했다..",
-          "thumb_url": "https://images.unsplash.com/photo-1559526324-593bc073d938?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1559526324-593bc073d938?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Bitcoin gold coin dark background macro",
+          "thumb_url": "https://images.unsplash.com/photo-1604595704321-f24afaa2fa6e?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1604595704321-f24afaa2fa6e?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Donald Trump front page news on The New York Times",
           "thumb_category": "default"
         }
       ]
@@ -1022,40 +1022,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1579586337278-3ffd351de741?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1579586337278-3ffd351de741?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Apple Watch close up on wrist night view",
-      "hero_credit_name": "Luke Chesser",
-      "hero_credit_url": "https://unsplash.com/photos/1579586337278-3ffd351de741",
+      "hero_url": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Silicon wafer manufacturing clean room",
+      "hero_credit_name": "Laura Ockel",
+      "hero_credit_url": "https://unsplash.com/photos/1587202372634-32705e3bf49c",
       "hero_source": "entity:nvidia",
-      "thumb_url": "https://images.unsplash.com/photo-1579586337278-3ffd351de741?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1579586337278-3ffd351de741?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Apple Watch close up on wrist night view",
+      "thumb_url": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Silicon wafer manufacturing clean room",
       "thumb_category": "entity:nvidia",
       "card_count": 24,
       "segments": [
         {
           "title": "캐나다 정부 AI 해킹에 웹서비스 차단",
           "summary": "캐나다 정부가 AI 도구를 동원한 침입을 탐지하고 웹 서비스 하나를 내렸으며 다른 공공 사이트도 멈출 수 있다고 경고했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Electric vehicle charging port glowing blue",
+          "thumb_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Wooden gavel courtroom justice symbol",
           "thumb_category": "policy"
         },
         {
           "title": "엔비디아 칩 우회수출 조사 확산",
           "summary": "엔비디아 칩이 말레이시아를 거쳐 중국으로 흘러갔다는 의혹에 루비오 국무장관이 조사를 촉구했고, 말레이시아는 미국에 칩 구매자 명단을 요청했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Aircraft vapor trails contrails in night sky",
+          "thumb_url": "https://images.unsplash.com/photo-1559526324-593bc073d938?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1559526324-593bc073d938?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Bitcoin gold coin dark background macro",
           "thumb_category": "entity:nvidia"
         },
         {
           "title": "아마존 첫 오픈웨이트 모델 Ergo",
           "summary": "아마존은 자체 개발한 첫 오픈웨이트 모델 Ergo를 내놨고, 엔비디아는 스페이스X와 우주용 AI 서버를 공개했으며, OpenAI는 애플을 영업비밀 탈취로 맞고소했다..",
-          "thumb_url": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Rocket launching bright exhaust flame night",
+          "thumb_url": "https://images.unsplash.com/photo-1579586337278-3ffd351de741?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1579586337278-3ffd351de741?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Apple Watch close up on wrist night view",
           "thumb_category": "entity:amazon"
         }
       ]
@@ -1075,40 +1075,40 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1510519138101-570d11ae3d66?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1510519138101-570d11ae3d66?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "iPad Pro with Apple Pencil close-up",
-      "hero_credit_name": "Balázs Kétyi",
-      "hero_credit_url": "https://unsplash.com/photos/1510519138101-570d11ae3d66",
+      "hero_url": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Aircraft vapor trails contrails in night sky",
+      "hero_credit_name": "Amir Kabirov",
+      "hero_credit_url": "https://unsplash.com/photos/1506084868230-bb9d95c24759",
       "hero_source": "entity:nvidia",
-      "thumb_url": "https://images.unsplash.com/photo-1510519138101-570d11ae3d66?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1510519138101-570d11ae3d66?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "iPad Pro with Apple Pencil close-up",
+      "thumb_url": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Aircraft vapor trails contrails in night sky",
       "thumb_category": "entity:nvidia",
       "card_count": 24,
       "segments": [
         {
           "title": "엔비디아 수출통제 전면 개편",
           "summary": "엔비디아가 젠슨 황 CEO의 의회 출석을 하루 앞두고 수출통제·보안 준수 체계를 대대적으로 손봤다.",
-          "thumb_url": "https://images.unsplash.com/photo-1547153760-18fc86324498?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1547153760-18fc86324498?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Autonomous robot exploring terrain outdoor",
+          "thumb_url": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Rocket launching bright exhaust flame night",
           "thumb_category": "entity:nvidia"
         },
         {
           "title": "Anthropic 차기 모델 연기",
           "summary": "Anthropic은 차기 모델 학습을 최소 6주 미루고 정부에 AI 개발 일시중단 권한을 주자고 제안했으며, 아마존은 AI 문서·스프레드시트 앱으로 MS 오피스에 도전했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1612278920639-cfbae3835fee?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1612278920639-cfbae3835fee?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Donald Trump signing declaration in Oval Office",
+          "thumb_url": "https://images.unsplash.com/photo-1510519138101-570d11ae3d66?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1510519138101-570d11ae3d66?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "iPad Pro with Apple Pencil close-up",
           "thumb_category": "ai"
         },
         {
           "title": "아마존 AI 오피스 출격",
           "summary": "중국은 첨단 로봇 수출을 통제하고, 애플은 언론사와 손잡고 시리를 보강했으며, 테슬라-스페이스X 합병이 임박했다는 보도도 나왔다..",
-          "thumb_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Courtroom wooden gavel authority symbol",
+          "thumb_url": "https://images.unsplash.com/photo-1547153760-18fc86324498?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1547153760-18fc86324498?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Autonomous robot exploring terrain outdoor",
           "thumb_category": "entity:amazon"
         }
       ]
@@ -1151,17 +1151,17 @@
         {
           "title": "英 노동연금부 사이버 공격",
           "summary": "영국 노동연금부는 연금·복지 서비스를 멈춰 세운 사건이 사이버 공격이었다고 확인했고, 장관은 다른 부처도 위험하다고 경고했다.",
-          "thumb_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Tesla electric car driving on scenic road",
+          "thumb_url": "https://images.unsplash.com/photo-1612278920639-cfbae3835fee?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1612278920639-cfbae3835fee?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Donald Trump signing declaration in Oval Office",
           "thumb_category": "default"
         },
         {
           "title": "AI 암호 해독 경고",
           "summary": "AI 연구소들이 암호체계를 흔들 수학적 발견을 쥐고 있을 수 있다는 경고가 나온 가운데, 구글의 벨기에 데이터센터 공사 중단 등 AI 인프라를 둘러싼 마찰도 이어졌다..",
-          "thumb_url": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Genome sequencing data visualization screen",
+          "thumb_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Tesla electric car driving on scenic road",
           "thumb_category": "ai"
         }
       ]
@@ -1181,32 +1181,32 @@
         "sections": 6,
         "picks": 3
       },
-      "hero_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Global trade chart analysis dark screen",
-      "hero_credit_name": "Cytonn Photography",
-      "hero_credit_url": "https://unsplash.com/photos/1454165804606-c3d57bc86b40",
+      "hero_url": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Genome sequencing data visualization screen",
+      "hero_credit_name": "Shahadat Rahman",
+      "hero_credit_url": "https://unsplash.com/photos/1516549655169-df83a0774514",
       "hero_source": "entity:jensen_huang",
-      "thumb_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Global trade chart analysis dark screen",
+      "thumb_url": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Genome sequencing data visualization screen",
       "thumb_category": "entity:jensen_huang",
       "card_count": 22,
       "segments": [
         {
           "title": "AI 쇼핑 에이전트 첫 시험대",
           "summary": "",
-          "thumb_url": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Electric car charger plug closeup night",
+          "thumb_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Global trade chart analysis dark screen",
           "thumb_category": "ai"
         },
         {
           "title": "젠슨 황 윤리강령 논란",
           "summary": "",
-          "thumb_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Pharmaceutical drug vials medical dark",
+          "thumb_url": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Electric car charger plug closeup night",
           "thumb_category": "entity:jensen_huang"
         },
         {
