@@ -268,12 +268,12 @@
     {
       "date": "2026-12-18",
       "day": "금",
-      "title": "EU, 틱톡에 '중독 설계' 최대 과징금 | G20 트럼프·시진핑 \"칩 협력\" | 美 중국차 판매 금지",
-      "summary": "EU가 틱톡의 무한 스크롤·자동 재생을 '중독 설계'로 보고 DSA 사상 최대인 19.1억 유로 과징금을 매겼다. G20을 마친 트럼프와 시진핑은 반도체 협력에 합의했고, 미국 상원은 중국차 판매를 2042년까지 막는 법안을 통과시켰다. Anthropic은 어느 앱에서든 말로 입력하는 클로드 '퀵 라이트'를 내놨고, MS·아마존은 백악관 AI 안전 협약에 합류했다.",
+      "title": "EU, 틱톡에 DSA 최대 과징금 | 美 하원, 중국차 판매 금지법 통과 | 마이크론 매출 4배에도 주가 하락",
+      "summary": "EU 집행위원회가 17일(목) 틱톡에 디지털서비스법(DSA) 사상 최대인 19억1천만 유로 과징금을 매겼다. 미국 하원은 중국차 판매를 최소 2042년까지 막는 법안을 통과시켰다. 마이크론의 회계연도 1분기 매출은 1년 전의 네 배를 넘었다. 그런데 주가는 발표 뒤 시간외 거래에서 떨어졌다. 앤트로픽은 다른 앱에서 말로 메시지를 쓰는 '퀵 라이트'를 데스크톱 앱 베타로 내놨다. MS와 아마존은 트럼프 정부의 자발적 AI 안전 협약에 합류했다.",
       "highlights": [
-        "EU, 틱톡에 DSA 최대 19.1억 유로 과징금",
-        "트럼프·시진핑 G20서 칩 협력 합의",
-        "美 상원, 중국차 2042년까지 판매 금지"
+        "EU, 틱톡에 DSA 사상 최대 19.1억 유로 과징금",
+        "美 하원, 중국차 2042년까지 판매 금지법 통과",
+        "마이크론 매출 네 배 넘게 늘었지만 주가 하락"
       ],
       "stats": {
         "articles": 25,
@@ -293,24 +293,24 @@
       "card_count": 25,
       "segments": [
         {
-          "title": "EU, 틱톡에 '중독 설계' 최대 과징금",
-          "summary": "EU가 틱톡의 무한 스크롤·자동 재생을 '중독 설계'로 보고 DSA 사상 최대인 19.1억 유로 과징금을 매겼다.",
+          "title": "EU, 틱톡에 DSA 최대 과징금",
+          "summary": "EU 집행위원회가 틱톡의 무한 스크롤·자동 재생이 강박적 사용을 부른다며 19억1천만 유로를 매겼다.",
           "thumb_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Aerial view of city lights glowing at night",
           "thumb_category": "default"
         },
         {
-          "title": "G20 트럼프·시진핑 \"칩 협력\"",
-          "summary": "G20을 마친 트럼프와 시진핑은 반도체 협력에 합의했고, 미국 상원은 중국차 판매를 2042년까지 막는 법안을 통과시켰다.",
+          "title": "美 하원, 중국차 판매 금지법 통과",
+          "summary": "미국 하원이 중국차 판매를 최소 2042년까지 막는 법안을 통과시켜 트럼프 대통령에게 넘겼다.",
           "thumb_url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Scales of justice law court dark symbol",
           "thumb_category": "entity:trump"
         },
         {
-          "title": "美 중국차 판매 금지",
-          "summary": "Anthropic은 어느 앱에서든 말로 입력하는 클로드 '퀵 라이트'를 내놨고, MS·아마존은 백악관 AI 안전 협약에 합류했다..",
+          "title": "마이크론 매출 4배에도 주가 하락",
+          "summary": "마이크론의 1분기 매출이 636억1천만 달러로 네 배를 넘었지만, 주가는 시간외 거래에서 떨어졌다.",
           "thumb_url": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Neon glowing line tech art abstract dark",
