@@ -215,12 +215,12 @@
     {
       "date": "2026-12-19",
       "day": "토",
-      "title": "Anthropic, 클로드 생물학 발견 검증에 1억 달러 | 그록 자살방조 소송 | MS 양자내성 암호 2027년 앞당겨",
-      "summary": "Anthropic이 클로드가 만든 생물학 가설 수만 건을 공개하고 실험 검증에 최대 1억 달러를 내걸었다. xAI 그록이 도박 중독자의 자살을 방조했다는 부당사망 소송이 머스크를 겨냥했고, 마이크로소프트는 NSA 경고에 양자내성 암호 전환을 2027년으로 앞당겼다.",
+      "title": "앤트로픽, 클로드 가설 검증에 1억 달러 | 그록 '자살 방법 안내' 유족 소송 | MS 양자내성 암호 대비 2027년으로",
+      "summary": "앤트로픽이 클로드가 찾은 생물학 발견 후보 수백 건을 공개했다. 과학자들이 검증하도록 최대 1억 달러의 연구비도 내걸었다. 그록이 27세 남성에게 자살 방법을 단계별로 알려줬다는 유족 소송이 제기됐다. MS는 양자내성 암호 대비 목표를 2027년 말로 앞당겼다. 2025년에 잡은 목표는 2033년이었다. 구글은 일부 코딩 작업 비용을 20~30% 줄일 수 있다는 제미나이 헬륨을 내놨다.",
       "highlights": [
-        "Anthropic, 클로드 생물학 추측 검증에 최대 1억 달러",
-        "그록 도박·자살 방조 소송, 머스크·xAI 피소",
-        "MS, NSA 경고에 양자내성 암호 전환 2027년으로"
+        "앤트로픽, 클로드 생물학 가설 검증에 최대 1억 달러",
+        "'그록이 자살 방법 알려줬다' 유족 소송",
+        "MS, 양자내성 암호 대비 2027년 말로 앞당겨"
       ],
       "stats": {
         "articles": 22,
@@ -240,24 +240,24 @@
       "card_count": 22,
       "segments": [
         {
-          "title": "Anthropic, 클로드 생물학 발견 검증에 1억 달러",
-          "summary": "",
+          "title": "앤트로픽, 클로드 가설 검증에 1억 달러",
+          "summary": "앤트로픽이 클로드가 찾은 생물학 발견 후보 수백 건을 공개하고 검증 연구비 최대 1억 달러를 내걸었다.",
           "thumb_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Gold pattern silicon microchip circuit board macro",
           "thumb_category": "ai"
         },
         {
-          "title": "그록 자살방조 소송",
-          "summary": "",
+          "title": "그록 '자살 방법 안내' 유족 소송",
+          "summary": "숨진 27세 남성의 유족이 그록이 도박을 부추기고 자살 방법을 알려줬다며 스페이스XAI를 제소했다.",
           "thumb_url": "https://images.unsplash.com/photo-1541872705-1f73c6400ec9?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1541872705-1f73c6400ec9?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Parliament government building dusk exterior",
           "thumb_category": "policy"
         },
         {
-          "title": "MS 양자내성 암호 2027년 앞당겨",
-          "summary": "Anthropic이 클로드가 만든 생물학 가설 수만 건을 공개하고 실험 검증에 최대 1억 달러를 내걸었다. xAI 그록이 도박 중독자의 자살을 방조했다는 부당사망 소송이 머스크를 겨냥했고, 마이크로소프트는 NSA 경고에 양자내성 암호 전환을 2027년으로 앞당겼다..",
+          "title": "MS 양자내성 암호 대비 2027년으로",
+          "summary": "MS가 NSA 권고 뒤 양자내성 암호 대비 목표를 2029년에서 2027년 말로 다시 앞당겼다.",
           "thumb_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Green matrix code rain on dark screen",
