@@ -56,12 +56,12 @@
     {
       "date": "2026-12-23",
       "day": "수",
-      "title": "스페이스X 스타십 첫 완전 회수 | 사이버 공격 폭증, AI가 해킹 문턱 낮춰 | AI, 영국 재정에 1100억 파운드 구멍",
-      "summary": "스페이스X가 스타십 부스터와 우주선을 한 임무에서 처음으로 모두 회수하며 완전 재사용에 다가섰다. AI 도구가 해킹을 개인 손에 쥐여 주면서 호주·캐나다·홍콩까지 사이버 공격 경보가 번졌고, 보안업체들은 한계에 몰렸다. AI가 2036년까지 영국 재정에 1100억 파운드 구멍을 낼 수 있다는 연구가 나오며 'AI 과세' 논의가 본격화했고, 메타는 AI 에이전트끼리 대화하는 'Muse Network'를 내놨다.",
+      "title": "스타십, 한 비행서 두 단 첫 회수 | 사이버 공격 급증, AI 도구 원인 꼽혀 | AI 최악 땐 英 세수 1100억 파운드 부족",
+      "summary": "스페이스X가 스타십 16차 시험비행에서 부스터와 우주선을 처음으로 모두 회수했다. 11월 들어 세계적으로 사이버 공격이 전례 없이 늘었다. 실력이 낮은 사람도 챗봇을 해킹 도구로 바꾸게 해 주는 'Artex'가 주원인으로 꼽힌다. 영국 싱크탱크 IPPR는 AI 영향이 최악이면 한 해 세수가 약 1100억 파운드 모자란다고 봤다. 앤트로픽 무료 도구가 보낸 취약점 보고 8만5077건 가운데 25%만 고쳐졌다. 중국 업체들은 인텔 AI 칩을 200만 개 넘게 사겠다고 약속했다고 소식통들이 전했다.",
       "highlights": [
-        "스페이스X, 스타십 부스터·우주선 첫 동시 회수",
-        "AI發 사이버 공격 폭증, 보안업체 한계",
-        "AI, 2036년까지 영국 재정에 1100억 파운드 구멍"
+        "스페이스X, 부스터·우주선 한 비행서 첫 회수",
+        "사이버 공격 급증, AI 해킹 도구 주원인 꼽혀",
+        "AI 최악 땐 英 세수 한 해 1100억 파운드 부족"
       ],
       "stats": {
         "articles": 25,
@@ -81,24 +81,24 @@
       "card_count": 25,
       "segments": [
         {
-          "title": "스페이스X 스타십 첫 완전 회수",
-          "summary": "스페이스X가 스타십 부스터와 우주선을 한 임무에서 처음으로 모두 회수하며 완전 재사용에 다가섰다.",
+          "title": "스타십, 한 비행서 두 단 첫 회수",
+          "summary": "스페이스X가 16차 시험비행에서 부스터와 우주선을 처음으로 모두 회수했다.",
           "thumb_url": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Deep space nebula colorful gas clouds",
           "thumb_category": "entity:spacex"
         },
         {
-          "title": "사이버 공격 폭증, AI가 해킹 문턱 낮춰",
-          "summary": "AI 도구가 해킹을 개인 손에 쥐여 주면서 호주·캐나다·홍콩까지 사이버 공격 경보가 번졌고, 보안업체들은 한계에 몰렸다.",
+          "title": "사이버 공격 급증, AI 도구 원인 꼽혀",
+          "summary": "실력이 낮은 사람도 챗봇을 해킹 도구로 바꾸게 해 주는 'Artex'가 주원인으로 꼽힌다.",
           "thumb_url": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Data marketing multi-screen dashboard display",
           "thumb_category": "ai"
         },
         {
-          "title": "AI, 영국 재정에 1100억 파운드 구멍",
-          "summary": "AI가 2036년까지 영국 재정에 1100억 파운드 구멍을 낼 수 있다는 연구가 나오며 'AI 과세' 논의가 본격화했고, 메타는 AI 에이전트끼리 대화하는 'Muse Network'를 내놨다..",
+          "title": "AI 최악 땐 英 세수 1100억 파운드 부족",
+          "summary": "IPPR는 최악의 경우 2036~37 회계연도 영국 세수가 한 해 약 1100억 파운드 모자란다고 추산했다.",
           "thumb_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Digital node hub connection abstract",
