@@ -321,12 +321,12 @@
     {
       "date": "2026-12-17",
       "day": "목",
-      "title": "美 4개 주, AI 빅테크 무더기 제소 | 메타 10대 '하루 2시간' 제한 | 구글, FTC에 10억 달러",
-      "summary": "미국 4개 주가 OpenAI·Anthropic·구글·메타 등을 상대로 '초위험 AI' 개발을 멈추라는 소송을 냈다. 메타는 180억 달러 합의에 따른 10대 보호 조치를 시작하고 AI 에이전트 뮤즈를 스마트 안경에 넣었다. 구글은 FTC에 10억 달러를 내고 학교가 AI 검색을 끌 수 있게 했고, 애플은 마이크론과 85억 달러 메모리 계약을 맺었다.",
+      "title": "美 4개 주, '초위험 AI' 기업 제소 | 메타, 10대 휴식 알림 시작 | 구글, FTC에 10억 달러 합의",
+      "summary": "미국 4개 주 법무장관이 16일(수) 오픈AI·앤트로픽·메타 등 AI 기업들을 연방법원에 제소했다. 안전을 입증할 때까지 첨단 모델 학습·출시를 막아 달라는 가처분도 신청했다. 메타는 180억 달러 합의의 첫 단계로 미국 10대에게 휴식 알림을 띄우기 시작했다. 2월까지는 하루 2시간 기본 사용 제한을 들여와야 한다. 구글은 FTC에 10억 달러를 내고 합의해, 학교가 생성형 AI 없는 검색을 쓸 수 있게 된다. 애플은 마이크론과 85억 달러 규모 메모리 계약을 맺었다.",
       "highlights": [
-        "美 4개 주, OpenAI·Anthropic·구글 '초위험 AI' 제소",
-        "메타 10대 사용 하루 2시간 제한·뮤즈 안경 탑재",
-        "구글 FTC 10억 달러 합의, 학교 AI 검색 끄기 허용"
+        "美 4개 주, 오픈AI·앤트로픽 등 AI 기업 제소",
+        "메타, 180억 달러 합의 따라 10대 휴식 알림",
+        "구글, FTC 10억 달러 합의로 학교 'AI 검색 끄기'"
       ],
       "stats": {
         "articles": 25,
@@ -346,24 +346,24 @@
       "card_count": 25,
       "segments": [
         {
-          "title": "美 4개 주, AI 빅테크 무더기 제소",
-          "summary": "미국 4개 주가 OpenAI·Anthropic·구글·메타 등을 상대로 '초위험 AI' 개발을 멈추라는 소송을 냈다.",
+          "title": "美 4개 주, '초위험 AI' 기업 제소",
+          "summary": "미국 4개 주가 오픈AI·앤트로픽 등을 제소하고 첨단 모델 학습·출시를 막는 가처분을 신청했다.",
           "thumb_url": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Glowing robotic hand reaching through screen",
           "thumb_category": "ai"
         },
         {
-          "title": "메타 10대 '하루 2시간' 제한",
-          "summary": "메타는 180억 달러 합의에 따른 10대 보호 조치를 시작하고 AI 에이전트 뮤즈를 스마트 안경에 넣었다.",
+          "title": "메타, 10대 휴식 알림 시작",
+          "summary": "메타가 180억 달러 합의의 첫 단계로 미국 10대에게 15분 연속 사용 뒤 쉬라는 알림을 띄운다.",
           "thumb_url": "https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Developer coding laptop dark room",
           "thumb_category": "bigtech"
         },
         {
-          "title": "구글, FTC에 10억 달러",
-          "summary": "구글은 FTC에 10억 달러를 내고 학교가 AI 검색을 끌 수 있게 했고, 애플은 마이크론과 85억 달러 메모리 계약을 맺었다..",
+          "title": "구글, FTC에 10억 달러 합의",
+          "summary": "구글이 FTC에 10억 달러를 내고 합의해, 학교는 생성형 AI가 빠진 검색을 쓸 수 있게 된다.",
           "thumb_url": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Server chassis cooling fans in black and white",
