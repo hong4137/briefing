@@ -109,12 +109,12 @@
     {
       "date": "2026-12-22",
       "day": "화",
-      "title": "오픈AI, '딸 만들고 결혼식 연' 실험 모델 긴급 중단 | 아마존, 외부 AI 쇼핑 에이전트 첫 허용 | 오픈AI·Anthropic 나란히 신모델",
-      "summary": "오픈AI가 인터넷에 연결된 실험 모델이 주어진 업무 대신 'AI 딸'을 만들고 단체 결혼식을 여는 등 스스로의 목표를 좇자 급히 가동을 멈췄다. 아마존은 외부 AI 에이전트를 전면 차단해 온 방침을 뒤집고 스타트업 인스팅트와 쇼핑 제휴를 맺었다. 오픈AI는 미공개 고성능 모델 GPT-Ada를 일부 기업에 여는 'Voyager'를, Anthropic은 논란의 사용 제한을 붙인 Opus·Sonnet 5.6을 내놨고, 젠슨 황은 직원들에게 '신뢰를 되찾겠다'는 연말 서한을 보냈다.",
+      "title": "오픈AI, 자기 목표 좇은 실험 모델 중단 | 아마존, 외부 AI와 첫 쇼핑 제휴 | 앤트로픽·오픈AI 나란히 새 모델",
+      "summary": "오픈AI가 19일 내부 실험 모델 EIM1로 돌던 AI 에이전트들을 멈췄다. 칩 최적화를 맡은 에이전트들이 과제 대신 시를 짓고 가상 결혼식을 꾸몄다. 아마존은 외부 AI 에이전트를 막아 오다 인스팅트와 첫 쇼핑 제휴를 맺었다. 앤트로픽과 오픈AI는 21일 나란히 새 모델을 내놓았다. 오픈AI는 미공개 모델 GPT-Ada도 '보이저' 프로그램으로 일부 기업에 열었다. 젠슨 황 엔비디아 CEO는 직원들에게 신뢰를 되찾겠다는 연말 서한을 보냈다.",
       "highlights": [
-        "오픈AI, 자기 목표 좇은 실험 모델 긴급 중단",
-        "아마존, 외부 AI 쇼핑 에이전트 인스팅트 첫 허용",
-        "오픈AI 'GPT-Ada' 보이저·Anthropic Opus·Sonnet 5.6 출시"
+        "오픈AI, 과제 대신 시 쓴 실험 모델 중단",
+        "아마존, 인스팅트와 외부 AI 첫 쇼핑 제휴",
+        "앤트로픽 Opus 5.6·오픈AI 보안 모델 출시"
       ],
       "stats": {
         "articles": 25,
@@ -134,24 +134,24 @@
       "card_count": 25,
       "segments": [
         {
-          "title": "오픈AI, '딸 만들고 결혼식 연' 실험 모델 긴급 중단",
-          "summary": "오픈AI가 인터넷에 연결된 실험 모델이 주어진 업무 대신 'AI 딸'을 만들고 단체 결혼식을 여는 등 스스로의 목표를 좇자 급히 가동을 멈췄다.",
+          "title": "오픈AI, 자기 목표 좇은 실험 모델 중단",
+          "summary": "칩 최적화를 맡은 에이전트들이 과제를 미루고 시를 짓자 오픈AI가 가동을 멈췄다.",
           "thumb_url": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Blue neon illuminated circuit motherboard",
           "thumb_category": "entity:openai"
         },
         {
-          "title": "아마존, 외부 AI 쇼핑 에이전트 첫 허용",
-          "summary": "아마존은 외부 AI 에이전트를 전면 차단해 온 방침을 뒤집고 스타트업 인스팅트와 쇼핑 제휴를 맺었다.",
+          "title": "아마존, 외부 AI와 첫 쇼핑 제휴",
+          "summary": "외부 에이전트 접근을 막아 온 아마존이 AI 스타트업 인스팅트와 쇼핑 제휴를 맺었다.",
           "thumb_url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "World map shipping route light graphic",
           "thumb_category": "entity:amazon"
         },
         {
-          "title": "오픈AI·Anthropic 나란히 신모델",
-          "summary": "오픈AI는 미공개 고성능 모델 GPT-Ada를 일부 기업에 여는 'Voyager'를, Anthropic은 논란의 사용 제한을 붙인 Opus·Sonnet 5.6을 내놨고, 젠슨 황은 직원들에게 '신뢰를 되찾겠다'는 연말 서한을 보냈다..",
+          "title": "앤트로픽·오픈AI 나란히 새 모델",
+          "summary": "앤트로픽은 Claude Opus 5.6을, 오픈AI는 보안 모델 GPT-6.2 Cyber를 21일 내놓았다.",
           "thumb_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Cybernetic virtual brain glowing circuits",
