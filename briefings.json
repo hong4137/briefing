@@ -162,12 +162,12 @@
     {
       "date": "2026-12-21",
       "day": "월",
-      "title": "AI발 해킹에 보안업계 '한계' | 美 상원 칩 수출통제 3법 통과 | 호주 내무부까지 뚫린 해킹 물결",
-      "summary": "AI가 지휘하는 사이버 공격이 급증하면서 CISO와 보안업체들이 '한계'를 호소하고, 호주에서는 내무부까지 해킹 물결에 휩쓸렸다. 미 상원은 엔비디아 밀반출 스캔들 속에 칩 수출통제 법안 3건을 통과시켜 하원으로 넘겼다. AI 전력 수요에 소형모듈원전(SMR) 경쟁이 붙었고, 폴리마켓 내부자 거래 재판은 엇갈린 평결로 끝났다.",
+      "title": "AI 해킹 물결에 보안 책임자들 '탈진' | 美 상원, AI 칩 수출통제 만장일치 통과 | 호주 내무부까지 사이버 공격",
+      "summary": "AI발 해킹 물결 앞에서 기업 보안 책임자들이 지쳤다고 털어놨다. 호주에서는 내무부까지 사이버 공격을 받았다. 미국 상원은 AI 칩 수출 통제를 강화하는 법안을 만장일치로 통과시켰다. 서두른 배경에는 젠슨 황 최고경영자를 둘러싼 엔비디아 스캔들이 있다. 앤트로픽은 다음 오퍼스 모델부터 새 AI 모델의 사전학습을 돕지 않게 한다. 마두로 체포 작전에 베팅한 특수부대원은 통신사기만 유죄 평결을 받았다.",
       "highlights": [
-        "AI발 해킹 폭증에 보안업계 한계",
-        "美 상원 칩 수출통제 3법 통과",
-        "호주 내무부 해킹"
+        "AI 해킹 물결에 보안 책임자들 '탈진'",
+        "美 상원, AI 칩 수출통제 법안 만장일치 통과",
+        "호주 내무부도 사이버 공격받아"
       ],
       "stats": {
         "articles": 25,
@@ -187,24 +187,24 @@
       "card_count": 25,
       "segments": [
         {
-          "title": "AI발 해킹에 보안업계 '한계'",
-          "summary": "AI가 지휘하는 사이버 공격이 급증하면서 CISO와 보안업체들이 '한계'를 호소하고, 호주에서는 내무부까지 해킹 물결에 휩쓸렸다.",
+          "title": "AI 해킹 물결에 보안 책임자들 '탈진'",
+          "summary": "보안 책임자 12명 가까이가 AI발 해킹 물결 앞에서 지쳤다고 털어놨다.",
           "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Robot hand touching glowing digital interface",
           "thumb_category": "ai"
         },
         {
-          "title": "美 상원 칩 수출통제 3법 통과",
-          "summary": "미 상원은 엔비디아 밀반출 스캔들 속에 칩 수출통제 법안 3건을 통과시켜 하원으로 넘겼다.",
+          "title": "美 상원, AI 칩 수출통제 만장일치 통과",
+          "summary": "엔비디아 스캔들 속에 가장 강력한 AI 칩의 적성국 판매를 막는 법안이 통과됐다.",
           "thumb_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Laptop displaying code in dark environment",
           "thumb_category": "chip"
         },
         {
-          "title": "호주 내무부까지 뚫린 해킹 물결",
-          "summary": "AI 전력 수요에 소형모듈원전(SMR) 경쟁이 붙었고, 폴리마켓 내부자 거래 재판은 엇갈린 평결로 끝났다..",
+          "title": "호주 내무부까지 사이버 공격",
+          "summary": "전국 해킹 물결 속에 내무부의 핵심이 아닌 온라인 서비스 일부가 영향을 받았다.",
           "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
           "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
           "thumb_alt": "Modern tech company open office",
