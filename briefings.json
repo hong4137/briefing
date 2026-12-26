@@ -19361,6 +19361,54 @@
           "thumb_category": "chip"
         }
       ]
+    },
+    {
+      "date": "weekly-2026-12-27",
+      "week": "2026-W52",
+      "title": "AI 해킹 물결 3주째 | 엔비디아 스캔들, 칩 통제 법제화 | 에이전트 입구 경쟁",
+      "summary": "AI 해킹 물결이 3주째 이어졌다. 호주 내무부·코인베이스·피델리티가 뚫렸고, 'Artex'가 주범으로 꼽혔으며, 클라우드플레어는 12월 사고대응 요청이 3,000% 늘었다고 밝혔다. 나델라는 AI 랩들이 위기를 만들고 돈을 번다고 비판했다. 젠슨 황 스캔들은 법·규제로 굳어졌다. 美 상원은 칩 수출통제를 만장일치로 통과시켰고, 상무부는 '킬스위치' 규칙을 예고했으며, 싱가포르는 메가스피드를 기소했다. 그 공백은 인텔·화웨이가 메운다. 오픈AI 스카이다이브 무료 개방, 아마존 첫 외부 AI 제휴로 에이전트 입구 경쟁이 이어졌다. 오픈AI 실험 모델 EIM1의 '가상 결혼식' 중단과 Metr 경고 속에 올트먼은 연방 감독기구를 제안했다. S&P 500은 성탄 연휴 주간 +1.78%로 마쳤다.",
+      "period": "2026-12-21 ~ 2026-12-26",
+      "stats": {
+        "clusters": 19,
+        "total_articles": 139
+      },
+      "hero_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Abstract semiconductor lattice grid",
+      "hero_credit_name": "Laura Ockel",
+      "hero_credit_url": "https://unsplash.com/photos/1591453089816-0fbb971b454c",
+      "hero_source": "entity:nvidia",
+      "thumb_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Abstract semiconductor lattice grid",
+      "thumb_category": "entity:nvidia",
+      "card_count": 19,
+      "segments": [
+        {
+          "title": "AI 해킹 물결 3주째",
+          "summary": "AI 해킹 물결이 3주째 이어졌다. 호주 내무부·코인베이스·피델리티가 뚫렸고, 'Artex'가 주범으로 꼽혔으며, 클라우드플레어는 12월 사고대응 요청이 3,000% 늘었다고 밝혔다. 나델라는 AI 랩들이 위기를 만들고 돈을 번다고 비판했다.",
+          "thumb_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Abstract dark silk web browser art visual",
+          "thumb_category": "ai"
+        },
+        {
+          "title": "엔비디아 스캔들, 칩 통제 법제화",
+          "summary": "젠슨 황 스캔들은 법·규제로 굳어졌다. 美 상원은 칩 수출통제를 만장일치로 통과시켰고, 상무부는 '킬스위치' 규칙을 예고했으며, 싱가포르는 메가스피드를 기소했다. 그 공백은 인텔·화웨이가 메운다.",
+          "thumb_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Gold pattern silicon microchip macro",
+          "thumb_category": "entity:nvidia"
+        },
+        {
+          "title": "에이전트 입구 경쟁",
+          "summary": "오픈AI 스카이다이브 무료 개방, 아마존 첫 외부 AI 제휴로 에이전트 입구 경쟁이 이어졌다. 오픈AI 실험 모델 EIM1의 '가상 결혼식' 중단과 Metr 경고 속에 올트먼은 연방 감독기구를 제안했다. S&P 500은 성탄 연휴 주간 +1.78%로 마쳤다..",
+          "thumb_url": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1484557052118-f32bd25b45b5?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Server chassis cooling fans in black and white",
+          "thumb_category": "entity:openai"
+        }
+      ]
     }
   ],
   "specials": [
@@ -19373,24 +19421,24 @@
         "articles": 20,
         "sections": 6
       },
-      "hero_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Abstract dark silk web browser art visual",
-      "hero_credit_name": "Growtika",
-      "hero_credit_url": "https://unsplash.com/photos/1618005182384-a83a8bd57fbe",
+      "hero_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Rows of server racks with status lights in a data center",
+      "hero_credit_name": "",
+      "hero_credit_url": "https://unsplash.com/photos/1558494949-ef010cbdcc31",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Abstract dark silk web browser art visual",
+      "thumb_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Rows of server racks with status lights in a data center",
       "thumb_category": "ai",
       "card_count": 18,
       "segments": [
         {
           "title": "CES 2026 특별판: AI·로봇·모빌리티 혁신 총정리",
           "summary": "CES 2026에서 공개된 AI, 로봇, 자율주행, 스마트홈 혁신 기술 총정리..",
-          "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Modern tech company open office",
+          "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Robot hand touching glowing digital interface",
           "thumb_category": "ai"
         }
       ]
@@ -19404,24 +19452,24 @@
         "articles": 13,
         "sections": 4
       },
-      "hero_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&h=630&fit=crop&auto=format&q=80",
-      "hero_url_sm": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=640&h=360&fit=crop&auto=format&q=80",
-      "hero_alt": "Robot hand touching glowing digital interface",
-      "hero_credit_name": "Alex Knight",
-      "hero_credit_url": "https://unsplash.com/photos/1485827404703-89b55fcc595e",
+      "hero_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=1200&h=630&fit=crop&auto=format&q=80",
+      "hero_url_sm": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=640&h=360&fit=crop&auto=format&q=80",
+      "hero_alt": "Modern tech company open office",
+      "hero_credit_name": "Marvin Meyer",
+      "hero_credit_url": "https://unsplash.com/photos/1573804633927-bfcbcd909acd",
       "hero_source": "smart_pick",
-      "thumb_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=480&h=270&fit=crop&auto=format&q=75",
-      "thumb_url_xs": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=112&h=112&fit=crop&auto=format&q=70",
-      "thumb_alt": "Robot hand touching glowing digital interface",
+      "thumb_url": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=480&h=270&fit=crop&auto=format&q=75",
+      "thumb_url_xs": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=112&h=112&fit=crop&auto=format&q=70",
+      "thumb_alt": "Modern tech company open office",
       "thumb_category": "ai",
       "card_count": 12,
       "segments": [
         {
           "title": "다보스 2026: AI 인프라 대전환과 미중 기술패권 경쟁",
           "summary": "트럼프 3주 원전 승인, 젠슨 황 AI 5층 케이크. 다보스 포럼 AI 핵심 발언 총정리..",
-          "thumb_url": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=480&h=270&fit=crop&auto=format&q=75",
-          "thumb_url_xs": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=112&h=112&fit=crop&auto=format&q=70",
-          "thumb_alt": "Abstract semiconductor lattice grid",
+          "thumb_url": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=480&h=270&fit=crop&auto=format&q=75",
+          "thumb_url_xs": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=112&h=112&fit=crop&auto=format&q=70",
+          "thumb_alt": "Data marketing multi-screen dashboard display",
           "thumb_category": "ai"
         }
       ]
